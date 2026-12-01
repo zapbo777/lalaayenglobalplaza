@@ -21919,5 +21919,53 @@
    ],
    "ship": "FREE shipping to the US. Ships from a US warehouse; typical delivery about 3-7 business days."
   }
+ },
+ {
+  "id": "item-f4686e2f-ace5-5b64-8ef1-af1d5483338b",
+  "store": "fashions",
+  "title": "Khaki Drawstring Straight-Leg Casual Pants",
+  "category": "Pants",
+  "subcategory": "",
+  "condition": "New",
+  "description": "Soft, drapey khaki pants with an elastic drawstring waist, a straight leg and side pockets. Easy to wear for everyday errands or a casual day out. 97% polyester and 3% spandex with a smooth, wrinkle-resistant drape Elastic waist with a drawstring you can adjust Straight-leg cut with side pockets 1 pair of pants Sizes: S, M, L, XL, XXL Color: khaki FREE shipping to the US. Ships from a US warehouse; typical delivery about 5-7 business days.",
+  "sizes": "S, M, L, XL, XXL",
+  "colors": "Khaki",
+  "price": 17.99,
+  "stock": 20,
+  "stockDisplay": "available",
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "https://cf.cjdropshipping.com/62f3e1ea-0e4a-4867-b9ff-658b468bedc4.png",
+  "images": [
+   "https://cf.cjdropshipping.com/62f3e1ea-0e4a-4867-b9ff-658b468bedc4.png",
+   "https://cf.cjdropshipping.com/9219f80c-e38d-44bb-a450-6a4aeab5ccc6.jpg",
+   "https://cf.cjdropshipping.com/7b2b1866-3630-4835-92a9-34b834724e3d.jpg",
+   "https://cf.cjdropshipping.com/1efc73e1-29dc-4ecd-bab0-ce5507e601b8.jpg",
+   "https://cf.cjdropshipping.com/8d86bd2c-6d58-41eb-92fa-c7af2459b942.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Soft, drapey khaki pants with an elastic drawstring waist, a straight leg and side pockets. Easy to wear for everyday errands or a casual day out.",
+   "sections": [
+    {
+     "h": "Why you'll like it",
+     "items": [
+      "97% polyester and 3% spandex with a smooth, wrinkle-resistant drape",
+      "Elastic waist with a drawstring you can adjust",
+      "Straight-leg cut with side pockets"
+     ]
+    },
+    {
+     "h": "What you get",
+     "items": [
+      "1 pair of pants",
+      "Sizes: S, M, L, XL, XXL",
+      "Color: khaki"
+     ]
+    }
+   ],
+   "ship": "FREE shipping to the US. Ships from a US warehouse; typical delivery about 5-7 business days."
+  }
  }
 ]
