@@ -43,6 +43,7 @@
         var sx=null;main.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});main.addEventListener('touchend',function(e){if(sx===null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>35)show(cur+(dx<0?1:-1));});
         body.appendChild(gal);body.appendChild(thumbs);}else body.appendChild(gal);}
     body.appendChild(el('h3',null,p.title));
+    if(p.holidaySale){var badge=el('p',{class:'lc-details-sale-badge'},'Holiday Sale');body.appendChild(badge);}
     var price=el('p',{class:'lc-details-price notranslate','data-usd':String(p.price)});price.textContent=usd(p.price)+' USD';body.appendChild(price);
     if(p.description)body.appendChild(el('p',{class:'lc-details-desc'},String(p.description).slice(0,600)));
     var form=el('div',{class:'lc-details-form'});var selS=null,selC=null;

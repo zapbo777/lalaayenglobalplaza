@@ -396,6 +396,8 @@ body { background: #0a0a0a; color: #f0e6d3; }
 .home-logos img { width: 70px; height: 70px; object-fit: contain; border-radius: 50%; }
 .hero h1 { max-width: none; margin: 20px 0 0; color: #f5c842; font-size: clamp(1.75rem, 5vw, 2.2rem); font-weight: 700; line-height: 1.25; letter-spacing: 1px; }
 .home-tagline { margin: 10px 0 0; color: #e3d9f5; font-size: 1.05rem; }
+.holiday-sale-banner{margin:14px auto 0;max-width:640px;padding:10px 14px;border:1px solid rgba(245,200,66,.75);border-radius:12px;background:rgba(255,255,255,.08);color:#fff;font:600 .92rem/1.45 system-ui,sans-serif;text-align:center}
+.holiday-sale-banner a{color:#f5c842;font-weight:700;text-decoration:underline}
 .home-description { max-width: 650px; margin: 16px auto 0; color: #e3d9f5; font-size: .95rem; }
 .hero .hero__actions { justify-content: center; margin-top: 24px; }
 .hero .preview-note { width: 100%; max-width: 1160px; margin: 42px auto 0; color: #e3d9f5; text-align: left; }

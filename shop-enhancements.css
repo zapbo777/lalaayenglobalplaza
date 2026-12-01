@@ -96,3 +96,9 @@
 .lc-details .pc-ship{font-size:13px}
 .product-actions button.add:not(:disabled){background:#29115f;color:#fff;border:1px solid #29115f;font-weight:800}
 .product-actions button.add:not(:disabled):hover,.product-actions button.add:not(:disabled):focus-visible{background:#f5c842;color:#29115f;border-color:#f5c842}
+
+/* Holiday Sale badge and filter chip (Dec 1, 2026). Sale price only; no prior-price display. */
+.product-badge.holiday-sale{background:#29115f;color:#f5c842;letter-spacing:.04em;text-transform:uppercase}
+.category-chip.sale-chip{border-color:#c9a35a;color:#29115f;background:#fff8e9}
+.category-chip.sale-chip.active{background:#29115f;color:#f5c842;border-color:#29115f}
+.lc-details-sale-badge{display:inline-block;margin:0 0 6px;padding:4px 8px;border-radius:7px;background:#29115f;color:#f5c842;font:800 10px/1.2 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase}

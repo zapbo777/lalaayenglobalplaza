@@ -1758,7 +1758,7 @@
   "description": "Save the Penguin Ice Breaking Game. Details: Save The Penguin Ice Tapping Rescue Game Portable Travel Board Game Camping Fun Game Night Party Game. Style/color as pictured. Recommended for ages 3+. Contains small parts; adult supervision advised. FREE shipping to the US. Ships from China, est. 6-11 business days.",
   "sizes": "",
   "colors": "",
-  "price": 8.99,
+  "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -1773,7 +1773,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5f4cca0bf4e14dd187887a29b4e56f17J.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 8.99,
+  "holidaySale": true
  },
  {
   "id": "item-05eb27bc-09a4-5d5b-a2bd-59894079999c",
@@ -6823,7 +6825,7 @@
   "description": "Bracelet-making kit with clay beads, glossy pearls, letter beads, gold spacers and daisy charms in a storage box. Contains small parts: not for children under 3. Style/color as pictured; if several colors or designs are shown, color/design is assorted. FREE shipping to the US. Ships from China, est. 6-11 business days.",
   "sizes": "",
   "colors": "",
-  "price": 11.99,
+  "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -6837,7 +6839,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sbbd8cea6ea844a4c9ad8e3718bbb30ae1.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 11.99,
+  "holidaySale": true
  },
  {
   "id": "item-0f34cd88-fd19-5503-b9ab-3b85d2c40f58",
@@ -6903,7 +6907,7 @@
   "description": "Compact sewing kit with threads, needles, scissors, tape measure and pins in a zip case. Style/color as pictured; if several colors or designs are shown, color/design is assorted. FREE shipping to the US. Ships from China, est. 6-11 business days.",
   "sizes": "",
   "colors": "",
-  "price": 8.99,
+  "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -6917,7 +6921,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sfca00a0245a646669c50f2ba7b3bbf4fq.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 8.99,
+  "holidaySale": true
  },
  {
   "id": "item-8a444a1c-6bf1-5551-98df-83321c029895",
@@ -8115,7 +8121,7 @@
   "description": "Soft stretchy cotton beanie with little bear ears for newborns and young babies. Approx. 15.5 cm wide x 12.5 cm high (newborn size). Color as shown in the main photo. FREE shipping to the US. Ships from China, est. 6-12 business days.",
   "sizes": "Newborn",
   "colors": "",
-  "price": 7.99,
+  "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -8130,7 +8136,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/H260cb89da84148a4a54e797eb590d1b9o.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 7.99,
+  "holidaySale": true
  },
  {
   "id": "item-d65b2b45-1f6d-56f3-b8c1-3c79319f19d7",
@@ -8358,7 +8366,7 @@
   "description": "A roomy everyday tote with a cheerful all-over floral print. Why you'll like it: Large canvas tote, roomy enough for school, work or errands; All-over floral print; Shoulder straps. Good to know: Style/color as pictured; if several colors are shown, color is assorted unless you note a preference with your order. FREE shipping to the US. Ships from China, est. 6-12 business days.",
   "sizes": "",
   "colors": "",
-  "price": 9.99,
+  "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -8393,7 +8401,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-12 business days."
-  }
+  },
+  "regular_price": 9.99,
+  "holidaySale": true
  },
  {
   "id": "item-28364283-fa57-5c48-99f7-69126126be0c",
@@ -8587,7 +8597,7 @@
   "description": "Casual nylon half-moon hobo bag that can be worn crossbody or on the shoulder. Style/color as pictured; if several colors are shown, color is assorted unless you note a preference with your order. FREE shipping to the US. Ships from China, est. 7-15 business days.",
   "sizes": "",
   "colors": "",
-  "price": 9.99,
+  "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -8602,7 +8612,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9ee0aa1a8ea1491099888921df5a00a2A.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 9.99,
+  "holidaySale": true
  },
  {
   "id": "item-b63931da-81f3-5019-a80d-d4945d9fb4e6",
@@ -10812,7 +10824,7 @@
   "description": "Cozy knitted wine bottle sweater for Christmas dinners, parties and gifts, about 27 x 10 cm. Designs: Santa, Snowman, Reindeer. FREE shipping to the US. Ships from China, est. 6-11 business days.",
   "sizes": "Santa, Snowman, Reindeer",
   "colors": "",
-  "price": 7.99,
+  "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -10827,7 +10839,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S95c7ea47041c4f3aa387ac4b8b2f2626b.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 7.99,
+  "holidaySale": true
  },
  {
   "id": "item-e4900fdd-433c-5b25-8a1d-5394231449a9",
@@ -10866,7 +10880,7 @@
   "description": "Snow-tipped green tinsel garland, about 2 m long and 9 cm wide, with bows, for mantels, doorways, stair rails and party walls. Bow color: red or gold. FREE shipping to the US. Ships from China, est. 6-11 business days.",
   "sizes": "Red Bows, Gold Bows",
   "colors": "",
-  "price": 7.99,
+  "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -10881,7 +10895,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S99ed9ee7440b4c6ea620e041b818f812V.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 7.99,
+  "holidaySale": true
  },
  {
   "id": "item-e678fcec-698c-5924-8ddf-2a997b44ebb5",
@@ -12130,7 +12146,7 @@
   "description": "Thick cable-knit winter beanie with a short visor brim and soft plush fleece lining for warmth, unisex. One size, stretch knit. Colors as pictured: black, gray, navy, wine red, khaki, brown. FREE shipping to the US. Ships from China, est. 7-13 business days.",
   "sizes": "One size",
   "colors": "Black, Gray, Navy, Wine Red, Khaki, Brown",
-  "price": 9.99,
+  "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -12145,7 +12161,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa2a2bdd3a83748eb962fb5e59e64bf4d6.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 9.99,
+  "holidaySale": true
  },
  {
   "id": "item-aeef2636-e40e-516e-a7c5-eff5ad796824",
@@ -12805,7 +12823,7 @@
   "description": "Soft, thick plush fleece pullover for small dogs and cats with a ribbed collar and cuffs and a cute embroidered fruit patch: green avocado, orange lemon, pink grapes or red watermelon. Keeps pets warm on cold days. Please note your pet's weight, chest and back length with your order and we'll match it to the supplier's size chart. FREE shipping to the US. Ships from China, est. 8-12 business days.",
   "sizes": "",
   "colors": "Green, Orange, Pink, Red",
-  "price": 9.99,
+  "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -12820,7 +12838,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9b3fab8cbc844e7e89b37432251a65ceI.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 9.99,
+  "holidaySale": true
  },
  {
   "id": "item-306c66cf-6544-5cb8-824e-66e00cafadcc",
@@ -13183,7 +13203,7 @@
   "description": "Two-piece winter set: chunky knit beanie with a faux-fur pom-pom and a matching plush-lined neck warmer. Fits head circumference about 55-58 cm (21.7-22.8 in). Colors as pictured: gray, wine red, cream, black, navy, khaki. Lining color may vary. FREE shipping to the US. Ships from China, est. 8-12 business days.",
   "sizes": "One size (55-58 cm)",
   "colors": "Gray, Wine Red, Cream, Black, Navy, Khaki",
-  "price": 10.99,
+  "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -13198,7 +13218,9 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sbf633cd0f6ce4de69ded6efb58663c496.jpeg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "regular_price": 10.99,
+  "holidaySale": true
  },
  {
   "id": "item-20a276d2-630b-54b6-9b5a-3cd3194901fb",
@@ -13812,7 +13834,7 @@
   "description": "9-shade eyeshadow palette. The listing names Black Swan, Smoky, Dark Black, and Grey Silver Glitter, and describes a matte finish that is long-lasting and easy to color. Palette as pictured. FREE shipping to the US. Typical delivery about 12 days.",
   "sizes": "9-shade palette",
   "colors": "Smoky palette as pictured",
-  "price": 9.99,
+  "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -13846,7 +13868,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 12 days."
-  }
+  },
+  "regular_price": 9.99,
+  "holidaySale": true
  },
  {
   "id": "item-173c2664-4c4d-5bfa-bcc7-15fafa39e28c",
@@ -15299,7 +15323,7 @@
   "description": "A red Christmas bra and panty set with white fur trim and red bow details. Red bra with white fur trim and a center bow Halter-style straps with bows at the shoulders Matching panty with white fur trim and a red bow Available in sizes S to XL 1 bra and 1 panty FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "S, M, L, XL",
   "colors": "Red",
-  "price": 14.99,
+  "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -15330,7 +15354,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 14.99,
+  "holidaySale": true
  },
  {
   "id": "item-451b75af-83c4-581a-8ebd-703e5de34fe9",
@@ -15385,7 +15411,7 @@
   "description": "A women's two-piece pajama set with a blue long-sleeve Merry Christmas! top and colorful light-bulb print pants. Long-sleeve blue top with a white Merry Christmas! graphic Pants with a colorful Christmas light-bulb print Family-matching design — pairs with the kids set Available in women's sizes S to XL 1 top and 1 pair of pants FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "S, M, L, XL",
   "colors": "Blue",
-  "price": 25.99,
+  "price": 22.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -15416,7 +15442,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 25.99,
+  "holidaySale": true
  },
  {
   "id": "item-d083bcd1-4158-569d-be46-4dd45b256ef9",
@@ -15428,7 +15456,7 @@
   "description": "A kids' two-piece pajama set that matches the women's Christmas Lights family set. Family-matching Christmas pajama design — matches the women's set The collection photo shows colorful light-bulb print pieces alongside the adult blue Merry Christmas! tops Available in kids' sizes 2Y-10Y 1 top and 1 pair of pants FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "2Y-10Y",
   "colors": "Blue",
-  "price": 21.99,
+  "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -15458,7 +15486,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 21.99,
+  "holidaySale": true
  },
  {
   "id": "item-9fbcc04d-22e5-5b57-9160-abfefee0ea25",
@@ -16031,7 +16061,7 @@
   "description": "An oversized pullover hoodie with a sun, moon and star print in cream, mustard, rust, green and purple. Oversized pullover hoodie with a hood Sun, moon and star print Long sleeves 1 hoodie FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "",
   "colors": "As pictured",
-  "price": 25.99,
+  "price": 22.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -16061,7 +16091,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 25.99,
+  "holidaySale": true
  },
  {
   "id": "item-d429882f-9249-54d1-8e02-cceab70e55ae",
@@ -19040,7 +19072,7 @@
   "description": "Six pairs of cozy Christmas-pattern crew socks, an easy stocking stuffer. Six festive designs Soft, stretchy knit Great for gift exchanges 6 pairs of socks Christmas gift idea. Sizes: One size (adult) FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "One size (adult)",
   "colors": "Assorted Christmas prints",
-  "price": 14.99,
+  "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -19075,7 +19107,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 14.99,
+  "holidaySale": true
  },
  {
   "id": "item-ec6f54d4-fa00-58b2-983d-cb20a1ad5140",
@@ -19087,7 +19121,7 @@
   "description": "A 24-day countdown with a little holiday rubber duck behind every door. 24 mini rubber ducks Fun daily surprise Fun for kids and collectors 1 advent box with 24 ducks Christmas gift idea. FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "",
   "colors": "",
-  "price": 16.99,
+  "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -19121,7 +19155,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 16.99,
+  "holidaySale": true
  },
  {
   "id": "item-7b5b50d9-c6b1-5a32-9578-241cf162ba91",
@@ -19271,7 +19307,7 @@
   "description": "Black metal Santa hooks to hang stockings, keys or decor. Sturdy metal Classic Santa silhouettes Wall-mount design 1 set of stocking hooks Christmas gift idea. FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "",
   "colors": "Black",
-  "price": 21.99,
+  "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -19305,7 +19341,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 21.99,
+  "holidaySale": true
  },
  {
   "id": "item-123e21c5-ed5f-58b5-afed-d4d4c7cc2da0",
@@ -19363,7 +19401,7 @@
   "description": "Cute Christmas socks with little magnetic hands that hold together. Magnetic hands link up Holiday designs Fun couple or friend gift 1 pair of socks Christmas gift idea. Sizes: One size FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "One size",
   "colors": "Scarf Red, Scarf White, Scarf Black, Scarf Green, White Beard Black, White Beard Red, Deerhorn Black, Red Nose Black",
-  "price": 8.99,
+  "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -19398,7 +19436,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 8.99,
+  "holidaySale": true
  },
  {
   "id": "item-96255c92-97a6-5be3-8c5a-40e290ea1619",
@@ -19410,7 +19450,7 @@
   "description": "Six holiday-scented oils for diffusers, room sprays or DIY candles. Six festive scents For diffusers and DIY projects Gift-ready box 6 fragrance oils Christmas gift idea. FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "",
   "colors": "",
-  "price": 15.99,
+  "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -19444,7 +19484,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 15.99,
+  "holidaySale": true
  },
  {
   "id": "item-7fc089f1-e3c8-57d9-a7e8-0bfb63181a62",
@@ -19456,7 +19498,7 @@
   "description": "A glowing snow-globe lantern with a holiday scene and music. Light and music USB or 3 AAA batteries (not included) Four holiday scenes 1 lantern 1 USB cable Christmas gift idea. FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "",
   "colors": "Santa with Bear, Santa Riding Reindeer, Snowman, Christmas Tree",
-  "price": 18.99,
+  "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -19491,7 +19533,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 18.99,
+  "holidaySale": true
  },
  {
   "id": "item-30b69977-1a41-5b16-857f-b0aaaaf9af44",
@@ -20009,7 +20053,7 @@
   "description": "A chunky cable-knit pullover with a mock neck and cropped length. Classic cable knit Mock neck Cropped fit 1 sweater Sizes: L, XL, 2XL FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "L, XL, 2XL",
   "colors": "Camel",
-  "price": 21.99,
+  "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -20041,7 +20085,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 21.99,
+  "holidaySale": true
  },
  {
   "id": "item-f183c287-4ad0-5136-8ced-5b5f695a2175",
@@ -20053,7 +20099,7 @@
   "description": "A bold striped crew-neck sweater with a relaxed cropped fit. Bold black and white stripes Crew neck Cropped, relaxed fit 1 sweater Sizes: L, XL, 2XL FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "L, XL, 2XL",
   "colors": "Black and white stripe",
-  "price": 19.99,
+  "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -20086,7 +20132,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 19.99,
+  "holidaySale": true
  },
  {
   "id": "item-7c68635a-84de-543c-a3f8-d260fcb80382",
@@ -20776,7 +20824,7 @@
   "description": "Six warm autumn home-fragrance oils for your diffuser or aroma accessories. Six cozy scents 10 ml each Gift-ready box 6 fragrance oils (10 ml each) FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "",
   "colors": "",
-  "price": 11.99,
+  "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -20809,7 +20857,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 11.99,
+  "holidaySale": true
  },
  {
   "id": "item-92b07765-6a35-5319-a7ba-801080bb7a4f",
@@ -21208,7 +21258,7 @@
   "description": "Warm, zip-up ankle boots with a faux-fur lining and a sturdy tread sole, in black or apricot. Faux-fur lining for cold days Side zipper for easy on and off Grippy winter sole 1 pair of boots Sizes: EU 35-44 FREE shipping to the US. Typical delivery about 7-14 business days.",
   "sizes": "EU 35-44",
   "colors": "Black, Apricot",
-  "price": 22.99,
+  "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -21247,7 +21297,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 7-14 business days."
-  }
+  },
+  "regular_price": 22.99,
+  "holidaySale": true
  },
  {
   "id": "item-6441c5e6-baf2-5837-82da-c5b02be54130",
@@ -21738,7 +21790,7 @@
   "description": "A 29-shade eyeshadow palette with matte and shimmer shades plus a row of glitter pans, in a slim case with a tropical-print lid. 29 shades in one palette: matte, shimmer and glitter Choose Set 01 (warm neutrals and browns) or Set 02 (bright pinks, blues and greens) Soft, blendable powder for everyday or party looks 1 eyeshadow palette, 29 shades (case about 15.3 x 11.2 cm) FREE shipping to the US. Ships from a US warehouse; typical delivery about 4-8 business days.",
   "sizes": "",
   "colors": "Set 01 (warm neutrals), Set 02 (brights)",
-  "price": 18.99,
+  "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -21773,7 +21825,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from a US warehouse; typical delivery about 4-8 business days."
-  }
+  },
+  "regular_price": 18.99,
+  "holidaySale": true
  },
  {
   "id": "item-8d023e5e-3e04-5415-8e59-c4ebba267a8b",
@@ -21785,7 +21839,7 @@
   "description": "One click-style pen with four shades for eyeliner, eyebrow, lip liner and highlighter. Click down the shade you need, then click it back. 4 makeup tools in one pen Creamy, easy-to-blend shades Travel size, about 14 x 2 cm, fits in a makeup bag 1 four-in-one makeup pen FREE shipping to the US. Ships from a US warehouse; typical delivery about 4-8 business days.",
   "sizes": "",
   "colors": "Mint green pen",
-  "price": 16.99,
+  "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -21819,7 +21873,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from a US warehouse; typical delivery about 4-8 business days."
-  }
+  },
+  "regular_price": 16.99,
+  "holidaySale": true
  },
  {
   "id": "item-fa468965-8ec1-55d3-93f8-488ec48555b6",
@@ -21831,7 +21887,7 @@
   "description": "A hands-on spelling game for preschoolers: look at a picture card, find the magnetic letters and spell the word on the board. Practice letters, phonics and new words Two full a-z sets of lowercase magnetic letters Dry-erase pages for tracing and writing practice 1 magnetic spelling workbook 52 lowercase magnetic letters (2 a-z sets) 30 double-sided picture-word flash cards 1 dry-erase marker 1 word-cover strip FREE shipping to the US. Ships from a US warehouse; typical delivery about 3-7 business days.",
   "sizes": "",
   "colors": "Blue",
-  "price": 14.99,
+  "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -21871,7 +21927,9 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from a US warehouse; typical delivery about 3-7 business days."
-  }
+  },
+  "regular_price": 14.99,
+  "holidaySale": true
  },
  {
   "id": "item-d8ca6226-8b77-54bb-a7bf-37212ef70adc",
@@ -21930,7 +21988,7 @@
   "description": "Soft, drapey khaki pants with an elastic drawstring waist, a straight leg and side pockets. Easy to wear for everyday errands or a casual day out. 97% polyester and 3% spandex with a smooth, wrinkle-resistant drape Elastic waist with a drawstring you can adjust Straight-leg cut with side pockets 1 pair of pants Sizes: S, M, L, XL, XXL Color: khaki FREE shipping to the US. Ships from a US warehouse; typical delivery about 5-7 business days.",
   "sizes": "S, M, L, XL, XXL",
   "colors": "Khaki",
-  "price": 17.99,
+  "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
   "status": "ready",
@@ -21966,6 +22024,8 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from a US warehouse; typical delivery about 5-7 business days."
-  }
+  },
+  "regular_price": 17.99,
+  "holidaySale": true
  }
 ]
