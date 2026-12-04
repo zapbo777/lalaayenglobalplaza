@@ -22163,5 +22163,40 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-9d582f62-e792-408b-8534-e65e2ccce84f",
+  "store": "thrift-store",
+  "title": "Preloved Black Midi Bodycon Dress with Cream Trim, Size L (SHEIN)",
+  "category": "Women’s Dresses",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved black midi bodycon dress in good condition. Brand: SHEIN. Size L (EU 40/42, US 8/10). Cream contrast trim at the neckline, flutter short sleeves and hem, a criss-cross cream band at the waist, a back zipper, and a back slit. The tag lists 5% elastane; the rest of the fabric is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "L (EU 40/42, US 8/10)",
+  "colors": "Black with cream contrast trim",
+  "price": 5.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved black midi bodycon dress in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: SHEIN",
+      "Size L (EU 40/42, US 8/10)",
+      "Cream contrast trim at the neckline, flutter short sleeves and hem, and a criss-cross cream band at the waist",
+      "Back zipper and a back slit",
+      "The tag lists 5% elastane; the rest of the fabric is not stated here",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
