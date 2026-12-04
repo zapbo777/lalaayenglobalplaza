@@ -22095,5 +22095,39 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-2e38a2fc-1bb4-42e7-ad07-834f706db2e2",
+  "store": "thrift-store",
+  "title": "Preloved Kids' Camo Monster Truck Button-Up Shirt, Size 8 (365 Kids from Garanimals)",
+  "category": "Kids & Babies",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved kids' long-sleeve camo button-up shirt in good condition. Brand: 365 Kids from Garanimals. Size 8 (kids). Camouflage print with tonal monster trucks all over, plus three colorful trucks near the front hem. Collar, button cuffs, and a curved hem. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "8 (kids)",
+  "colors": "Camouflage with monster truck print",
+  "price": 3.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved kids' long-sleeve camo button-up shirt in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: 365 Kids from Garanimals",
+      "Size 8 (kids)",
+      "Camouflage print with tonal monster trucks all over, plus three colorful trucks near the front hem",
+      "Collar, button cuffs, and a curved hem",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
