@@ -22129,5 +22129,39 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-cc4029c1-6f6d-4423-ac4d-ea7913341de2",
+  "store": "thrift-store",
+  "title": "Preloved Long-Sleeve Ribbed Knit Tie-Front Top, Size 16 (dip)",
+  "category": "Women’s Tops",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved long-sleeve ribbed knit top in good condition. Brand: dip. Size 16, as shown on the tag. Crew neck, tie-front hem, and a navy/heather grid pattern with burgundy stripes. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "16",
+  "colors": "Navy/heather grid with burgundy stripes",
+  "price": 3.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved long-sleeve ribbed knit top in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: dip",
+      "Size 16, as shown on the tag",
+      "Crew neck and tie-front hem",
+      "Navy/heather grid pattern with burgundy stripes",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
