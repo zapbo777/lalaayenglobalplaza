@@ -22301,5 +22301,42 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-c0dffc70-f0b2-4423-8529-36e5ab4a0844",
+  "store": "thrift-store",
+  "title": "Preloved Black Maternity Leggings with Gray Floral Sides, One Size (Feather Maternity)",
+  "category": "Women’s Bottoms",
+  "subcategory": "Maternity",
+  "condition": "Preloved, good condition",
+  "description": "Preloved black maternity leggings in good condition. Brand: Feather Maternity. Size: One Size Fits All. Over-the-belly high waistband, with a gray floral and dot print down the sides. The tag lists 95% polyester / 5% spandex. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "One Size Fits All",
+  "colors": "Black with gray floral and dot print on the sides",
+  "price": 3.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "assets/thrift/feather-maternity-leggings-styled.jpg",
+  "images": [
+   "assets/thrift/feather-maternity-leggings-styled.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved black maternity leggings in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Feather Maternity",
+      "Size: One Size Fits All",
+      "Over-the-belly high waistband",
+      "Gray floral and dot print down the sides",
+      "The tag lists 95% polyester / 5% spandex",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
