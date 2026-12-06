@@ -22356,7 +22356,9 @@
   "visibilityStatus": "hidden",
   "image": "assets/thrift/joe-b-jumpsuit-styled.jpg",
   "images": [
-   "assets/thrift/joe-b-jumpsuit-styled.jpg"
+   "assets/thrift/joe-b-jumpsuit-styled.jpg",
+   "assets/thrift/joe-b-jumpsuit-strap-flaw.jpg",
+   "assets/thrift/joe-b-jumpsuit-tag.jpg"
   ],
   "merchantUrl": "",
   "isSample": false,
