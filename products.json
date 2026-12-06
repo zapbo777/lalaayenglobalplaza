@@ -22198,5 +22198,39 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-195f8dca-fd26-42e3-8d71-6a8c6a8a2af6",
+  "store": "thrift-store",
+  "title": "Preloved Aqua/Turquoise Halter-Style Top, Size S (Mud Pie)",
+  "category": "Women’s Tops",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved aqua/turquoise sleeveless high-neck (halter-style) top in good condition. Brand: Mud Pie. Size S (4-6). Keyhole front, a tassel tie at the neck, a gathered yoke, and a textured crepe-look woven fabric. Fiber content is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "S (4-6)",
+  "colors": "Aqua/turquoise",
+  "price": 3.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved aqua/turquoise sleeveless high-neck (halter-style) top in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Mud Pie",
+      "Size S (4-6)",
+      "Keyhole front, tassel tie at the neck, and a gathered yoke",
+      "Textured crepe-look woven fabric; fiber content is not stated here",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
