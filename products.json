@@ -22378,5 +22378,41 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-c5bb0173-3198-4927-ae0f-cf78680fbdd3",
+  "store": "thrift-store",
+  "title": "Preloved Black Floral Swing Cami Top, No Tag, Fits Like a Small",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved floral swing cami top in good condition. No tag, so no brand or fabric is known; fits like a Small. Black with a red, orange and green ditsy floral print, thin straps, a scoop back, and a flowy trapeze hem. The leggings and shoes in the photo are not included. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "No tag, fits like a Small",
+  "colors": "Black with a red, orange and green ditsy floral print",
+  "price": 2.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "assets/thrift/floral-swing-cami-styled.jpg",
+  "images": [
+   "assets/thrift/floral-swing-cami-styled.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved floral swing cami top in good condition. The leggings and shoes in the photo are not included.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "No tag, so no brand or fabric is known; fits like a Small",
+      "Black with a red, orange and green ditsy floral print",
+      "Thin straps, a scoop back, and a flowy trapeze hem",
+      "The leggings and shoes in the photo are not included",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
