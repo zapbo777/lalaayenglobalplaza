@@ -22309,8 +22309,8 @@
   "category": "Women’s Bottoms",
   "subcategory": "Maternity",
   "condition": "Preloved, good condition",
-  "description": "Preloved black maternity leggings in good condition. Brand: Feather Maternity. Size: One Size Fits All. Over-the-belly high waistband, with a gray floral and dot print down the sides. The tag lists 95% polyester / 5% spandex. One-of-a-kind preloved piece; quantity is 1.",
-  "sizes": "One Size Fits All",
+  "description": "Preloved black maternity leggings in good condition. Brand: Feather Maternity. Size: One Size Fit All, as shown on the tag. Over-the-belly high waistband, with a gray floral and dot print down the sides. The tag lists 95% polyester / 5% spandex. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "One Size Fit All",
   "colors": "Black with gray floral and dot print on the sides",
   "price": 3.0,
   "stock": 1,
@@ -22318,7 +22318,8 @@
   "visibilityStatus": "hidden",
   "image": "assets/thrift/feather-maternity-leggings-styled.jpg",
   "images": [
-   "assets/thrift/feather-maternity-leggings-styled.jpg"
+   "assets/thrift/feather-maternity-leggings-styled.jpg",
+   "assets/thrift/feather-maternity-leggings-tag.jpg"
   ],
   "merchantUrl": "",
   "isSample": false,
@@ -22329,7 +22330,7 @@
      "h": "Details",
      "items": [
       "Brand: Feather Maternity",
-      "Size: One Size Fits All",
+      "Size: One Size Fit All, as shown on the tag",
       "Over-the-belly high waistband",
       "Gray floral and dot print down the sides",
       "The tag lists 95% polyester / 5% spandex",
@@ -22353,8 +22354,10 @@
   "stock": 1,
   "status": "draft",
   "visibilityStatus": "hidden",
-  "image": "",
-  "images": [],
+  "image": "assets/thrift/joe-b-jumpsuit-styled.jpg",
+  "images": [
+   "assets/thrift/joe-b-jumpsuit-styled.jpg"
+  ],
   "merchantUrl": "",
   "isSample": false,
   "copy": {
