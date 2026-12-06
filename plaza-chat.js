@@ -107,6 +107,10 @@
   var PAGE_TOPIC = { 'party-shop': 'party', 'creative-studio': 'videos', 'portrait-studio': 'portraits', 'author-bookstore': 'books', 'preloved-books': 'books', 'ambassador': 'ambassador' };
 
   function fallback(q) {
+    var aboutThrift=pageId==='thrift-store'||/(thrift|iron thrift|trip store)/i.test(q);
+    if(aboutThrift&&/(how long|shipping|deliver|arrive|ship|env[ií]o|entrega|free ship|dating|darating)/i.test(q)){
+      return 'At the Lala Iron Thrift Store, US shipping is free on Thrift orders of $25 and up. This store is coming soon and is not taking orders yet. Other Plaza shops still include free shipping in the product price.';
+    }
     for (var i = 0; i < KEYS.length; i++) if (KEYS[i][0].test(q)) return SHOP[KEYS[i][1]][1];
     if (/(portrait|larawan|retrato)/i.test(q)) return TOPICS.portraits[0][1];
     if (/(video|vid)/i.test(q)) return TOPICS.videos[0][1];

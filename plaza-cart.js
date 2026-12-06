@@ -16,6 +16,8 @@
   var usd=function(n){return fmt(n,'USD');};
   function count(){return load().reduce(function(s,x){return s+x.qty;},0);}
   function subtotal(){return load().reduce(function(s,x){return s+x.qty*Number(x.price||0);},0);}
+  function isThriftLine(x){return !!(x&&x.store==='thrift-store');}
+  function thriftSubtotal(){return load().reduce(function(s,x){return s+(isThriftLine(x)?x.qty*Number(x.price||0):0);},0);}
   function lineKey(x){return x.id+'|'+(x.size||'')+'|'+(x.color||'');}
   function isDigitalLine(x){return !!(x&&(x.digital===true||/^item-lala-personalized-song/.test(x.id||'')));}
   function signedIn(){return !!(window.LalaAuth&&window.LalaAuth.user);}
@@ -100,6 +102,13 @@
     var allDig=c.length&&c.every(isDigitalLine),anyDig=c.some(isDigitalLine);
     var nt=document.querySelector('#lc-drawer .lc-note'),sub=document.querySelector('#lc-square .lc-btn-sub');
     if(nt){if(!nt.getAttribute('data-phys'))nt.setAttribute('data-phys',nt.innerHTML);nt.innerHTML=allDig?'<strong>Delivered by email as an MP3 within 3 days. One free revision within 7 days. No refund after delivery; full refund if we can\'t deliver.</strong> Prices are charged in US dollars; other currencies are an approximate guide.':nt.getAttribute('data-phys')+(anyDig?' Songs: Delivered by email as an MP3 within 3 days. One free revision within 7 days. No refund after delivery; full refund if we can\'t deliver.':'');}
+    var ts=document.getElementById('lc-thrift-ship');
+    var hasThrift=c.some(isThriftLine);
+    if(hasThrift&&!allDig&&nt){
+      if(!ts){ts=el('p',{id:'lc-thrift-ship',class:'lc-note'});nt.parentNode.insertBefore(ts,nt.nextSibling);}
+      var tsub=thriftSubtotal();
+      ts.innerHTML=tsub>=25?'<strong>Thrift Store:</strong> Free US shipping on this Thrift order ($25 minimum reached).':'<strong>Thrift Store:</strong> Free US shipping on Thrift Store orders of $25 and up.';
+    }else if(ts){ts.remove();}
     if(sub)sub.style.display=allDig?'none':'';
     var st=byId('lc-subtotal');if(st){st.setAttribute('data-usd',String(subtotal()));st.textContent=usd(subtotal())+' USD';}
     var co=byId('lc-checkout');if(co)co.disabled=!c.length;var sq=byId('lc-square');if(sq)sq.disabled=!c.length;var em=byId('lc-email');if(em)em.disabled=!c.length;
