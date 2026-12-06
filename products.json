@@ -22266,5 +22266,40 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-4e4cceae-07ba-482b-b73d-243c2171c18b",
+  "store": "thrift-store",
+  "title": "Preloved Kids' Navy Sports-Print Footed Sleeper, Size 4T (Garanimals)",
+  "category": "Kids & Babies",
+  "subcategory": "Sleepwear",
+  "condition": "Preloved, good condition",
+  "description": "Preloved kids' navy fleece footed sleeper (one-piece pajamas) in good condition. Brand: Garanimals. Size 4T. All-over sports print with footballs, basketballs, baseballs, soccer balls, and \"10\"/\"01\" numbers. Front zipper with a snap tab at the neck, and ribbed cuffs. The tag says \"Flame Resistant\" and 100% polyester. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "4T",
+  "colors": "Navy with sports print",
+  "price": 3.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved kids' navy fleece footed sleeper (one-piece pajamas) in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Garanimals",
+      "Size 4T",
+      "All-over sports print with footballs, basketballs, baseballs, soccer balls, and \"10\"/\"01\" numbers",
+      "Front zipper with a snap tab at the neck, and ribbed cuffs",
+      "The tag says \"Flame Resistant\" and 100% polyester",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
