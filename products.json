@@ -22232,5 +22232,39 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-90ca9a49-2e09-41f0-a3b7-9d05538314ad",
+  "store": "thrift-store",
+  "title": "Preloved Black and White Houndstooth Pixie Ankle Pants, Size 2 Petite (Old Navy)",
+  "category": "Women’s Bottoms",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved black and white houndstooth skinny ankle pants in good condition. Brand: Old Navy. Style: Pixie. Size 2 Petite. Front slant pockets and back welt pockets. The tag lists 95% cotton and 5% spandex/elastane. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "2 Petite",
+  "colors": "Black and white houndstooth",
+  "price": 3.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved black and white houndstooth skinny ankle pants in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Old Navy. Style: Pixie",
+      "Size 2 Petite",
+      "Front slant pockets and back welt pockets",
+      "The tag lists 95% cotton and 5% spandex/elastane",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
