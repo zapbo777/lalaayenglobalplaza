@@ -22301,5 +22301,77 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-c0dffc70-f0b2-4423-8529-36e5ab4a0844",
+  "store": "thrift-store",
+  "title": "Preloved Black Maternity Leggings with Gray Floral Sides, One Size (Feather Maternity)",
+  "category": "Women’s Bottoms",
+  "subcategory": "Maternity",
+  "condition": "Preloved, good condition",
+  "description": "Preloved black maternity leggings in good condition. Brand: Feather Maternity. Size: One Size Fits All. Over-the-belly high waistband, with a gray floral and dot print down the sides. The tag lists 95% polyester / 5% spandex. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "One Size Fits All",
+  "colors": "Black with gray floral and dot print on the sides",
+  "price": 3.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "assets/thrift/feather-maternity-leggings-styled.jpg",
+  "images": [
+   "assets/thrift/feather-maternity-leggings-styled.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved black maternity leggings in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Feather Maternity",
+      "Size: One Size Fits All",
+      "Over-the-belly high waistband",
+      "Gray floral and dot print down the sides",
+      "The tag lists 95% polyester / 5% spandex",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "item-98f90d99-3b43-4815-aa24-c79d37e3397f",
+  "store": "thrift-store",
+  "title": "Preloved Halter-Neck Wide-Leg Jumpsuit, Black with Aqua Print (JOE B)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, with a small fray/tear on one halter strap",
+  "description": "Preloved halter-neck wide-leg jumpsuit. Brand: JOE B by Joe Benbasset. Size not shown on the tag photo. Wrap/V front, an elastic waist, and a black print with white and aqua dash-and-dot stripes. Preloved condition, with a small fray/tear on one halter strap, shown in the photos. Fabric is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "Size not shown on tag photo",
+  "colors": "Black with white and aqua dash-and-dot stripes",
+  "price": 2.0,
+  "stock": 1,
+  "status": "draft",
+  "visibilityStatus": "hidden",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved halter-neck wide-leg jumpsuit, with a small fray/tear on one halter strap.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: JOE B by Joe Benbasset",
+      "Size not shown on the tag photo",
+      "Halter neck, wrap/V front, elastic waist, and wide legs",
+      "Black print with white and aqua dash-and-dot stripes",
+      "Preloved condition, with a small fray/tear on one halter strap, shown in the photos",
+      "Fabric is not stated here; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
