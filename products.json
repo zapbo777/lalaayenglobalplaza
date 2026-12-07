@@ -22040,8 +22040,8 @@
   "colors": "Yellow",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "",
   "images": [],
   "merchantUrl": "",
@@ -22074,8 +22074,8 @@
   "colors": "Cream/white with polka dots",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "",
   "images": [],
   "merchantUrl": "",
@@ -22108,8 +22108,8 @@
   "colors": "Camouflage with monster truck print",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "",
   "images": [],
   "merchantUrl": "",
@@ -22142,8 +22142,8 @@
   "colors": "Navy/heather grid with burgundy stripes",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "",
   "images": [],
   "merchantUrl": "",
@@ -22176,8 +22176,8 @@
   "colors": "Black with cream contrast trim",
   "price": 5.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "",
   "images": [],
   "merchantUrl": "",
@@ -22211,8 +22211,8 @@
   "colors": "Aqua/turquoise",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "",
   "images": [],
   "merchantUrl": "",
@@ -22245,8 +22245,8 @@
   "colors": "Black and white houndstooth",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "",
   "images": [],
   "merchantUrl": "",
@@ -22279,8 +22279,8 @@
   "colors": "Navy with sports print",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "",
   "images": [],
   "merchantUrl": "",
@@ -22314,8 +22314,8 @@
   "colors": "Black with gray floral and dot print on the sides",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "assets/thrift/feather-maternity-leggings-styled.jpg",
   "images": [
    "assets/thrift/feather-maternity-leggings-styled.jpg",
@@ -22352,8 +22352,8 @@
   "colors": "Black with white and aqua dash-and-dot stripes",
   "price": 2.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "assets/thrift/joe-b-jumpsuit-styled.jpg",
   "images": [
    "assets/thrift/joe-b-jumpsuit-styled.jpg",
@@ -22391,8 +22391,8 @@
   "colors": "Black with a red, orange and green ditsy floral print",
   "price": 2.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "assets/thrift/floral-swing-cami-styled.jpg",
   "images": [
    "assets/thrift/floral-swing-cami-styled.jpg"
@@ -22427,8 +22427,8 @@
   "colors": "Teal feather and paisley print on black",
   "price": 3.0,
   "stock": 1,
-  "status": "draft",
-  "visibilityStatus": "hidden",
+  "status": "ready",
+  "visibilityStatus": "Published",
   "image": "assets/thrift/planet-gold-shrug-styled.jpg",
   "images": [
    "assets/thrift/planet-gold-shrug-styled.jpg",
@@ -22448,6 +22448,108 @@
       "Teal feather and paisley print on black",
       "Smocked ruffle stand collar and front edges, short puff sleeves with elastic cuffs, and a smocked hem",
       "The white tank and black pants in the photo are not included",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "item-1265d31a-250c-4a7d-bfdd-994efaa10b48",
+  "store": "thrift-store",
+  "title": "Preloved Black Short-Sleeve Blouse with White Bird Print, Size M (MY MICHELLE)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved black short-sleeve blouse in good condition. Brand: MY MICHELLE. Size M, made in China. All-over white swallow/bird print, a zip V-neck front, cap/rolled sleeves, and a curved hem. The tag shows no fabric, so fabric is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "M",
+  "colors": "Black with an all-over white swallow/bird print",
+  "price": 4.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved black short-sleeve blouse in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: MY MICHELLE",
+      "Size M, made in China",
+      "All-over white swallow/bird print, a zip V-neck front, cap/rolled sleeves, and a curved hem",
+      "The tag shows no fabric, so fabric is not stated here",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "item-a04220c4-c300-4e8b-a203-fe15314da17f",
+  "store": "thrift-store",
+  "title": "Preloved Orange Sleeveless Button-Up Blouse, No Tag, Fits Like a Women's Small",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved women's sleeveless button-up blouse in good condition. No tag, so no brand or fabric is known; fits like a women's Small. Orange with a small cream heart/dot print, a contrasting coral pointed collar, black buttons, a gathered yoke, and a flowy high-low hem. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "No tag, fits like a women's Small",
+  "colors": "Orange with a small cream heart/dot print and a coral pointed collar",
+  "price": 3.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved women's sleeveless button-up blouse in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "No tag, so no brand or fabric is known; fits like a women's Small",
+      "Orange with a small cream heart/dot print",
+      "Contrasting coral pointed collar, black buttons, a gathered yoke, and a flowy high-low hem",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "id": "item-53670369-8ebd-4711-b053-56dd6da287b5",
+  "store": "thrift-store",
+  "title": "Preloved Burgundy V-Neck Top with Flutter Sleeves, Size S (Collective Concepts)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved women's burgundy V-neck top in good condition. Brand: Collective Concepts. Size S, made in Vietnam. Tiny cream star/dot print, layered flutter sleeves, lace-trim panels down the front, and a flowy hem. Fabric is not stated here. The necklace in the photo isn't included. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "S",
+  "colors": "Burgundy with a tiny cream star/dot print",
+  "price": 3.5,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "",
+  "images": [],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved women's burgundy V-neck top in good condition. The necklace in the photo isn't included.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Collective Concepts",
+      "Size S, made in Vietnam",
+      "Tiny cream star/dot print, layered flutter sleeves, lace-trim panels down the front, and a flowy hem",
+      "Fabric is not stated here",
+      "The necklace in the photo isn't included",
       "Condition: preloved, good condition; quantity is 1"
      ]
     }
