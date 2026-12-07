@@ -64,7 +64,7 @@ const esc = str => String(str ?? '').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&
 const fields=['brand','offer','audience','pain','benefit','proof','platform','length','cta','site','source'];
 const presets={
  song:{brand:'Lala Ayen',offer:'a personalized song made just for you',audience:'people shopping for meaningful birthday, wedding, or anniversary gifts',pain:'finding a gift that truly feels personal',benefit:'turn their favorite memories into a custom song',proof:'$25 · MP3 emailed in 3 days',platform:'Facebook Reels',length:'15',cta:'Visit Lala Ayen Global Plaza to order',site:'https://lalaayenglobalplaza.com',source:''},
- plaza:{brand:'Lala Ayen Global Plaza',offer:'an international online shopping mall',audience:'busy online shoppers looking for different kinds of gifts and everyday items',pain:'visiting too many websites just to browse different products',benefit:'browse a wide variety of products in one online mall',proof:'',platform:'Facebook Reels',length:'15',cta:'Explore Lala Ayen Global Plaza',site:'https://lalaayenglobalplaza.com',source:''}
+ plaza:{brand:'Lala Ayen Global Plaza',offer:'an online shopping mall',audience:'busy online shoppers looking for different kinds of gifts and everyday items',pain:'visiting too many websites just to browse different products',benefit:'browse a wide variety of products in one online mall',proof:'',platform:'Facebook Reels',length:'15',cta:'Explore Lala Ayen Global Plaza',site:'https://lalaayenglobalplaza.com',source:''}
 };
 let state={tab:'hooks',hooks:[],selected:0,brief:null,saved:readSaved(),runs:0,evaluation:null,projects:[]};
 let cloudUser=null,pushTimer=0,pushToast=false;
