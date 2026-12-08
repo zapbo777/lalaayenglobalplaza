@@ -22593,5 +22593,43 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-83d23746-9765-45f6-b87a-f82ca0ca6fe2",
+  "store": "thrift-store",
+  "title": "Preloved Blue and White Striped Off-Shoulder Blouse, No Tag, Fits Women's Small",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved blue and white vertical-striped off-shoulder blouse in good condition. No tag; fits women's small (per seller). White floral crochet/lace trim neckline and 3/4 sleeves with tie cuffs. No brand or fabric is stated. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "No tag; fits women's small (per seller)",
+  "colors": "Blue and white vertical stripes with white floral crochet trim",
+  "price": 3.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/stripe-offshoulder-blouse-main.jpg",
+  "images": [
+   "assets/thrift/stripe-offshoulder-blouse-main.jpg",
+   "assets/thrift/stripe-offshoulder-blouse-front2.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved blue and white vertical-striped off-shoulder blouse in good condition. No tag; fits women's small (per seller).",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "No tag; fits women's small (per seller).",
+      "Blue and white vertical stripes",
+      "White floral crochet/lace trim neckline",
+      "3/4 sleeves with tie cuffs",
+      "No brand or fabric is stated",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
