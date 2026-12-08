@@ -22555,5 +22555,43 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-29512fb3-4afc-407c-9b1c-73a93d8a2211",
+  "store": "thrift-store",
+  "title": "Preloved Racerback Tunic Tank, Yellow Teal and Pink Leopard Print, Size S (philosophy)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved women's racerback tank, made like a loose tunic, in good condition. Brand: philosophy (Republic Clothing). Size S, made in Vietnam. Front print of yellow, teal and pink leopard spots and stripes, with black trim. Black jersey back with a twisted-knot racerback, and a curved hem. Fabric is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "S",
+  "colors": "Yellow teal and pink leopard spots and stripes with black trim",
+  "price": 2.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/philosophy-racerback-tank-styled.jpg",
+  "images": [
+   "assets/thrift/philosophy-racerback-tank-styled.jpg",
+   "assets/thrift/philosophy-racerback-tank-tag.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved women's racerback tank, made like a loose tunic, in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: philosophy (Republic Clothing)",
+      "Size S, made in Vietnam",
+      "Front print of yellow, teal and pink leopard spots and stripes, with black trim",
+      "Black jersey back with a twisted-knot racerback, and a curved hem",
+      "Fabric is not stated here",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
