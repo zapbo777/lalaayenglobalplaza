@@ -22670,5 +22670,44 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-6c4ae9d8-3e9f-47ba-8de6-ff34e9388119",
+  "store": "thrift-store",
+  "title": "Preloved Black Long-Sleeve Blouse with Sequin Candy Cane Heart, Size M (7/9) Juniors (Jerry Leigh)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved black crewneck raglan-sleeve blouse in good condition, with a holiday candy cane heart look. Brand: Jerry Leigh. Size M (7/9) juniors, made in China. Red, silver and gold sequin candy cane heart on the front. The care tag lists 62% polyester, 34% rayon, 4% spandex. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "Size M (7/9) juniors",
+  "colors": "Black with a red silver and gold sequin candy cane heart",
+  "price": 2.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/jerry-leigh-candycane-blouse-front.jpg",
+  "images": [
+   "assets/thrift/jerry-leigh-candycane-blouse-front.jpg",
+   "assets/thrift/jerry-leigh-candycane-blouse-back.jpg",
+   "assets/thrift/jerry-leigh-candycane-blouse-tag.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved black crewneck raglan-sleeve blouse in good condition, with a holiday candy cane heart look.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Jerry Leigh",
+      "Size M (7/9) juniors, made in China",
+      "Black crewneck with raglan sleeves",
+      "Red, silver and gold sequin candy cane heart on the front",
+      "The care tag lists 62% polyester, 34% rayon, 4% spandex",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
