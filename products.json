@@ -22631,5 +22631,44 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-ebc9ab6f-1127-4164-a15f-a351ee7c9895",
+  "store": "thrift-store",
+  "title": "Preloved Multicolor Paisley Jogger Pants, Size M (Ambiance Apparel)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved multicolor paisley print jogger/harem pants in good condition. Brand: Ambiance Apparel. Size M, made in China. Elastic waist, a tie-front drawstring, and cuffed ankles. Fabric is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "M",
+  "colors": "Multicolor paisley print",
+  "price": 3.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/ambiance-paisley-pants-front.jpg",
+  "images": [
+   "assets/thrift/ambiance-paisley-pants-front.jpg",
+   "assets/thrift/ambiance-paisley-pants-back.jpg",
+   "assets/thrift/ambiance-paisley-pants-tag.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved multicolor paisley print jogger/harem pants in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Ambiance Apparel",
+      "Size M, made in China",
+      "Multicolor paisley print",
+      "Elastic waist, a tie-front drawstring, and cuffed ankles",
+      "Fabric is not stated here",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
