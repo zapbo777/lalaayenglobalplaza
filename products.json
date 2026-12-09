@@ -22747,5 +22747,43 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-e23ece64-e1bf-4afd-9d87-39e6d4aee03e",
+  "store": "thrift-store",
+  "title": "Preloved Kids' Black Spider-Man Pullover Hoodie, Size 8 (MARVEL)",
+  "category": "Clothing",
+  "subcategory": "Kids",
+  "condition": "Preloved, good condition",
+  "description": "Preloved black kids' pullover hoodie in good condition. Brand: MARVEL Spider-Man. Size 8, made in China. A red Spider-Man and \"SPIDER-MAN\" lettering on the front, plus spider and spider-web patches on one sleeve, and a kangaroo pocket. The content tag lists body 55% cotton / 45% polyester and hood lining 55% cotton / 45% polyester. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "8",
+  "colors": "Black with red and white Spider-Man graphics",
+  "price": 4.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/spiderman-kids-hoodie-frontback.jpg",
+  "images": [
+   "assets/thrift/spiderman-kids-hoodie-frontback.jpg",
+   "assets/thrift/spiderman-kids-hoodie-tag.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved black kids' pullover hoodie in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: MARVEL Spider-Man",
+      "Size 8, made in China",
+      "Red Spider-Man and \"SPIDER-MAN\" lettering on the front",
+      "Spider and spider-web patches on one sleeve, and a kangaroo pocket",
+      "The content tag lists body 55% cotton / 45% polyester and hood lining 55% cotton / 45% polyester",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
