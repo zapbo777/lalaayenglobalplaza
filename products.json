@@ -22785,5 +22785,42 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-eee0f729-03ce-46db-b540-2e4ca197b446",
+  "store": "thrift-store",
+  "title": "Preloved Black Long-Sleeve Floral Blouse with Lace-Up V-Neck, Size M (MM by My Michelle)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved black long-sleeve blouse in good condition. Brand: MM by My Michelle. Size M, made in Vietnam. Pink, coral and burgundy floral print, with a lace-up split V-neck and a printed border stripe down the front opening. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "M",
+  "colors": "Black with a pink-coral-burgundy floral print",
+  "price": 3.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/mm-my-michelle-floral-blouse-frontback.jpg",
+  "images": [
+   "assets/thrift/mm-my-michelle-floral-blouse-frontback.jpg",
+   "assets/thrift/mm-my-michelle-floral-blouse-tag.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved black long-sleeve blouse in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: MM by My Michelle",
+      "Size M, made in Vietnam",
+      "Black with a pink-coral-burgundy floral print",
+      "Lace-up split V-neck, with a printed border stripe down the front opening",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
