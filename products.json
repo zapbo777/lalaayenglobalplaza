@@ -22709,5 +22709,43 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-8cd9277f-4cfa-417e-a627-2dffb149747f",
+  "store": "thrift-store",
+  "title": "Preloved Sleeveless Blouse, Cream Purple and Peach Abstract Print, Size S (Daniel Rainn)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved sleeveless blouse in good condition. Brand: Daniel Rainn. Size S, made in China. Cream, purple, peach and black abstract animal-style print, with flutter/ruffle cap sleeves, a ruffled split V-neck, a smocked yoke, pintuck pleats, and a button placket. Fabric is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "S",
+  "colors": "Cream purple peach and black abstract animal-style print",
+  "price": 2.5,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/daniel-rainn-blouse-frontback.jpg",
+  "images": [
+   "assets/thrift/daniel-rainn-blouse-frontback.jpg",
+   "assets/thrift/daniel-rainn-blouse-tag.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved sleeveless blouse in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: Daniel Rainn",
+      "Size S, made in China",
+      "Cream, purple, peach and black abstract animal-style print",
+      "Flutter/ruffle cap sleeves, a ruffled split V-neck, a smocked yoke, pintuck pleats, and a button placket",
+      "Fabric is not stated here",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
