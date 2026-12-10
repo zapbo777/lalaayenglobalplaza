@@ -22861,5 +22861,43 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-9f30a330-9e7c-47ac-960b-b683d49fd79a",
+  "store": "thrift-store",
+  "title": "Preloved Royal Blue Sheer Sleeveless Button-Up Blouse with High-Low Hem, Size M (THAMP)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved royal blue sheer sleeveless button-up blouse in good condition. Brand: THAMP. Size M. Pointed collar, purple buttons, and a sheer high-low hem that is shorter in front and longer in back. Fabric is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "M",
+  "colors": "Royal blue",
+  "price": 1.5,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/thamp-blue-sheer-blouse-frontback.jpg",
+  "images": [
+   "assets/thrift/thamp-blue-sheer-blouse-frontback.jpg",
+   "assets/thrift/thamp-blue-sheer-blouse-tag.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved royal blue sheer sleeveless button-up blouse in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: THAMP",
+      "Size M",
+      "Royal blue sheer fabric",
+      "Pointed collar, purple buttons, and a sheer high-low hem that is shorter in front and longer in back",
+      "Fabric is not stated here",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
