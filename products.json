@@ -22822,5 +22822,44 @@
     }
    ]
   }
+ },
+ {
+  "id": "item-b01d6f18-b80c-4ce6-b626-6a92d0df5d37",
+  "store": "thrift-store",
+  "title": "Preloved Sleeveless Swing Blouse, Light Blue with Orange Yellow and Navy Circle Print, Size Small (Design by Katharine Jett)",
+  "category": "Clothing",
+  "subcategory": "",
+  "condition": "Preloved, good condition",
+  "description": "Preloved sleeveless swing/tunic blouse in good condition. Brand: DESIGN BY KATHARINE JETT. Size small (per seller). Light blue background with an orange, yellow and navy circle/dot print, ruffled trim straps, and a layered uneven handkerchief hem. The white lace-trim piece shown underneath is for styling only and is not included. Fabric is not stated here. One-of-a-kind preloved piece; quantity is 1.",
+  "sizes": "S",
+  "colors": "Light blue with an orange yellow and navy circle and dot print",
+  "price": 3.0,
+  "stock": 1,
+  "status": "ready",
+  "visibilityStatus": "Published",
+  "image": "assets/thrift/katharine-jett-swing-blouse-frontback.jpg",
+  "images": [
+   "assets/thrift/katharine-jett-swing-blouse-frontback.jpg",
+   "assets/thrift/katharine-jett-swing-blouse-tag.jpg"
+  ],
+  "merchantUrl": "",
+  "isSample": false,
+  "copy": {
+   "intro": "Preloved sleeveless swing/tunic blouse in good condition.",
+   "sections": [
+    {
+     "h": "Details",
+     "items": [
+      "Brand: DESIGN BY KATHARINE JETT",
+      "Size small (per seller)",
+      "Light blue background with an orange, yellow and navy circle/dot print",
+      "Ruffled trim straps and a layered uneven handkerchief hem",
+      "The white lace-trim piece shown underneath is for styling only and is not included.",
+      "Fabric is not stated here",
+      "Condition: preloved, good condition; quantity is 1"
+     ]
+    }
+   ]
+  }
  }
 ]
