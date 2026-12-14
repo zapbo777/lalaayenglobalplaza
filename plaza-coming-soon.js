@@ -7,7 +7,7 @@
   var CLOSED = [
     'LALA_AYEN_AUTHOR_BOOKSTORE_MARK1.html',
     'PRELOVED_BOOKSTORE_MARK1.html',
-    // Dec 7 2026: LALA_IRON_THRIFT_STORE_MARK1.html reopened (Arlene go-ahead to make Thrift public)
+    'LALA_IRON_THRIFT_STORE_MARK1.html', // Dec 13 2026: Thrift store closed for now (Arlene); page and items kept, not deleted
     'LALA_AYEN_MERCHANTS_MARK1.html',
     'LALA_AYEN_AFFILIATE_MARKETING_MARK1.html', // Arlene, Oct 30: closed too (partner links kept on the page)
     'LALA_COWGIRL_COWBOY_WORLD_MARK1.html', // Arlene, Oct 30: new Western store, categories only for now
@@ -50,7 +50,7 @@
       var ban = document.createElement('section'); ban.className = 'cs-banner'; ban.setAttribute('role', 'status');
       ban.innerHTML = '<p class="cs-eyebrow">TEMPORARILY CLOSED</p><h2>Coming Soon<span>Malapit na!</span></h2><p></p>'
         + '<div class="cs-actions"><a class="cs-primary" href="index.html#marketplace">← Back to the Plaza</a><a class="cs-secondary" href="LALA_AYEN_GLOBAL_SHOP_MARK1.html">Shop the Global Shop</a></div>';
-      ban.querySelector('p:not(.cs-eyebrow)').textContent = name + ' is getting ready and is not taking orders yet. Thank you for your patience. Our other stores are open now!';
+      ban.querySelector('p:not(.cs-eyebrow)').textContent = fileOf(location.href) === 'LALA_IRON_THRIFT_STORE_MARK1.html' ? 'Lala Iron Thrift Store is closed for now. Coming soon. It is not taking orders. Thank you for your patience. Our other stores are open now!' : name + ' is getting ready and is not taking orders yet. Thank you for your patience. Our other stores are open now!';
       var main = document.querySelector('main.main-content, main') || document.body; main.insertBefore(ban, main.firstChild);
     }
   }

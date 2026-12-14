@@ -9,7 +9,7 @@
   var byId=function(id){return document.getElementById(id);};
   var el=function(tag,attrs,text){var e=document.createElement(tag);if(attrs)for(var k in attrs){if(k==='class')e.className=attrs[k];else if(k in e&&typeof attrs[k]!=='string')e[k]=attrs[k];else e.setAttribute(k,attrs[k]);}if(text!=null)e.textContent=text;return e;};
   var opts=function(v){return String(v||'').split(/[,/|]/).map(function(x){return x.trim();}).filter(Boolean);};
-  function load(){try{var a=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(a)?a.filter(function(x){return x&&x.id&&x.qty>0;}):[];}catch(e){return [];}}
+  function load(){try{var a=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(a)?a.filter(function(x){return x&&x.id&&x.qty>0&&x.store!=='thrift-store';}):[];/* Dec 13 2026: Thrift store closed; saved Thrift lines are not sold */}catch(e){return [];}}
   function save(c){try{localStorage.setItem(KEY,JSON.stringify(c));}catch(e){}render();}
   function currency(){var c='USD';try{c=localStorage.getItem(CKEY)||'USD';}catch(e){}return rates[c]?c:'USD';}
   function fmt(usd,cur){cur=cur||'USD';var v=Number(usd)*(rates[cur]||1);try{return v.toLocaleString(undefined,{style:'currency',currency:cur,maximumFractionDigits:(cur==='JPY'||cur==='KRW')?0:2});}catch(e){return cur+' '+v.toFixed(2);}}
