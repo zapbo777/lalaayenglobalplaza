@@ -9,7 +9,7 @@
   var SQUARE_LINKS={
     'photo-enhance':'',      // $35  Product Photo Enhancement (10 images)
     'listing-services':'',   // $50  Product Listing Services (10 products)
-    'promo-video':'',        // $59  Business Promotional Video
+    'promo-video':'',        // $75  Business Promotional Video
     'menu-design':'',        // $49  Restaurant Menu Design
     'wedding-invite':'',     // $39  Digital Wedding Invitation
     'ad-jingle':'',          // $79  Custom Advertising Jingle
