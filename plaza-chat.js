@@ -38,7 +38,7 @@
   var ROTATION = ['ethan', 'atlas', 'jem', 'echo', 'mira', 'peter']; // Toby is admin-only
   var PAGE_PERSONA = {
     'home': 'ethan', 'global-shop': 'atlas', 'lingerie': 'jem', 'gym-sports': 'atlas', 'temple': 'jem', 'wonderland': 'atlas',
-    'pet-paradise': 'jem', 'author-bookstore': 'atlas', 'preloved-books': 'jem', 'thrift-store': 'atlas', 'affiliate-marketing': 'atlas',
+    'pet-paradise': 'jem', 'author-bookstore': 'atlas', 'preloved-books': 'jem', 'affiliate-marketing': 'atlas',
     'lala-merchants': 'jem', 'diy-craft': 'atlas', 'party-shop': 'gerio', 'western': 'atlas', 'fashions': 'jem', 'costume-world': 'atlas', 'creative-studio': 'echo', 'portrait-studio': 'ara',
     'shipping': 'mira', 'returns': 'peter', 'terms': 'ethan', 'privacy': 'atlas', 'ambassador': 'mira'
   };
@@ -57,7 +57,7 @@
     'LALA_GYM_SPORTS_MARK1.html': ['gym-sports', 'Gym & Sports'], 'LALA_TEMPLE_MARK1.html': ['temple', 'Temple'],
     'LALA_WONDERLAND_MARK1.html': ['wonderland', 'Wonderland'], 'LALA_PET_PARADISE_MARK1.html': ['pet-paradise', 'Pet Paradise'],
     'LALA_AYEN_AUTHOR_BOOKSTORE_MARK1.html': ['author-bookstore', 'Author Bookstore'], 'PRELOVED_BOOKSTORE_MARK1.html': ['preloved-books', 'Preloved Bookstore'],
-    'LALA_IRON_THRIFT_STORE_MARK1.html': ['thrift-store', 'Iron Thrift Store'], 'LALA_AYEN_AFFILIATE_MARKETING_MARK1.html': ['affiliate-marketing', 'Affiliate Marketing'],
+    'LALA_AYEN_AFFILIATE_MARKETING_MARK1.html': ['affiliate-marketing', 'Affiliate Marketing'],
     'LALA_AYEN_MERCHANTS_MARK1.html': ['lala-merchants', 'Merchants'], 'LALA_AYEN_DIY_CRAFT_MARK1.html': ['diy-craft', 'DIY & Craft'],
     'LALA_PARTY_SHOP_MARK1.html': ['party-shop', 'Party Shop'], 'LALA_COWGIRL_COWBOY_WORLD_MARK1.html': ['western', 'Cowgirl & Cowboy World'], 'LALA_AYEN_FASHIONS_MARK1.html': ['fashions', 'LALA AYEN Fashions'], 'LALA_AYEN_COSTUME_WORLD_MARK1.html': ['costume-world', 'Costume World'], 'creative-studio.html': ['creative-studio', 'Creative Studio'],
     'custom-portrait-studio.html': ['portrait-studio', 'Portrait Studio'], 'ambassador.html': ['ambassador', 'Brand Ambassador'], 'shipping.html': ['shipping', 'Shipping'],
@@ -107,10 +107,6 @@
   var PAGE_TOPIC = { 'party-shop': 'party', 'creative-studio': 'videos', 'portrait-studio': 'portraits', 'author-bookstore': 'books', 'preloved-books': 'books', 'ambassador': 'ambassador' };
 
   function fallback(q) {
-    var aboutThrift=pageId==='thrift-store'||/(thrift|iron thrift|trip store)/i.test(q);
-    if(aboutThrift&&/(how long|shipping|deliver|arrive|ship|env[ií]o|entrega|free ship|dating|darating)/i.test(q)){
-      return 'The Lala Iron Thrift Store is closed for now. Coming soon. It is not taking orders. Our other Plaza shops are open, and free shipping is included in the product price.';
-    }
     for (var i = 0; i < KEYS.length; i++) if (KEYS[i][0].test(q)) return SHOP[KEYS[i][1]][1];
     if (/(portrait|larawan|retrato)/i.test(q)) return TOPICS.portraits[0][1];
     if (/(video|vid)/i.test(q)) return TOPICS.videos[0][1];
