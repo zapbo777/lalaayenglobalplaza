@@ -98,11 +98,11 @@
       ctr.append(minus,num,plus,rm);info.appendChild(ctr);row.appendChild(info);list.appendChild(row);
     });
     var allDig=c.length&&c.every(isDigitalLine),anyDig=c.some(isDigitalLine);
-    var nt=document.querySelector('#lc-drawer .lc-note'),sub=document.querySelector('#lc-square .lc-btn-sub');
+    var nt=document.querySelector('#lc-drawer .lc-note'),sub=document.querySelector('#lc-square .lc-btn-sub'),subSt=document.querySelector('#lc-stripe .lc-btn-sub');
     if(nt){if(!nt.getAttribute('data-phys'))nt.setAttribute('data-phys',nt.innerHTML);nt.innerHTML=allDig?'<strong>Delivered by email as an MP3 within 3 days. One free revision within 7 days. No refund after delivery; full refund if we can\'t deliver.</strong> Prices are charged in US dollars; other currencies are an approximate guide.':nt.getAttribute('data-phys')+(anyDig?' Songs: Delivered by email as an MP3 within 3 days. One free revision within 7 days. No refund after delivery; full refund if we can\'t deliver.':'');}
-    if(sub)sub.style.display=allDig?'none':'';
+    if(sub)sub.style.display=allDig?'none':'';if(subSt)subSt.style.display=allDig?'none':'';
     var st=byId('lc-subtotal');if(st){st.setAttribute('data-usd',String(subtotal()));st.textContent=usd(subtotal())+' USD';}
-    var co=byId('lc-checkout');if(co)co.disabled=!c.length;var sq=byId('lc-square');if(sq)sq.disabled=!c.length;var em=byId('lc-email');if(em)em.disabled=!c.length;
+    var co=byId('lc-checkout');if(co)co.disabled=!c.length;var sq=byId('lc-square');if(sq)sq.disabled=!c.length;var stp=byId('lc-stripe');if(stp)stp.disabled=!c.length;var em=byId('lc-email');if(em)em.disabled=!c.length;
     applyPrices(byId('lc-drawer'));
   }
   function emailOrder(){
@@ -165,6 +165,15 @@
       .then(function(d){try{localStorage.setItem('lala_pending_order',d.ref||'');}catch(e){}location.href=d.url;})
       .catch(function(e){if(b)b.disabled=false;var m=e&&e.message||'';status(!m||/not enabled|unavailable/i.test(m)?'Square checkout is coming soon. Your cart is saved. To order now, use "Email my order".':m);});
   }
+  function stripeClick(){
+    var b=byId('lc-stripe');var items=load().map(function(x){return {id:x.id,qty:x.qty,size:x.size||'',color:x.color||''};});if(!items.length)return;
+    if(!requestCheckoutLogin('stripe'))return;
+    if(b)b.disabled=true;status('Opening secure Stripe checkout…');
+    fetch('/api/checkout/stripe',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({items:items,returnTo:location.href.split('#')[0].split('?')[0]})})
+      .then(function(r){return r.json().then(function(d){if(!r.ok||!d.url)throw new Error(d.error||'');return d;});})
+      .then(function(d){try{localStorage.setItem('lala_pending_order',d.ref||'');}catch(e){}location.href=d.url;})
+      .catch(function(e){if(b)b.disabled=false;var m=e&&e.message||'';status(!m||/not enabled|unavailable/i.test(m)?'Stripe checkout is temporarily unavailable. Your cart is saved. You can pay with Square or use "Email my order".':m);});
+  }
   function paidNotice(){
     var m=location.search.match(/[?&]lalaorder=([0-9a-f-]{36})/);if(!m)return;
     var ref=m[1],tries=0;
@@ -172,10 +181,10 @@
     (function poll(){
       fetch('/api/orders/status?order='+ref,{headers:{Accept:'application/json'}}).then(function(r){return r.json();}).then(function(d){
         if(d&&d.paid){try{localStorage.removeItem(KEY);localStorage.removeItem('lala_pending_order');}catch(e){}render();
-          toast(d.nonUS?'Thank you! Payment received. We currently ship to US addresses only, so we will email you about this order.':'Thank you! Your payment was received. Square emails your receipt. Questions? Email us with your order number.');return;}
+          toast(d.nonUS?'Thank you! Payment received. We currently ship to US addresses only, so we will email you about this order.':'Thank you! Your payment was received. Your receipt has been emailed to you. Questions? Email us with your order number.');return;}
         if(d&&(d.status==='failed'||d.status==='canceled')){toast('Your payment was not completed. Your cart is saved, so you can try again.');return;}
         if(++tries<10)return setTimeout(poll,3000);
-        toast('We are still confirming your payment. Your cart is saved. If you paid, you will get a Square receipt by email.');
+        toast('We are still confirming your payment. Your cart is saved. If you paid, your receipt will be emailed to you.');
       }).catch(function(){if(++tries<10)setTimeout(poll,3000);});
     })();
   }
@@ -184,6 +193,7 @@
       var sb=document.querySelector('#lc-square .lc-test'),zb=document.querySelector('#lc-checkout .lc-test');
       if(sb){if(c.square&&c.squareEnv==='production')sb.remove();else sb.textContent=c.square?'TEST MODE':'COMING SOON';}
       if(zb)zb.textContent=c.enabled?'TEST MODE':'COMING SOON';
+      var stBtn=byId('lc-stripe');if(stBtn)stBtn.style.display=c&&c.stripe?'':'none';
       initPayPal(c);
     }).catch(function(){});
   }
@@ -228,6 +238,7 @@
     if(d&&!d.open&&typeof d.showModal==='function')d.showModal();
     render();
     if(kind==='square')squareClick();
+    else if(kind==='stripe')stripeClick();
     else if(kind==='zonos')checkoutClick();
     else if(kind==='paypal'){applyCheckoutConfig();status('We currently ship to US addresses only. Please use Pay with Square (US). Your cart is saved.');}
   }
@@ -248,14 +259,14 @@
     var btn=el('button',{type:'button',id:'lc-cart-open',class:'lc-cart-button','aria-label':'Open cart'});btn.append('🛒 Cart ',el('b',{class:'lc-cart-count notranslate'},'0'));
     var lt=document.getElementById('lt-lang');var ref=lt?lt.nextSibling:host.firstChild;host.insertBefore(btn,ref);host.insertBefore(sel,btn);
     var d=el('dialog',{id:'lc-drawer',class:'lc-drawer','aria-labelledby':'lc-title'});
-    d.innerHTML='<div class="lc-head"><h2 id="lc-title">Your cart</h2><button type="button" class="lc-close" aria-label="Close cart">×</button></div><div id="lc-lines" class="lc-lines"></div><div class="lc-foot"><div class="lc-subtotal-row"><span>Subtotal</span><strong id="lc-subtotal" class="notranslate" data-usd="0">$0.00 USD</strong></div><p class="lc-note"><strong>We currently ship to US addresses only.</strong> Free shipping on eligible items. Prices are charged in US dollars; other currencies are an approximate guide. Free returns within 14 days of delivery (<a href="returns.html">details</a>).</p><div class="lc-pay-row"><button type="button" id="lc-square" class="lc-primary lc-square">Pay with Square (US) <span class="lc-test">TEST MODE</span><small class="lc-btn-sub">Card checkout for US buyers</small></button></div><div id="lc-paypal" class="lc-paypal" hidden></div><button type="button" id="lc-email" class="lc-secondary">Email my order</button><p id="lc-status" class="lc-status" role="status" aria-live="polite"></p></div>';
+    d.innerHTML='<div class="lc-head"><h2 id="lc-title">Your cart</h2><button type="button" class="lc-close" aria-label="Close cart">×</button></div><div id="lc-lines" class="lc-lines"></div><div class="lc-foot"><div class="lc-subtotal-row"><span>Subtotal</span><strong id="lc-subtotal" class="notranslate" data-usd="0">$0.00 USD</strong></div><p class="lc-note"><strong>We currently ship to US addresses only.</strong> Free shipping on eligible items. Prices are charged in US dollars; other currencies are an approximate guide. Free returns within 14 days of delivery (<a href="returns.html">details</a>).</p><div class="lc-pay-row"><button type="button" id="lc-square" class="lc-primary lc-square">Pay with Square (US) <span class="lc-test">TEST MODE</span><small class="lc-btn-sub">Card checkout for US buyers</small></button><button type="button" id="lc-stripe" class="lc-primary lc-stripe" style="display:none">Pay with Stripe (US)<small class="lc-btn-sub">Card checkout for US buyers</small></button></div><div id="lc-paypal" class="lc-paypal" hidden></div><button type="button" id="lc-email" class="lc-secondary">Email my order</button><p id="lc-status" class="lc-status" role="status" aria-live="polite"></p></div>';
     document.body.appendChild(d);
     var dd=el('dialog',{id:'lc-details',class:'lc-details','aria-label':'Product details'});dd.innerHTML='<button type="button" class="lc-close" aria-label="Close">×</button><div id="lc-details-body"></div>';document.body.appendChild(dd);
     dd.querySelector('.lc-close').addEventListener('click',function(){dd.close();});
     d.querySelector('.lc-close').addEventListener('click',function(){d.close();});
     d.addEventListener('click',function(e){if(e.target===d)d.close();});dd.addEventListener('click',function(e){if(e.target===dd)dd.close();});
     btn.addEventListener('click',function(){render();status(signedIn()?'':'Your cart is saved in this browser. Sign in when you are ready to check out.');d.showModal();applyCheckoutConfig();if(signedIn())initZonos();});
-    var _zco=byId('lc-checkout');if(_zco)_zco.addEventListener('click',checkoutClick);byId('lc-square').addEventListener('click',squareClick);byId('lc-email').addEventListener('click',emailOrder);
+    var _zco=byId('lc-checkout');if(_zco)_zco.addEventListener('click',checkoutClick);byId('lc-square').addEventListener('click',squareClick);var _stp=byId('lc-stripe');if(_stp)_stp.addEventListener('click',stripeClick);byId('lc-email').addEventListener('click',emailOrder);
     var grid=byId('product-grid');if(grid&&window.MutationObserver)new MutationObserver(function(){applyPrices(grid);}).observe(grid,{childList:true});
     window.addEventListener('storage',function(e){if(e.key===KEY)render();});
     var ad=byId('account-dialog');if(ad)ad.addEventListener('close',function(){if(!signedIn())pendingPay=null;});
