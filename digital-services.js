@@ -1,19 +1,19 @@
-/* Digital Service Packages page (DRAFT). No server needed.
+/* Digital Service Packages page. No server needed.
    PAYMENT: Square only. For each package Arlene pastes a Square payment link below (create it in the Square Dashboard:
    Online > Payment links). Until a link is pasted, the button says "Request this package" and the order email asks us
    to send the customer a secure Square link. The order form is a prefilled email (no paid form service). */
 (function(){
   'use strict';
   var EMAIL='lalaayen@lalaayenglobalplaza.com';
-  // PLACEHOLDERS: paste https://square.link/u/XXXX for each package. Leave '' until the link exists.
+  // Square payment links. Leave '' for packages that do not have a Square link yet (those stay on the request form).
   var SQUARE_LINKS={
-    'photo-enhance':'',      // $35  Product Photo Enhancement (10 images)
+    'photo-enhance':'https://square.link/u/7d3LJ30x',      // $35  Product Photo Enhancement (10 images)
     'listing-services':'',   // $50  Product Listing Services (10 products)
-    'promo-video':'',        // $75  Business Promotional Video
-    'menu-design':'',        // $49  Restaurant Menu Design
+    'promo-video':'https://square.link/u/z8MPGTHw',        // $75  Business Promotional Video
+    'menu-design':'https://square.link/u/l7IeBETz',        // $49  Restaurant Menu Design
     'wedding-invite':'',     // $39  Digital Wedding Invitation
     'ad-jingle':'',          // $79  Custom Advertising Jingle
-    'promo-package':'',      // $99  Small-Business Promo Package
+    'promo-package':'https://square.link/u/U7yrXTc5',      // $99  Small-Business Promo Package
     'branding-package':'',   // $149 Business Branding Package
     'monthly-content':''     // $299 Monthly Business Content Subscription (first month; renewals need a Square recurring invoice or a new link each month)
   };
