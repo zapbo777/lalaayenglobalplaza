@@ -11,8 +11,8 @@
   "colors": "Pink",
   "price": 17.99,
   "stock": 20,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/269Y9K0GP49RXSQ8W1QRH4ZHFD.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/269Y9K0GP49RXSQ8W1QRH4ZHFD.jpg"
@@ -54,8 +54,8 @@
   "colors": "Dark pink",
   "price": 15.99,
   "stock": 12,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/71M5NRE22Q8KZBPAQ63W0CXQG0.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/71M5NRE22Q8KZBPAQ63W0CXQG0.jpg"
@@ -95,8 +95,8 @@
   "colors": "Black",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/5Z7XN5A29V8CW8G6WXKDW3G09Y.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/5Z7XN5A29V8CW8G6WXKDW3G09Y.jpg"
@@ -116,8 +116,8 @@
   "colors": "",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2026/10/07/01/6b1fd31a-c57b-43b3-ac07-0fe852e26da2.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2026/10/07/01/6b1fd31a-c57b-43b3-ac07-0fe852e26da2.jpg"
@@ -137,8 +137,8 @@
   "colors": "K381, K382, K383, K384",
   "price": 7.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2026/08/05/06/6639a004-2716-4016-929f-cbd72cb00add.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2026/08/05/06/6639a004-2716-4016-929f-cbd72cb00add.jpg"
@@ -158,8 +158,8 @@
   "colors": "Gold, Silver",
   "price": 13.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200420/2184944233765.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200420/2184944233765.jpg"
@@ -179,8 +179,8 @@
   "colors": "Black, Brown, Coffee, Dark brown, Gold, Light brown, Maroon, Pink, Purple, Red, Yellow",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/202908/67844582741.jpg",
   "images": [
    "https://cf.cjdropshipping.com/202908/67844582741.jpg",
@@ -201,8 +201,8 @@
   "colors": "Black, Grey, Pink, Red, Yellow",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200730/1971709185684.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200730/1971709185684.jpg",
@@ -223,8 +223,8 @@
   "colors": "Black, Blue, Dark brown, Light brown",
   "price": 12.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200619/9559955090483.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200619/9559955090483.jpg",
@@ -245,8 +245,8 @@
   "colors": "",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15262560/859856484408.png",
   "images": [
    "https://cf.cjdropshipping.com/15262560/859856484408.png"
@@ -266,8 +266,8 @@
   "colors": "Pink",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200820/2333115426600.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200820/2333115426600.jpg"
@@ -287,8 +287,8 @@
   "colors": "Pink",
   "price": 12.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/03/09/06/c573e853-7f1d-4c9e-aa9f-6e5ccf259a1d.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/03/09/06/c573e853-7f1d-4c9e-aa9f-6e5ccf259a1d.jpg"
@@ -308,8 +308,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15661440/839374158114.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15661440/839374158114.jpg"
@@ -329,8 +329,8 @@
   "colors": "Black, Orange",
   "price": 14.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/09/13/02/df15fced-5008-4e44-ae4c-fe41faab3e93_trans.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/09/13/02/df15fced-5008-4e44-ae4c-fe41faab3e93_trans.jpeg"
@@ -371,8 +371,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/06dc33b8-ac3f-4fa4-ae03-7084b40818f9.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/06dc33b8-ac3f-4fa4-ae03-7084b40818f9.jpg"
@@ -392,8 +392,8 @@
   "colors": "Antique White, Mustard Green, Wine Red, Cold Brown, Rose Red, Graphite Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/46353270-e0d1-4228-b2fb-945c379844ef.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/46353270-e0d1-4228-b2fb-945c379844ef.jpg"
@@ -413,8 +413,8 @@
   "colors": "Brown, White, Milky White",
   "price": 13.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/03/18/03/3ebca372-0fc6-41ed-bfde-186616514039.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/03/18/03/3ebca372-0fc6-41ed-bfde-186616514039.jpg"
@@ -434,8 +434,8 @@
   "colors": "Black, White",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/9fcc94dd-6d17-4aeb-84d9-d6956b381389_trans.jpeg",
   "images": [
    "https://cf.cjdropshipping.com/9fcc94dd-6d17-4aeb-84d9-d6956b381389_trans.jpeg"
@@ -455,8 +455,8 @@
   "colors": "Dark blue",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20210107/2111694175518.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20210107/2111694175518.jpg"
@@ -476,8 +476,8 @@
   "colors": "Black",
   "price": 17.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2049/714686734012.png",
   "images": [
    "https://cf.cjdropshipping.com/2049/714686734012.png"
@@ -497,8 +497,8 @@
   "colors": "Black, White",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200917/1398508480784.png",
   "images": [
    "https://cf.cjdropshipping.com/20200917/1398508480784.png"
@@ -518,8 +518,8 @@
   "colors": "Blue, Pink, Purple",
   "price": 14.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200801/2157258164932.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200801/2157258164932.jpg"
@@ -539,8 +539,8 @@
   "colors": "White",
   "price": 15.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/d76b4cab-263e-4fec-9333-5bb03c40c952.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/d76b4cab-263e-4fec-9333-5bb03c40c952.jpg"
@@ -560,8 +560,8 @@
   "colors": "Pure White",
   "price": 15.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/d3c7e865-ddde-4bb1-a71e-a273269510de.jpg",
   "images": [
    "https://cf.cjdropshipping.com/d3c7e865-ddde-4bb1-a71e-a273269510de.jpg"
@@ -581,8 +581,8 @@
   "colors": "",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2024/11/05/08/ac631c9f-03e5-48b2-9fbb-3765dd6db62c.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2024/11/05/08/ac631c9f-03e5-48b2-9fbb-3765dd6db62c.jpg"
@@ -602,8 +602,8 @@
   "colors": "White",
   "price": 13.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200720/87778889806.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200720/87778889806.jpg"
@@ -623,8 +623,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15314112/463966887666.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15314112/463966887666.jpg"
@@ -670,8 +670,8 @@
   "colors": "2 Black + 2 Beige",
   "price": 13.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/88e08204-262c-4780-bb4d-365693d17b10.jpg",
   "images": [
    "https://cf.cjdropshipping.com/88e08204-262c-4780-bb4d-365693d17b10.jpg"
@@ -711,8 +711,8 @@
   "colors": "Black",
   "price": 13.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/5b8daae3-6c5e-4676-8d72-621fa57ebb0c.jpg",
   "images": [
    "https://cf.cjdropshipping.com/5b8daae3-6c5e-4676-8d72-621fa57ebb0c.jpg",
@@ -733,8 +733,8 @@
   "colors": "Black",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/706da4bc-d7cd-4dfa-98cd-4257636103d6.jpg",
   "images": [
    "https://cf.cjdropshipping.com/706da4bc-d7cd-4dfa-98cd-4257636103d6.jpg"
@@ -754,8 +754,8 @@
   "colors": "Apricot",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15673536/504062081257.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15673536/504062081257.jpg",
@@ -776,8 +776,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20210105/1077616444202.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20210105/1077616444202.jpg"
@@ -797,8 +797,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15881760/1026144753120.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15881760/1026144753120.jpg"
@@ -818,8 +818,8 @@
   "colors": "Black",
   "price": 13.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/eba7f662-9cad-47a1-92d3-f479915cf6eb.jpg",
   "images": [
    "https://cf.cjdropshipping.com/eba7f662-9cad-47a1-92d3-f479915cf6eb.jpg",
@@ -840,8 +840,8 @@
   "colors": "Black",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1614042171879.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1614042171879.jpg",
@@ -862,8 +862,8 @@
   "colors": "Blue",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200512/1181198736832.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200512/1181198736832.jpg",
@@ -905,8 +905,8 @@
   "colors": "Black, Skin",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/690cfd1a-777c-47c9-a991-bc75e72f5c6f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/690cfd1a-777c-47c9-a991-bc75e72f5c6f.jpg",
@@ -927,8 +927,8 @@
   "colors": "",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/203009/1782173064740.jpg",
   "images": [
    "https://cf.cjdropshipping.com/203009/1782173064740.jpg"
@@ -948,8 +948,8 @@
   "colors": "Blue",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200325/760986523338.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200325/760986523338.jpg"
@@ -969,8 +969,8 @@
   "colors": "A101 Numbers & Shapes",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/31c2071a-35ba-43e5-926c-dc6e53feb1fc.jpg",
   "images": [
    "https://cf.cjdropshipping.com/31c2071a-35ba-43e5-926c-dc6e53feb1fc.jpg",
@@ -1012,8 +1012,8 @@
   "colors": "White",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200725/1722316766596.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200725/1722316766596.jpg",
@@ -1034,8 +1034,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/29e4e3d7-840b-459e-9c4c-0e77e7a4baca.jpg",
   "images": [
    "https://cf.cjdropshipping.com/29e4e3d7-840b-459e-9c4c-0e77e7a4baca.jpg",
@@ -1077,8 +1077,8 @@
   "colors": "Grey",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2045/854164241416.jpg",
   "images": [
    "https://cf.cjdropshipping.com/2045/854164241416.jpg",
@@ -1099,8 +1099,8 @@
   "colors": "Little Yellow Turtle",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2023/10/17/08/ea568244-a244-463c-b41a-692fc802c3fc.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2023/10/17/08/ea568244-a244-463c-b41a-692fc802c3fc.jpg"
@@ -1120,8 +1120,8 @@
   "colors": "Bear",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15366816/1442303419011.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15366816/1442303419011.jpg"
@@ -1141,8 +1141,8 @@
   "colors": "Style A",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1616825808659.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1616825808659.jpg"
@@ -1162,8 +1162,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 15,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/5b8dbaeb-3282-4353-af6a-fe47cc9f04a8.jpg",
   "images": [
    "https://cf.cjdropshipping.com/5b8dbaeb-3282-4353-af6a-fe47cc9f04a8.jpg"
@@ -1183,8 +1183,8 @@
   "colors": "Black gray",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1f68b01a-a6cb-4501-8dda-beadacf0ce30.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1f68b01a-a6cb-4501-8dda-beadacf0ce30.jpg"
@@ -1204,8 +1204,8 @@
   "colors": "Random color",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200509/5700938517006.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200509/5700938517006.jpg"
@@ -1245,8 +1245,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200703/506274393830.png",
   "images": [
    "https://cf.cjdropshipping.com/20200703/506274393830.png"
@@ -1266,8 +1266,8 @@
   "colors": "Black",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2047/1280427527907.jpg",
   "images": [
    "https://cf.cjdropshipping.com/2047/1280427527907.jpg"
@@ -1287,8 +1287,8 @@
   "colors": "Nude",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/38ab0716-f315-4426-b99b-844f8c27dc89.jpg",
   "images": [
    "https://cf.cjdropshipping.com/38ab0716-f315-4426-b99b-844f8c27dc89.jpg"
@@ -1308,8 +1308,8 @@
   "colors": "White",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2026/08/16/03/4b954832-eee9-45d7-8d02-76025ee9950f_fine.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2026/08/16/03/4b954832-eee9-45d7-8d02-76025ee9950f_fine.jpeg"
@@ -1329,8 +1329,8 @@
   "colors": "Pink",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/a4d7e417-baa2-4995-9d67-ea9a8c7cb364.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/a4d7e417-baa2-4995-9d67-ea9a8c7cb364.jpg"
@@ -1350,8 +1350,8 @@
   "colors": "Wine red",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/f12e940e-2868-45e3-861e-407386b9e249.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/f12e940e-2868-45e3-861e-407386b9e249.jpg"
@@ -1371,8 +1371,8 @@
   "colors": "White, Nude",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2026/02/04/09/7370f301-137e-42db-9aec-38e8808ebf79_trans.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2026/02/04/09/7370f301-137e-42db-9aec-38e8808ebf79_trans.jpeg"
@@ -1392,8 +1392,8 @@
   "colors": "Pink lace / black straps",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1a0940e1-dae1-4169-8a11-353c2dd2968e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1a0940e1-dae1-4169-8a11-353c2dd2968e.jpg"
@@ -1413,8 +1413,8 @@
   "colors": "Red",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1617195176464.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1617195176464.jpg"
@@ -1434,8 +1434,8 @@
   "colors": "",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15145920/654691810136.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15145920/654691810136.jpg"
@@ -1455,8 +1455,8 @@
   "colors": "",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200607/1430832185065.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200607/1430832185065.jpg"
@@ -1476,8 +1476,8 @@
   "colors": "Assorted theme",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/ef33b386-cf60-4cc0-8e3f-2304163a2932.jpg",
   "images": [
    "https://cf.cjdropshipping.com/ef33b386-cf60-4cc0-8e3f-2304163a2932.jpg"
@@ -1497,8 +1497,8 @@
   "colors": "Assorted design",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1616241991710.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1616241991710.jpg"
@@ -1518,8 +1518,8 @@
   "colors": "Lamb",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15551712/2729231088766.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15551712/2729231088766.jpg"
@@ -1539,8 +1539,8 @@
   "colors": "Assorted",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/71b831cd-ecc3-4770-8396-3d44c4a5a438.jpg",
   "images": [
    "https://cf.cjdropshipping.com/71b831cd-ecc3-4770-8396-3d44c4a5a438.jpg"
@@ -1560,8 +1560,8 @@
   "colors": "Red",
   "price": 9.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2026/07/15/06/2df81d52-fa55-41f9-8c1a-33fe2fd72680_trans.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2026/07/15/06/2df81d52-fa55-41f9-8c1a-33fe2fd72680_trans.jpeg"
@@ -1581,8 +1581,8 @@
   "colors": "Grey / pink",
   "price": 11.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1622363478634.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1622363478634.jpg"
@@ -1602,8 +1602,8 @@
   "colors": "Grey",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2026/04/30/09/246ae717-2aa0-4ffc-a3ec-451a5044b9ef_trans.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2026/04/30/09/246ae717-2aa0-4ffc-a3ec-451a5044b9ef_trans.jpeg"
@@ -1623,8 +1623,8 @@
   "colors": "Black",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/0219c386-0141-475e-8f30-a98d59df7243.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/0219c386-0141-475e-8f30-a98d59df7243.jpg"
@@ -1644,8 +1644,8 @@
   "colors": "Assorted",
   "price": 8.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/5ed006d7-52e1-473b-815e-8012a5d02f5c.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/5ed006d7-52e1-473b-815e-8012a5d02f5c.jpg"
@@ -1665,8 +1665,8 @@
   "colors": "Grey / lilac",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2026/08/06/09/c46973fd-d45c-41ad-acbd-0ce790e477c1_water_trans.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2026/08/06/09/c46973fd-d45c-41ad-acbd-0ce790e477c1_water_trans.jpeg"
@@ -1686,8 +1686,8 @@
   "colors": "Assorted",
   "price": 10.99,
   "stock": 50,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/b10dcdd7-06c3-476e-a2bd-1d30434c1b16.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/b10dcdd7-06c3-476e-a2bd-1d30434c1b16.jpg"
@@ -10611,8 +10611,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/697912cb-8b77-49f5-81cc-a5f7cb1a8f04.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/697912cb-8b77-49f5-81cc-a5f7cb1a8f04.jpg",
@@ -10641,8 +10641,8 @@
   "price": 19.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1621493621146.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1621493621146.jpg",
@@ -14935,8 +14935,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/8ede7033-36dd-4e3f-ad24-a12b5fa2d5bf.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/8ede7033-36dd-4e3f-ad24-a12b5fa2d5bf.jpg"
@@ -14977,8 +14977,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/05/07/03/fd56094d-1778-4cb6-b162-ed18f1d173d0.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/05/07/03/fd56094d-1778-4cb6-b162-ed18f1d173d0.jpg"
@@ -15019,8 +15019,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-accelerate.aliyuncs.com/20190716/1118950153476.jpg",
   "images": [
    "https://cc-west-usa.oss-accelerate.aliyuncs.com/20190716/1118950153476.jpg"
@@ -15061,8 +15061,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/0262697b-6d73-47f7-945a-05e32bd479f2.jpg",
   "images": [
    "https://cf.cjdropshipping.com/0262697b-6d73-47f7-945a-05e32bd479f2.jpg",
@@ -15104,8 +15104,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1615956093190.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1615956093190.jpg",
@@ -15151,8 +15151,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15145632/3230944188_1208020529.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15145632/3230944188_1208020529.jpg",
@@ -15196,8 +15196,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15145632/3530196314_1752615427.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15145632/3530196314_1752615427.jpg",
@@ -15239,8 +15239,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2044/6632194168436.jpg",
   "images": [
    "https://cf.cjdropshipping.com/2044/6632194168436.jpg",
@@ -15283,8 +15283,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/7749e333-358f-4c6c-8699-e42b917e6f75.jpg",
   "images": [
    "https://cf.cjdropshipping.com/7749e333-358f-4c6c-8699-e42b917e6f75.jpg"
@@ -15326,8 +15326,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/822341b1-d007-4c33-99ae-4538cd1286be.jpg",
   "images": [
    "https://cf.cjdropshipping.com/822341b1-d007-4c33-99ae-4538cd1286be.jpg"
@@ -15371,8 +15371,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "assets/burgundy-lace-bra-panty-garter-set.jpg",
   "images": [
    "assets/burgundy-lace-bra-panty-garter-set.jpg"
@@ -15414,8 +15414,8 @@
   "price": 22.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/f04b2ad6-dbfe-4145-b104-8f5a2f253414.jpg",
   "images": [
    "https://cf.cjdropshipping.com/f04b2ad6-dbfe-4145-b104-8f5a2f253414.jpg"
@@ -15459,8 +15459,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/f04b2ad6-dbfe-4145-b104-8f5a2f253414.jpg",
   "images": [
    "https://cf.cjdropshipping.com/f04b2ad6-dbfe-4145-b104-8f5a2f253414.jpg"
@@ -15503,8 +15503,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/3cde8bf6-24d5-4fa4-b44d-f5774f604351.png",
   "images": [
    "https://cf.cjdropshipping.com/3cde8bf6-24d5-4fa4-b44d-f5774f604351.png"
@@ -15546,8 +15546,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2b88c0bf-531f-4e6c-9396-564cf47af5ac.jpg",
   "images": [
    "https://cf.cjdropshipping.com/2b88c0bf-531f-4e6c-9396-564cf47af5ac.jpg",
@@ -15590,8 +15590,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/ea3900bc-6277-4280-9ad4-74cf56df893e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/ea3900bc-6277-4280-9ad4-74cf56df893e.jpg",
@@ -15633,8 +15633,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/ae4db8dd-5f8d-4eb0-a43f-663c79152552.jpg",
   "images": [
    "https://cf.cjdropshipping.com/ae4db8dd-5f8d-4eb0-a43f-663c79152552.jpg",
@@ -15677,8 +15677,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/74e5fc89-3214-4683-93ae-3f4787595a7a.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/74e5fc89-3214-4683-93ae-3f4787595a7a.jpg",
@@ -15720,8 +15720,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/525c807a-3efd-40c7-bf5d-143c5077964a.jpg",
   "images": [
    "https://cf.cjdropshipping.com/525c807a-3efd-40c7-bf5d-143c5077964a.jpg",
@@ -15765,8 +15765,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/3df75a92-cd5b-4604-997b-918b01a74371.jpg",
   "images": [
    "https://cf.cjdropshipping.com/3df75a92-cd5b-4604-997b-918b01a74371.jpg",
@@ -15809,8 +15809,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2023/12/01/05/b7b3d4cf-010d-48ee-8b64-d766ffaa19e7.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2023/12/01/05/b7b3d4cf-010d-48ee-8b64-d766ffaa19e7.jpg"
@@ -15851,8 +15851,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/9566bbf0-074d-41a0-8c37-4b21fa20608f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/9566bbf0-074d-41a0-8c37-4b21fa20608f.jpg",
@@ -15896,8 +15896,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/38d46c9c-ebd3-474d-92dd-c9dfb53d956d.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/38d46c9c-ebd3-474d-92dd-c9dfb53d956d.jpg"
@@ -15938,8 +15938,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1037a610-98e5-4531-8740-800d7cb396ba.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1037a610-98e5-4531-8740-800d7cb396ba.jpg"
@@ -15980,8 +15980,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/16f4b644-c5c6-49a9-b87a-aa4815fde930.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/16f4b644-c5c6-49a9-b87a-aa4815fde930.jpg"
@@ -16022,8 +16022,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "assets/sterling-silver-glossy-crescent-moon-necklace.jpg",
   "images": [
    "assets/sterling-silver-glossy-crescent-moon-necklace.jpg"
@@ -16064,8 +16064,8 @@
   "price": 22.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "assets/sun-moon-celestial-oversized-hoodie.jpg",
   "images": [
    "assets/sun-moon-celestial-oversized-hoodie.jpg"
@@ -16108,8 +16108,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/42e91833-5495-4e2d-a0de-f7cb6499e12f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/42e91833-5495-4e2d-a0de-f7cb6499e12f.jpg",
@@ -16151,8 +16151,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15106752/4589996440_819826908.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15106752/4589996440_819826908.jpg",
@@ -16194,8 +16194,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/1c7726e8-2709-4775-870f-1566cea203c7.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/1c7726e8-2709-4775-870f-1566cea203c7.jpg",
@@ -16237,8 +16237,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/203109/3088450256178.jpg",
   "images": [
    "https://cf.cjdropshipping.com/203109/3088450256178.jpg",
@@ -16280,8 +16280,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/45a7631c-5e8f-4abf-99f7-6826a9d1f49c.jpg",
   "images": [
    "https://cf.cjdropshipping.com/45a7631c-5e8f-4abf-99f7-6826a9d1f49c.jpg",
@@ -16323,8 +16323,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2024/01/06/02/c501f272-8e53-4e8e-9250-2d1e9eb67e13.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2024/01/06/02/c501f272-8e53-4e8e-9250-2d1e9eb67e13.jpg",
@@ -16366,8 +16366,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/717bd8bf-2423-4679-bef4-7767e14db2b6.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/717bd8bf-2423-4679-bef4-7767e14db2b6.jpg",
@@ -16409,8 +16409,8 @@
   "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/a2f7cf0d-dcbc-4085-8028-f232ef55af0c.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/a2f7cf0d-dcbc-4085-8028-f232ef55af0c.jpg",
@@ -16452,8 +16452,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/e3765162-f586-452b-ac2c-02174c3e0e12.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/e3765162-f586-452b-ac2c-02174c3e0e12.jpg",
@@ -16495,8 +16495,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15422112/821579922335.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15422112/821579922335.jpg",
@@ -16538,8 +16538,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/4cf40bcc-ef81-4c14-9428-c49f3302d941.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/4cf40bcc-ef81-4c14-9428-c49f3302d941.jpg",
@@ -16581,8 +16581,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/ec97ac20-1d69-4383-adfe-b8af5b6cc6b3.jpg",
   "images": [
    "https://cf.cjdropshipping.com/ec97ac20-1d69-4383-adfe-b8af5b6cc6b3.jpg",
@@ -16624,8 +16624,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/12/30/02/1603ab31-181f-4264-b8a8-3245849a4a39.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/12/30/02/1603ab31-181f-4264-b8a8-3245849a4a39.jpg",
@@ -16667,8 +16667,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/19ee2cf9-5bd0-4ff3-9b2a-6248257ffc34.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/19ee2cf9-5bd0-4ff3-9b2a-6248257ffc34.jpg",
@@ -16710,8 +16710,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/6a91e981-67ae-4209-bac7-ef05f835691e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/6a91e981-67ae-4209-bac7-ef05f835691e.jpg",
@@ -16753,8 +16753,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/03/01/12/b938b3de-129c-4516-b538-b9cbdc6066a6_fine.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/03/01/12/b938b3de-129c-4516-b538-b9cbdc6066a6_fine.jpeg",
@@ -16796,8 +16796,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2026/07/14/06/39532a04-cfba-44b5-afc8-0f551711c157_fine.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2026/07/14/06/39532a04-cfba-44b5-afc8-0f551711c157_fine.jpeg",
@@ -16840,8 +16840,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/34f81833-bc9b-4c2a-8fbf-16f712a8e97b.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/34f81833-bc9b-4c2a-8fbf-16f712a8e97b.jpg",
@@ -16883,8 +16883,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/bf8ac05e-ec88-4259-a351-abd7a75991d6.jpg",
   "images": [
    "https://cf.cjdropshipping.com/bf8ac05e-ec88-4259-a351-abd7a75991d6.jpg",
@@ -16926,8 +16926,8 @@
   "price": 19.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/eb8b9b2f-aea8-4712-97db-59045b58f19b.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/eb8b9b2f-aea8-4712-97db-59045b58f19b.jpg",
@@ -16969,8 +16969,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2024/07/29/09/dbc1186f-51be-4802-9c9f-4980d0624d3c.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2024/07/29/09/dbc1186f-51be-4802-9c9f-4980d0624d3c.jpg",
@@ -17012,8 +17012,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2eede604-4496-4337-8de8-9ec157053ce1.jpg",
   "images": [
    "https://cf.cjdropshipping.com/2eede604-4496-4337-8de8-9ec157053ce1.jpg",
@@ -17055,8 +17055,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/53fd7ada-56d3-44ba-bee8-a8edafbf7763.png",
   "images": [
    "https://cf.cjdropshipping.com/53fd7ada-56d3-44ba-bee8-a8edafbf7763.png",
@@ -17098,8 +17098,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/8f51d6d7-fbb9-4181-9e80-6bd8e2b93e30.png",
   "images": [
    "https://cf.cjdropshipping.com/8f51d6d7-fbb9-4181-9e80-6bd8e2b93e30.png",
@@ -17141,8 +17141,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/906fb40b-0487-4ec5-8d88-72aef04bc639.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/906fb40b-0487-4ec5-8d88-72aef04bc639.jpg",
@@ -17184,8 +17184,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-accelerate.aliyuncs.com/7a46a8e4-e730-4622-9779-11ddadc47fd9.jpg",
   "images": [
    "https://cc-west-usa.oss-accelerate.aliyuncs.com/7a46a8e4-e730-4622-9779-11ddadc47fd9.jpg",
@@ -17229,8 +17229,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/94fac8aa-d1f6-4afa-b037-e31f63e57d2f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/94fac8aa-d1f6-4afa-b037-e31f63e57d2f.jpg",
@@ -17274,8 +17274,8 @@
   "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/b7a4fe97-1e58-47d3-8773-c81997ab3a2d.jpg",
   "images": [
    "https://cf.cjdropshipping.com/b7a4fe97-1e58-47d3-8773-c81997ab3a2d.jpg",
@@ -17319,8 +17319,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/084483a2-c151-4ee7-89d7-40cef14bd3d0.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/084483a2-c151-4ee7-89d7-40cef14bd3d0.jpg",
@@ -17364,8 +17364,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/07/04/09/fe5bffdf-9f3f-45ae-a33b-b50f5e541630.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/07/04/09/fe5bffdf-9f3f-45ae-a33b-b50f5e541630.jpg",
@@ -17409,8 +17409,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/293BPT99DG8EHBMX9VF7SJVCCH.png",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/293BPT99DG8EHBMX9VF7SJVCCH.png",
@@ -17454,8 +17454,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17883072/a63e9754-8572-4dab-9ec4-85f7da5fa6fa.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17883072/a63e9754-8572-4dab-9ec4-85f7da5fa6fa.jpg",
@@ -17499,8 +17499,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/dc36aa24-2358-485c-83c0-6ae2b887f9a4.jpg",
   "images": [
    "https://cf.cjdropshipping.com/dc36aa24-2358-485c-83c0-6ae2b887f9a4.jpg",
@@ -17544,8 +17544,8 @@
   "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/42475d7a-e94b-40b2-b746-e83aead89552.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/42475d7a-e94b-40b2-b746-e83aead89552.jpg",
@@ -17589,8 +17589,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15699456/460998791748.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15699456/460998791748.jpg",
@@ -17634,8 +17634,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/6WV08CFRS98W5RNNNEE6FJZBHK.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/6WV08CFRS98W5RNNNEE6FJZBHK.jpg",
@@ -17679,8 +17679,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17882208/f3534296-ea5a-4c29-909e-ccf527b2bb9d.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17882208/f3534296-ea5a-4c29-909e-ccf527b2bb9d.jpg",
@@ -17724,8 +17724,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/0BBWQN4AAB9XK99G2188CX4F4P.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/0BBWQN4AAB9XK99G2188CX4F4P.jpg",
@@ -17770,8 +17770,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/1545HMRXJH89BVNKG149DTP6E3.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/1545HMRXJH89BVNKG149DTP6E3.jpg",
@@ -17815,8 +17815,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17932320/5a124867-1c34-43b9-9354-d079c2b3ea6e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17932320/5a124867-1c34-43b9-9354-d079c2b3ea6e.jpg",
@@ -17860,8 +17860,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/17889120/ff50b672-4d7d-496e-a1b5-adaed48a0189.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/17889120/ff50b672-4d7d-496e-a1b5-adaed48a0189.jpg",
@@ -17905,8 +17905,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/01/13/06/308d1486-64be-463c-a2ec-d5368d110f4f.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/01/13/06/308d1486-64be-463c-a2ec-d5368d110f4f.jpg",
@@ -17951,8 +17951,8 @@
   "price": 20.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/e85246b1-a360-40f6-8cff-4dd6d794c41b.jpg",
   "images": [
    "https://cf.cjdropshipping.com/e85246b1-a360-40f6-8cff-4dd6d794c41b.jpg",
@@ -17998,8 +17998,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/26f46ee8-5cb8-4a3c-8d44-b82d99b36d1f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/26f46ee8-5cb8-4a3c-8d44-b82d99b36d1f.jpg",
@@ -18044,8 +18044,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/06e1d101-e6c8-4198-8de3-1c1511076379.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/06e1d101-e6c8-4198-8de3-1c1511076379.jpg",
@@ -18090,8 +18090,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/1bb172c1-6528-4ad9-a27d-d866f29719c3.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/1bb172c1-6528-4ad9-a27d-d866f29719c3.jpg",
@@ -18136,8 +18136,8 @@
   "price": 22.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/b0d73c1c-cb69-4853-ad6e-a2653b131085.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/b0d73c1c-cb69-4853-ad6e-a2653b131085.jpg",
@@ -18182,8 +18182,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/02/19/03/46b0af2b-951b-41fc-bcc6-a1c7c9b9847d.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/02/19/03/46b0af2b-951b-41fc-bcc6-a1c7c9b9847d.jpg",
@@ -18228,8 +18228,8 @@
   "price": 23.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2024/08/09/07/b9f88110-3737-4810-a821-ac8aa5c57e27.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2024/08/09/07/b9f88110-3737-4810-a821-ac8aa5c57e27.jpg",
@@ -18274,8 +18274,8 @@
   "price": 22.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17778528/6897d263-e84d-40e8-9118-d10bdbdec2eb.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17778528/6897d263-e84d-40e8-9118-d10bdbdec2eb.jpg",
@@ -18321,8 +18321,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/0590W9M1HG8Q19NYBHF79Z09A6.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/0590W9M1HG8Q19NYBHF79Z09A6.jpg",
@@ -18366,8 +18366,8 @@
   "price": 25.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/8a328595-88a7-433b-aa1c-39c94370af1f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/8a328595-88a7-433b-aa1c-39c94370af1f.jpg",
@@ -18411,8 +18411,8 @@
   "price": 25.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17796672/85204e5b-08fe-47e5-a000-a3c55ec7915e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17796672/85204e5b-08fe-47e5-a000-a3c55ec7915e.jpg",
@@ -18456,8 +18456,8 @@
   "price": 33.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/257e9069-27e8-4dd0-b119-7722bfd2da05.png",
   "images": [
    "https://cf.cjdropshipping.com/257e9069-27e8-4dd0-b119-7722bfd2da05.png",
@@ -18501,8 +18501,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/c92cc466-0903-4bce-b3b3-120f496b3dfb.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/c92cc466-0903-4bce-b3b3-120f496b3dfb.png"
@@ -18544,8 +18544,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/326b61c5-1560-4020-966e-492e94e6649b.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/326b61c5-1560-4020-966e-492e94e6649b.jpg",
@@ -18588,8 +18588,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/333357a7-014a-4c91-bdab-36cac39ec755.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/333357a7-014a-4c91-bdab-36cac39ec755.jpg",
@@ -18633,8 +18633,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/1fd1b2f1-4523-43bc-b727-277d2de04bd0.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/1fd1b2f1-4523-43bc-b727-277d2de04bd0.png"
@@ -18676,8 +18676,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/ea660463-e49a-472a-852b-bfbec55c5112.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/ea660463-e49a-472a-852b-bfbec55c5112.png",
@@ -18722,8 +18722,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/995d3377-bebd-48f4-92b9-013706604bb7.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/995d3377-bebd-48f4-92b9-013706604bb7.png"
@@ -18765,8 +18765,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/b85c881a-619e-4128-941c-5522c798c9ef.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/b85c881a-619e-4128-941c-5522c798c9ef.png"
@@ -18808,8 +18808,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/22576cd9-694f-43cc-b0ae-43fe040c9f12.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/22576cd9-694f-43cc-b0ae-43fe040c9f12.png"
@@ -18851,8 +18851,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/0fe0ad36-4b47-4e65-9b0a-cffe6bbb0aa3.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/0fe0ad36-4b47-4e65-9b0a-cffe6bbb0aa3.png"
@@ -18894,8 +18894,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/05/14/09/0592953d-9542-49e5-91a2-864ecc02b5b0.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/05/14/09/0592953d-9542-49e5-91a2-864ecc02b5b0.jpg",
@@ -18940,8 +18940,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/3516b0f1-7558-4c97-9b73-d8730cb1203d.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/3516b0f1-7558-4c97-9b73-d8730cb1203d.jpg",
@@ -18986,8 +18986,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/ae9fec98-5758-49b9-888f-c7989dd8cf7d.png",
   "images": [
    "https://cf.cjdropshipping.com/ae9fec98-5758-49b9-888f-c7989dd8cf7d.png",
@@ -19030,8 +19030,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/4ec29fe4-6075-427f-8e1e-3b4e937ddc4b.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/4ec29fe4-6075-427f-8e1e-3b4e937ddc4b.jpg",
@@ -19075,8 +19075,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/38C0F5S5GC8QP83AYNCH6CJ1GZ.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/38C0F5S5GC8QP83AYNCH6CJ1GZ.jpg",
@@ -19124,8 +19124,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/17883072/772e39a5-5834-4e7c-af55-01b1b95c08da.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/17883072/772e39a5-5834-4e7c-af55-01b1b95c08da.jpg",
@@ -19172,8 +19172,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/92cd4ab1-7d90-491a-b3d4-6d29de0ae3ca.jpg",
   "images": [
    "https://cf.cjdropshipping.com/92cd4ab1-7d90-491a-b3d4-6d29de0ae3ca.jpg",
@@ -19218,8 +19218,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2QEP51QNG784GVZ2AAB7RHVJ4B.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2QEP51QNG784GVZ2AAB7RHVJ4B.jpg",
@@ -19264,8 +19264,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/74d920f8-4be9-40ff-a66d-54a214afd599.jpg",
   "images": [
    "https://cf.cjdropshipping.com/74d920f8-4be9-40ff-a66d-54a214afd599.jpg",
@@ -19310,8 +19310,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/saleyee-import/d77c17678d2241a59d92ef3f649d9e14.jpg",
   "images": [
    "https://cf.cjdropshipping.com/saleyee-import/d77c17678d2241a59d92ef3f649d9e14.jpg",
@@ -19358,8 +19358,8 @@
   "price": 31.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/doba-import/9697954ac99b49fe88542b81b9811754.jpg",
   "images": [
    "https://cf.cjdropshipping.com/doba-import/9697954ac99b49fe88542b81b9811754.jpg",
@@ -19404,8 +19404,8 @@
   "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/628c5d80-908d-4c0f-ad38-220fb9446e3f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/628c5d80-908d-4c0f-ad38-220fb9446e3f.jpg",
@@ -19453,8 +19453,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17933184/4fde3c05-a44f-43e4-8ceb-fb33c3e641a8.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17933184/4fde3c05-a44f-43e4-8ceb-fb33c3e641a8.jpg",
@@ -19501,8 +19501,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/d95e60f4-67a5-49b0-a221-8b127e7b1a50.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/d95e60f4-67a5-49b0-a221-8b127e7b1a50.jpg",
@@ -19550,8 +19550,8 @@
   "price": 21.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/5HFWKFZYPE914T93GAB3QW57WD.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/5HFWKFZYPE914T93GAB3QW57WD.jpg",
@@ -19597,8 +19597,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/186dac7b-5873-4b0d-b31d-bb392cbf29d9.png",
   "images": [
    "https://cf.cjdropshipping.com/186dac7b-5873-4b0d-b31d-bb392cbf29d9.png",
@@ -19642,8 +19642,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15843744/1885331357680.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15843744/1885331357680.jpg",
@@ -19688,8 +19688,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2Y7V9C7P3995JSSSBTDM83FQ22.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2Y7V9C7P3995JSSSBTDM83FQ22.jpg",
@@ -19734,8 +19734,8 @@
   "price": 17.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/53V8R1R7359C6RJX2PPSK79W2A.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/53V8R1R7359C6RJX2PPSK79W2A.jpg",
@@ -19780,8 +19780,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/15549984/938335136596.jpg",
   "images": [
    "https://cf.cjdropshipping.com/15549984/938335136596.jpg",
@@ -19825,8 +19825,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/0c23a195-5a29-4a6a-a789-7940751dd85e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/0c23a195-5a29-4a6a-a789-7940751dd85e.jpg",
@@ -19871,8 +19871,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/b3e49833-d9fd-4d19-be60-264ba4832e68.jpeg",
   "images": [
    "https://cf.cjdropshipping.com/b3e49833-d9fd-4d19-be60-264ba4832e68.jpeg",
@@ -19917,8 +19917,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/aded506a-b50b-4083-bd9d-7543005a104b.png",
   "images": [
    "https://cf.cjdropshipping.com/aded506a-b50b-4083-bd9d-7543005a104b.png",
@@ -19963,8 +19963,8 @@
   "price": 22.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17883936/85f63dd0-2a9f-4845-acf9-693a1b836856.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17883936/85f63dd0-2a9f-4845-acf9-693a1b836856.jpg",
@@ -20009,8 +20009,8 @@
   "price": 26.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/828f9839-d647-4857-a71c-a992ff5f868f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/828f9839-d647-4857-a71c-a992ff5f868f.jpg",
@@ -20056,8 +20056,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/1bedf0d4-31dd-435e-a034-12508e64ccb3.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/1bedf0d4-31dd-435e-a034-12508e64ccb3.png",
@@ -20102,8 +20102,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/00db6d46-e314-4f0f-bfe0-3fc3e5fc1e64.jpg",
   "images": [
    "https://cf.cjdropshipping.com/00db6d46-e314-4f0f-bfe0-3fc3e5fc1e64.jpg",
@@ -20149,8 +20149,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/0daa55b6-2df4-47d1-9b63-93c0d0fb256e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/0daa55b6-2df4-47d1-9b63-93c0d0fb256e.jpg",
@@ -20195,8 +20195,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2025/05/15/05/fc14faed-8feb-4689-9f44-9a67eb9b259a.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2025/05/15/05/fc14faed-8feb-4689-9f44-9a67eb9b259a.jpg",
@@ -20239,8 +20239,8 @@
   "price": 19.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/a47ea453-267c-4d86-be57-d29437250046.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/a47ea453-267c-4d86-be57-d29437250046.png",
@@ -20286,8 +20286,8 @@
   "price": 20.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/eb024618-ec4e-43c1-9f22-3959934252bd.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/eb024618-ec4e-43c1-9f22-3959934252bd.jpg"
@@ -20329,8 +20329,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/8d834a52-5c04-46e9-a837-fbd065f4237c.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/8d834a52-5c04-46e9-a837-fbd065f4237c.jpg",
@@ -20375,8 +20375,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/97f6be29-6f2c-4d42-bcbf-9bc0d4c915f4.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/97f6be29-6f2c-4d42-bcbf-9bc0d4c915f4.jpg",
@@ -20421,8 +20421,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/f6a66bb1-3006-4e48-a3fc-10b842deadf8.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/f6a66bb1-3006-4e48-a3fc-10b842deadf8.jpg",
@@ -20467,8 +20467,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2024/10/17/02/eb3a22ff-1bd8-436a-a463-4e6a3ca3c5c5.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2024/10/17/02/eb3a22ff-1bd8-436a-a463-4e6a3ca3c5c5.jpg",
@@ -20512,8 +20512,8 @@
   "price": 22.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/saleyee-import/eb4c12027ed54884a1f607b00500c59b.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/saleyee-import/eb4c12027ed54884a1f607b00500c59b.png",
@@ -20557,8 +20557,8 @@
   "price": 24.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/saleyee-import/21b75c4b6d944d11a32cfa893449e576.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/saleyee-import/21b75c4b6d944d11a32cfa893449e576.jpg",
@@ -20602,8 +20602,8 @@
   "price": 24.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/saleyee-import/24969734e0aa4ed1b4791b984de96610.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/saleyee-import/24969734e0aa4ed1b4791b984de96610.jpg",
@@ -20647,8 +20647,8 @@
   "price": 21.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/saleyee-import/e6157a8b234144be99e4a4589d1bd7cf.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/saleyee-import/e6157a8b234144be99e4a4589d1bd7cf.jpg",
@@ -20692,8 +20692,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/a835d124-5214-4204-8ba5-823539cf3055.jpeg",
   "images": [
    "https://cf.cjdropshipping.com/a835d124-5214-4204-8ba5-823539cf3055.jpeg",
@@ -20737,8 +20737,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2024/11/04/08/f06cd144-4d55-4637-9274-00382e479bb1_trans.jpeg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2024/11/04/08/f06cd144-4d55-4637-9274-00382e479bb1_trans.jpeg",
@@ -20782,8 +20782,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2NYFMHC66F92ZV7RA3FHJ7AR38.jpg",
   "images": [
    "https://xffbbhangzhou.oss-cn-hangzhou.aliyuncs.com/product/2NYFMHC66F92ZV7RA3FHJ7AR38.jpg",
@@ -20827,8 +20827,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17883072/3d9a31f3-b8e6-41df-90bd-6e356268631d.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17883072/3d9a31f3-b8e6-41df-90bd-6e356268631d.jpg",
@@ -20874,8 +20874,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17889120/3357e0a3-8e1f-4f12-8a37-6a29dedc62b9.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17889120/3357e0a3-8e1f-4f12-8a37-6a29dedc62b9.jpg",
@@ -20919,8 +20919,8 @@
   "price": 26.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/d4035c68-efb4-4163-ae44-d83eb1355be8.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/d4035c68-efb4-4163-ae44-d83eb1355be8.png",
@@ -20964,8 +20964,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/45372190-5047-406f-bd0b-269a5c54d680.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/45372190-5047-406f-bd0b-269a5c54d680.jpg",
@@ -21011,8 +21011,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/296c7a82-dcb5-495c-8f3e-bea9161140ea.png",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/296c7a82-dcb5-495c-8f3e-bea9161140ea.png",
@@ -21058,8 +21058,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-accelerate.aliyuncs.com/2055/13082926783253.jpg",
   "images": [
    "https://cc-west-usa.oss-accelerate.aliyuncs.com/2055/13082926783253.jpg",
@@ -21108,8 +21108,8 @@
   "price": 28.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cc-west-usa.oss-us-west-1.aliyuncs.com/f3b42e2b-aacd-4111-aa3e-ef6f4bc8eb97.jpg",
   "images": [
    "https://cc-west-usa.oss-us-west-1.aliyuncs.com/f3b42e2b-aacd-4111-aa3e-ef6f4bc8eb97.jpg",
@@ -21152,8 +21152,8 @@
   "price": 21.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/c78e1085-486e-49ef-a2a5-e8e4b4da5c20.jpg",
   "images": [
    "https://cf.cjdropshipping.com/c78e1085-486e-49ef-a2a5-e8e4b4da5c20.jpg",
@@ -21206,8 +21206,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/7890d910-7540-4a91-b72c-5c1b69b98693.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/7890d910-7540-4a91-b72c-5c1b69b98693.jpg",
@@ -21261,8 +21261,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2e44b1cf-e31b-4d11-ac29-fe875754167f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/2e44b1cf-e31b-4d11-ac29-fe875754167f.jpg",
@@ -21314,8 +21314,8 @@
   "price": 19.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/quick/product/417901e3-8aaa-489d-ac22-e1b8b2ec6a70.jpg",
   "images": [
    "https://cf.cjdropshipping.com/quick/product/417901e3-8aaa-489d-ac22-e1b8b2ec6a70.jpg",
@@ -21364,8 +21364,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://oss-cf.cjdropshipping.com/product/2023/10/19/09/a609dc4e-e92f-446b-b143-cdb9254a085e.jpg",
   "images": [
    "https://oss-cf.cjdropshipping.com/product/2023/10/19/09/a609dc4e-e92f-446b-b143-cdb9254a085e.jpg",
@@ -21412,8 +21412,8 @@
   "price": 24.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/1619598469027.jpg",
   "images": [
    "https://cf.cjdropshipping.com/1619598469027.jpg",
@@ -21464,8 +21464,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/20200819/5116278461228.jpg",
   "images": [
    "https://cf.cjdropshipping.com/20200819/5116278461228.jpg",
@@ -21510,8 +21510,8 @@
   "price": 28.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/65622623-63e9-4ecb-8dd1-792208f766ec.jpg",
   "images": [
    "https://cf.cjdropshipping.com/65622623-63e9-4ecb-8dd1-792208f766ec.jpg",
@@ -21557,8 +21557,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/b6dcb3b5-77eb-4a99-b51e-ab7a834e3366.png",
   "images": [
    "https://cf.cjdropshipping.com/b6dcb3b5-77eb-4a99-b51e-ab7a834e3366.png",
@@ -21603,8 +21603,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/4dc0df0b-b0a5-4546-b5ca-14406d94409c.jpg",
   "images": [
    "https://cf.cjdropshipping.com/4dc0df0b-b0a5-4546-b5ca-14406d94409c.jpg",
@@ -21648,8 +21648,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/f85dad7e-11da-42d7-abde-caeb3fcbbf04.jpg",
   "images": [
    "https://cf.cjdropshipping.com/f85dad7e-11da-42d7-abde-caeb3fcbbf04.jpg",
@@ -21695,8 +21695,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/f7baf93b-4244-4c07-b863-f0298049ff3b.jpg",
   "images": [
    "https://cf.cjdropshipping.com/f7baf93b-4244-4c07-b863-f0298049ff3b.jpg",
@@ -21743,8 +21743,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/3a2e55e7-6de3-4ca6-bd5c-ff6d7b368f8d.jpg",
   "images": [
    "https://cf.cjdropshipping.com/3a2e55e7-6de3-4ca6-bd5c-ff6d7b368f8d.jpg",
@@ -21793,8 +21793,8 @@
   "price": 16.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/3eeb569e-4b92-4298-b981-6e274c5796fa.jpg",
   "images": [
    "https://cf.cjdropshipping.com/3eeb569e-4b92-4298-b981-6e274c5796fa.jpg",
@@ -21842,8 +21842,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/3e7e7c06-89c0-472e-bcf2-a6b1c4bfaa51.jpg",
   "images": [
    "https://cf.cjdropshipping.com/3e7e7c06-89c0-472e-bcf2-a6b1c4bfaa51.jpg",
@@ -21890,8 +21890,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/fe69cf81-b46b-438a-a273-e04e9c7d2be4.png",
   "images": [
    "https://cf.cjdropshipping.com/fe69cf81-b46b-438a-a273-e04e9c7d2be4.png",
@@ -21944,8 +21944,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/f315089a-5194-4898-9a9e-5e12c5a68e20.jpg",
   "images": [
    "https://cf.cjdropshipping.com/f315089a-5194-4898-9a9e-5e12c5a68e20.jpg",
@@ -21991,8 +21991,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/62f3e1ea-0e4a-4867-b9ff-658b468bedc4.png",
   "images": [
    "https://cf.cjdropshipping.com/62f3e1ea-0e4a-4867-b9ff-658b468bedc4.png",
@@ -22041,8 +22041,8 @@
   "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/cfaeaa6c-dd79-405a-b742-87e2d4a198a3.jpg",
   "images": [
    "https://cf.cjdropshipping.com/cfaeaa6c-dd79-405a-b742-87e2d4a198a3.jpg",
@@ -22087,8 +22087,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/747a8f74-5b02-4adc-8750-8dc6d0d7283e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/747a8f74-5b02-4adc-8750-8dc6d0d7283e.jpg",
@@ -22133,8 +22133,8 @@
   "price": 14.49,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/79210ff0-46ca-4980-a9e2-74db2cd254d1.jpg",
   "images": [
    "https://cf.cjdropshipping.com/79210ff0-46ca-4980-a9e2-74db2cd254d1.jpg",
@@ -22178,8 +22178,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17927136/01936429-6ca2-4dab-901c-b747ff486eec.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17927136/01936429-6ca2-4dab-901c-b747ff486eec.jpg",
@@ -22224,8 +22224,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17927136/41f06e5f-69d2-4de6-9903-1772fdc44216.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17927136/41f06e5f-69d2-4de6-9903-1772fdc44216.jpg",
@@ -22269,8 +22269,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17927136/1d7194df-167b-4bbd-b73d-5304c5a70f0f.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17927136/1d7194df-167b-4bbd-b73d-5304c5a70f0f.jpg",
@@ -22314,8 +22314,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17905536/dfb150e7-e077-43d9-897d-dedbd60656d6.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17905536/dfb150e7-e077-43d9-897d-dedbd60656d6.jpg",
@@ -22359,8 +22359,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17902080/5fa94ac9-3bd8-4b95-9f21-45dc5e0269a5.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17902080/5fa94ac9-3bd8-4b95-9f21-45dc5e0269a5.jpg",
@@ -22405,8 +22405,8 @@
   "price": 15.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17904672/0ea9cab9-f80f-4bc2-b3bd-fd40fe7dc6c4.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17904672/0ea9cab9-f80f-4bc2-b3bd-fd40fe7dc6c4.jpg",
@@ -22450,8 +22450,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2ef51ef1-a3ba-43ad-9ea3-156fde7405e3.jpg",
   "images": [
    "https://cf.cjdropshipping.com/2ef51ef1-a3ba-43ad-9ea3-156fde7405e3.jpg",
@@ -22495,8 +22495,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/64a8e36d-c0e2-4547-96b2-c6c6391c5db3.jpg",
   "images": [
    "https://cf.cjdropshipping.com/64a8e36d-c0e2-4547-96b2-c6c6391c5db3.jpg",
@@ -22540,8 +22540,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/7324cf98-8770-4d9b-8fec-d63e98860983.jpg",
   "images": [
    "https://cf.cjdropshipping.com/7324cf98-8770-4d9b-8fec-d63e98860983.jpg",
@@ -22585,8 +22585,8 @@
   "price": 12.49,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/845563ab-4894-444e-abda-25609c8309f3.jpg",
   "images": [
    "https://cf.cjdropshipping.com/845563ab-4894-444e-abda-25609c8309f3.jpg",
@@ -22630,8 +22630,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/bcc463bc-f133-4873-b471-30c06e87308e.jpg",
   "images": [
    "https://cf.cjdropshipping.com/bcc463bc-f133-4873-b471-30c06e87308e.jpg",
@@ -22675,8 +22675,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/7269ae28-1cbf-4c25-a280-e0324c266b55.jpg",
   "images": [
    "https://cf.cjdropshipping.com/7269ae28-1cbf-4c25-a280-e0324c266b55.jpg",
@@ -22720,8 +22720,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/9b364889-fef9-422e-9816-3ac7fae921f3.jpg",
   "images": [
    "https://cf.cjdropshipping.com/9b364889-fef9-422e-9816-3ac7fae921f3.jpg",
@@ -22765,8 +22765,8 @@
   "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/2896296a-009b-4b1b-852e-f9b0954f3326.jpg",
   "images": [
    "https://cf.cjdropshipping.com/2896296a-009b-4b1b-852e-f9b0954f3326.jpg",
@@ -22811,8 +22811,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/f48cae67-8d3a-4c7e-b117-bb008daf30c6.jpg",
   "images": [
    "https://cf.cjdropshipping.com/f48cae67-8d3a-4c7e-b117-bb008daf30c6.jpg",
@@ -22857,8 +22857,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/b7699f67-05d3-48f5-a69a-92cb3dae9000.jpg",
   "images": [
    "https://cf.cjdropshipping.com/b7699f67-05d3-48f5-a69a-92cb3dae9000.jpg",
@@ -22902,8 +22902,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/b37fbd28-371d-4f49-9470-e512f488862b.jpg",
   "images": [
    "https://cf.cjdropshipping.com/b37fbd28-371d-4f49-9470-e512f488862b.jpg",
@@ -22948,8 +22948,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/c8f64cde-c84a-4bb5-8638-ec2411ae09c1.jpg",
   "images": [
    "https://cf.cjdropshipping.com/c8f64cde-c84a-4bb5-8638-ec2411ae09c1.jpg",
@@ -22994,8 +22994,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17511552/1939152128396496896.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17511552/1939152128396496896.jpg",
@@ -23040,8 +23040,8 @@
   "price": 13.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/saleyee-import/d98c03e5f51542b3a3c7a26fb8992f19.jpg",
   "images": [
    "https://cf.cjdropshipping.com/saleyee-import/d98c03e5f51542b3a3c7a26fb8992f19.jpg",
@@ -23086,8 +23086,8 @@
   "price": 14.49,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/doba-import/d9ad1ffe84b549e4ae7928dbd2ce8c3b.jpg",
   "images": [
    "https://cf.cjdropshipping.com/doba-import/d9ad1ffe84b549e4ae7928dbd2ce8c3b.jpg",
@@ -23132,8 +23132,8 @@
   "price": 18.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/28c0a9bb-bd5e-43a0-8dc0-338dfc9be256.jpg",
   "images": [
    "https://cf.cjdropshipping.com/28c0a9bb-bd5e-43a0-8dc0-338dfc9be256.jpg",
@@ -23178,8 +23178,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/52ded533-448f-4545-bf0b-42c77c2449c5.jpg",
   "images": [
    "https://cf.cjdropshipping.com/52ded533-448f-4545-bf0b-42c77c2449c5.jpg",
@@ -23223,8 +23223,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/17762976/ce70c846-c8f4-40b2-9e66-d6707cb70362.jpg",
   "images": [
    "https://cf.cjdropshipping.com/17762976/ce70c846-c8f4-40b2-9e66-d6707cb70362.jpg",
@@ -23268,8 +23268,8 @@
   "price": 8.49,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/92c33d48-558c-4269-81af-94717c1b7973.jpg",
   "images": [
    "https://cf.cjdropshipping.com/92c33d48-558c-4269-81af-94717c1b7973.jpg",
@@ -23314,8 +23314,8 @@
   "price": 27.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/f88e92e2-ee74-4f6e-83b2-c1609ff5613d.jpg",
   "images": [
    "https://cf.cjdropshipping.com/f88e92e2-ee74-4f6e-83b2-c1609ff5613d.jpg",
@@ -23360,8 +23360,8 @@
   "price": 8.79,
   "stock": 10,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/4d66e1be-0432-4e36-8208-0cea7ecf15e6.jpeg",
   "images": [
    "https://cf.cjdropshipping.com/4d66e1be-0432-4e36-8208-0cea7ecf15e6.jpeg",
@@ -23406,8 +23406,8 @@
   "price": 8.49,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://cf.cjdropshipping.com/31580734-22c6-4599-8305-59602a41a09d.jpg",
   "images": [
    "https://cf.cjdropshipping.com/31580734-22c6-4599-8305-59602a41a09d.jpg",
