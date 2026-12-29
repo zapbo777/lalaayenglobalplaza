@@ -61,7 +61,7 @@
     var aff=affiliateHref(p);
     if(aff){
       form.hidden=true;
-      var a=el('a',{class:'lc-primary',href:aff,target:'_blank',rel:'noopener noreferrer sponsored'},'Shop on Temu');
+      var a=el('a',{class:'lc-primary',href:aff,target:'_blank',rel:'noopener noreferrer sponsored'},(/aliexpress\.com/i.test(aff)?'Shop on AliExpress':'Shop on Temu'));
       body.appendChild(a);applyPrices(body);d.showModal();return;
     }
     var b=el('button',{type:'button',class:'lc-primary'},buyable?'＋ Add to Cart':'Unavailable');b.disabled=!buyable;

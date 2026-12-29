@@ -50,7 +50,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-11 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4FrNTgk",
+  "source": "aliexpress"
  },
  {
   "id": "item-03c10d79-dbfe-5994-85f8-ed1757b438c3",
@@ -79,7 +82,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 8.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4TGfVxK",
+  "source": "aliexpress"
  },
  {
   "id": "item-05eb27bc-09a4-5d5b-a2bd-59894079999c",
@@ -106,7 +112,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S101ae626873e49af9aebb580745729f74.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3m8TQGY",
+  "source": "aliexpress"
  },
  {
   "id": "item-062839b2-ab98-5dcf-9d18-13ef4e2e0e21",
@@ -153,7 +162,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-11 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3K5s0Pm",
+  "source": "aliexpress"
  },
  {
   "id": "item-10d086d2-76b0-542c-85a0-98733982269d",
@@ -180,7 +192,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1d61c8fc9acf4ca38347b6ff5ce12f656.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4SOE9He",
+  "source": "aliexpress"
  },
  {
   "id": "item-18063f15-24cf-5952-9e21-e5d6222e8e52",
@@ -207,7 +222,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S90bda7ad15594eac8f547d0f98e95de1h.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4nIyXLK",
+  "source": "aliexpress"
  },
  {
   "id": "item-18e840c9-fdb5-51cf-b6de-0de6c27fdb34",
@@ -234,7 +252,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0411696acc0042fc89393276e89431d7q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3fLParA",
+  "source": "aliexpress"
  },
  {
   "id": "item-1b87be13-add8-54a2-93b5-ef9492053bed",
@@ -261,7 +282,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5e35b9593bca4b919b9d034050690354J.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2Q7W62M",
+  "source": "aliexpress"
  },
  {
   "id": "item-2043c21a-1024-5648-a0c7-bd75b9a0dd72",
@@ -288,7 +312,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se0903d78d52347dfa14bca3bf3615d86c.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3vMdKpS",
+  "source": "aliexpress"
  },
  {
   "id": "item-20fc75cd-b398-5391-82ce-4f792797ef15",
@@ -315,7 +342,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3a3c9a8eb2114088b14c2f86bdbc034bY.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4Kh9WnQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-214d4793-c291-524a-89b0-69fd0582125f",
@@ -330,8 +360,8 @@
   "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc6b616677844b77abded5784d532a5aA.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/Sbc6b616677844b77abded5784d532a5aA.jpg",
@@ -369,7 +399,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb4f8aabe7f654c80a5e7ceaad65db65c3.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4V8OVcU",
+  "source": "aliexpress"
  },
  {
   "id": "item-28bfee14-1e29-5c69-9e74-43d530ecbba0",
@@ -396,7 +429,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S11883d38b88347ffb6207c276b2fbf77E.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3aT5ZtW",
+  "source": "aliexpress"
  },
  {
   "id": "item-28ecd60b-394f-54fe-857f-019a8b962d4c",
@@ -422,7 +458,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc18e83afa12442699eacdea9fb0c38152.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2z4RikC",
+  "source": "aliexpress"
  },
  {
   "id": "item-2ca7f987-1e7c-5c43-9eb5-66d931ea4be2",
@@ -437,8 +476,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S19d435f97c5449da8e57738a7b77734cn.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S19d435f97c5449da8e57738a7b77734cn.jpg",
@@ -476,7 +515,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc25baf0a89b9410cade9389bb67147dcP.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3qmHAUu",
+  "source": "aliexpress"
  },
  {
   "id": "item-35484b0d-3f90-5258-bc3e-9e4f5ed295d3",
@@ -503,7 +545,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S22c325d455734a6296e493202402fefbf.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4ppVru8",
+  "source": "aliexpress"
  },
  {
   "id": "item-42b4a3d6-ae8a-583b-b7c1-f36094d3ced8",
@@ -518,8 +563,8 @@
   "price": 11.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb99b25d09c4245419c9bc0046c21a13am.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb99b25d09c4245419c9bc0046c21a13am.jpg",
@@ -557,7 +602,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0703f30f2d204cea8cb6873cbbc1a028K.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4pUOaS8",
+  "source": "aliexpress"
  },
  {
   "id": "item-4bae3512-7be4-5429-a753-5c6e53988512",
@@ -572,8 +620,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6d25403ab6e048a38e93dc7817638819z.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S6d25403ab6e048a38e93dc7817638819z.jpg",
@@ -611,7 +659,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf7d72515b8a44520bacd6df654cdfa2eq.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3wqnRk4",
+  "source": "aliexpress"
  },
  {
   "id": "item-513ad827-9287-5813-bb06-71efc3150be2",
@@ -638,7 +689,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5533ba32ca0e46fe9e1ca255701a8804d.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4apZSeM",
+  "source": "aliexpress"
  },
  {
   "id": "item-535fc5cc-a02a-5291-85cf-1c17c5f95250",
@@ -665,7 +719,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf5b683dc5f9a4a0e9efc36b0c9418c0cK.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4MPmRr2",
+  "source": "aliexpress"
  },
  {
   "id": "item-5ffadf81-2ea5-558f-9e11-e1ae201658d6",
@@ -692,7 +749,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6c35652c105046d98c7e27a688ce815ck.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3T3WVHq",
+  "source": "aliexpress"
  },
  {
   "id": "item-680c027b-8b06-5a29-aa69-72335d9b1318",
@@ -719,7 +779,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sef4ee705dcc9482ea1375fcc6e431e15S.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3qolZPS",
+  "source": "aliexpress"
  },
  {
   "id": "item-7068cc62-09cd-5a4c-b133-624d0daa0f72",
@@ -746,7 +809,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0e22455e32aa46d38a196ff82d3fce6de.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c432hhKs",
+  "source": "aliexpress"
  },
  {
   "id": "item-75ef96ee-b215-505b-b709-c43fd0759183",
@@ -800,7 +866,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S012b2c01579f40d4814be393728e88f5d.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3GpuXbw",
+  "source": "aliexpress"
  },
  {
   "id": "item-7fb89750-11ec-5232-b572-a3c51dae60b7",
@@ -827,7 +896,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb4da9a125b85415c8df9cd5a94ea46f4U.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3gEuOCs",
+  "source": "aliexpress"
  },
  {
   "id": "item-81e9ba08-dfc6-5fbc-9904-2eec9573febd",
@@ -842,8 +914,8 @@
   "price": 10.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S04080ed3d38c4a63bcaaca9b7e661210L.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S04080ed3d38c4a63bcaaca9b7e661210L.jpg",
@@ -881,7 +953,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0445b607caf54f3f98a1bbc6c10ce75e6.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3vDCTO0",
+  "source": "aliexpress"
  },
  {
   "id": "item-900fb3fd-bbb8-59c9-a086-0b751216fff8",
@@ -907,7 +982,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S2861c327a93e409989910536a36691e2i.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4lkK0va",
+  "source": "aliexpress"
  },
  {
   "id": "item-90f191eb-af72-5b73-9949-b57cf4a09f8c",
@@ -934,7 +1012,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S27536aa2322f42c6ac66252de8db5129B.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3xdZMwy",
+  "source": "aliexpress"
  },
  {
   "id": "item-94cf5e28-f0dd-58a9-9e86-1c713e3928f1",
@@ -961,7 +1042,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S55759fa3cc0d404cbd682a2ac12c48afV.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4oyY1B6",
+  "source": "aliexpress"
  },
  {
   "id": "item-97f976be-36bc-5e62-b4ab-4894ad07e3f1",
@@ -988,7 +1072,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3bccd16d145540fcbab2e9591dff7f53s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4LJtPwo",
+  "source": "aliexpress"
  },
  {
   "id": "item-9aeeb37e-d304-5594-affa-80cd6398fe25",
@@ -1015,7 +1102,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc8f94a1507094284969fa4629cfd8b69m.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4sBFP9W",
+  "source": "aliexpress"
  },
  {
   "id": "item-9c034b60-cbc4-51ad-a51d-06e6af70695b",
@@ -1042,7 +1132,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S26b06b66908e41c78801bdea10e5cb98o.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c33Xbqog",
+  "source": "aliexpress"
  },
  {
   "id": "item-9c524317-b937-554e-ac47-5dcc882dd8e7",
@@ -1069,7 +1162,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa9d67d8fdaa94dfeb1093c45e073f389h.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c31DW9tO",
+  "source": "aliexpress"
  },
  {
   "id": "item-9f5e90ca-0bbe-5a08-bc77-28b707fc3108",
@@ -1096,7 +1192,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S94b7c5e29852453494ec244d7bc5072bi.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c38cr8mc",
+  "source": "aliexpress"
  },
  {
   "id": "item-a1368225-fb58-55e0-9ef0-dc7b6e8016b8",
@@ -1123,7 +1222,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S83f4fc8cfde9460f9d2d24faaaf1d2ac4.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3dzEjsU",
+  "source": "aliexpress"
  },
  {
   "id": "item-a7dc548b-e94b-5187-b17c-c967ddb8477a",
@@ -1150,7 +1252,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3c0b65cce90d4919bd76a11f69915ea4v.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c38d9XC8",
+  "source": "aliexpress"
  },
  {
   "id": "item-ae77da04-7b5f-5931-9ffc-34a40c9223cd",
@@ -1177,7 +1282,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sfe912d1fa9c6408ca61c03021b6292fcG.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3AX5IKG",
+  "source": "aliexpress"
  },
  {
   "id": "item-b6a46026-c635-557e-b9e5-c373fc3ab7f5",
@@ -1204,7 +1312,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S66b023f63a9e41ad9d20734c9bda580dI.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4XBB51I",
+  "source": "aliexpress"
  },
  {
   "id": "item-b6d69f61-cd37-5dbb-942b-8af3b60596f2",
@@ -1231,7 +1342,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9eeb60bea79d4fbab101edb5057b10bfP.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3CyVUSy",
+  "source": "aliexpress"
  },
  {
   "id": "item-b7762027-1596-5dcd-9bcc-37fb480ae139",
@@ -1258,7 +1372,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4c6040623ece459db0f4ce7419dad8b5F.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3RkZVI0",
+  "source": "aliexpress"
  },
  {
   "id": "item-b80896bb-ba0c-555c-a2c2-a5b2d037fa6a",
@@ -1285,7 +1402,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3b62dfc86a894ba88a7ff40dac03d5121.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3O1i5dq",
+  "source": "aliexpress"
  },
  {
   "id": "item-bec01d35-f350-541a-86e5-0281734db8ce",
@@ -1312,7 +1432,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se761206274ca4aa18fda9d0a416c7a6c2.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2JDyRXS",
+  "source": "aliexpress"
  },
  {
   "id": "item-c066a226-804c-5bcd-999c-0aeda7be10b5",
@@ -1339,7 +1462,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S11ad1c63b8da457b878e672062227be6N.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3IQOVx2",
+  "source": "aliexpress"
  },
  {
   "id": "item-c48e3a8c-18ee-5a07-bf0e-2882855a9ddb",
@@ -1366,7 +1492,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd4e5e6f24a3d4d8390b6e1c6698115edA.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3bfhDZe",
+  "source": "aliexpress"
  },
  {
   "id": "item-c9a44b71-f98b-5d13-8ebf-38cb3ce15e6c",
@@ -1393,7 +1522,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sac302f8ce9d1448987c2542f8109558fl.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4kBKU7e",
+  "source": "aliexpress"
  },
  {
   "id": "item-cae533ad-7aaf-579b-b62d-7af5d9587df1",
@@ -1420,7 +1552,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sbea1c7b1a2c6495782d796a0233d8bb8d.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3KlCW92",
+  "source": "aliexpress"
  },
  {
   "id": "item-d490d967-73af-5079-a650-174d306e1f35",
@@ -1447,7 +1582,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S814a85728db049428e44fe8109235d897.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4bvnUfI",
+  "source": "aliexpress"
  },
  {
   "id": "item-d85d1549-add6-5d3d-a5b2-cd5ae83102b4",
@@ -1474,7 +1612,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S06408dcc82274cefba1ed04e878c8d59J.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4Ne0xYc",
+  "source": "aliexpress"
  },
  {
   "id": "item-e0136c59-d7ba-5a7c-85bc-be419da67e0e",
@@ -1501,7 +1642,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S223aa3c02eb04755994cb10bc0fc3134D.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2JxrRze",
+  "source": "aliexpress"
  },
  {
   "id": "item-e2ecc7ea-dfb6-5f7a-8641-2794b567f6f8",
@@ -1527,7 +1671,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd3ee264315d24a0aab1a6459d549a291d.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3cICQh6",
+  "source": "aliexpress"
  },
  {
   "id": "item-e663b47d-813e-56ba-aa0f-4e45e8daeced",
@@ -1554,7 +1701,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf77c591e99de4fbf97b175ef889594058.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Gr4280",
+  "source": "aliexpress"
  },
  {
   "id": "item-e769477d-5276-5725-9fa4-1be258ab250c",
@@ -1581,7 +1731,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S8550ae137f524e0aa7094fb49146df491.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3j0V7ms",
+  "source": "aliexpress"
  },
  {
   "id": "item-e7c38965-7e01-59f3-92b0-dec8ed124319",
@@ -1608,7 +1761,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7a0938bfaa58430792d64d96220cfb652.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3gaYUqM",
+  "source": "aliexpress"
  },
  {
   "id": "item-ec78ff8d-db63-56e9-b59d-a39e65a1574e",
@@ -1635,7 +1791,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S8ba15d69dac44b24a94c1569c742308bm.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c44ekhfw",
+  "source": "aliexpress"
  },
  {
   "id": "item-f5c9b89e-2765-514c-b1df-965754a907c3",
@@ -1662,7 +1821,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S486086a7760449afa340fab5d1fcebf2F.jpeg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3mzOzo8",
+  "source": "aliexpress"
  },
  {
   "id": "item-fb4fb478-a5e9-5c40-a4d4-d46e7ed9f1e1",
@@ -1689,7 +1851,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S399a6e0e711e45e186fe17f6ba2c4468N.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3RSsOXI",
+  "source": "aliexpress"
  },
  {
   "id": "item-6d3bc431-8cdd-5546-a352-f22353e65b97",
@@ -1716,7 +1881,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1eaa59c226494f42833bd0996a1bcfe48.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3wxtTFa",
+  "source": "aliexpress"
  },
  {
   "id": "item-de99b4a3-48c7-5408-9e4d-1c92b7734ffb",
@@ -1743,7 +1911,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5ffc7b97c12d4c79825663cbada32cfe7.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3489nxa",
+  "source": "aliexpress"
  },
  {
   "id": "item-ec0e5e0c-0493-519a-96fb-647b1aa4fb84",
@@ -1770,7 +1941,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf860609b43624c2599731acb48076ee4v.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2zIhSJm",
+  "source": "aliexpress"
  },
  {
   "id": "item-4c53b679-3fb8-5c9e-8fdd-862d19a14000",
@@ -1785,8 +1959,8 @@
   "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S9ec669bb882c483a866e6ef59dd8f9e3Z.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S9ec669bb882c483a866e6ef59dd8f9e3Z.jpg",
@@ -1824,7 +1998,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S685beec4d02643daa6b240f0696e8b19l.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3QLq6ay",
+  "source": "aliexpress"
  },
  {
   "id": "item-33bca3a2-1afd-55f9-9979-1b61e70c006b",
@@ -1851,7 +2028,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd92cc249df9348818ded6349aa918e1eK.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3PXOmfW",
+  "source": "aliexpress"
  },
  {
   "id": "item-fc99458b-1ebd-50fa-a353-b3e70ea22e9d",
@@ -1878,7 +2058,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc4e9825724414d80b26f73daf8e0a6712.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c36SnlUk",
+  "source": "aliexpress"
  },
  {
   "id": "item-caeb1502-1bc6-5d88-9418-8d22c631386c",
@@ -1905,7 +2088,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S2fc2922f295e40cab697ed7fb4015581s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3urdObW",
+  "source": "aliexpress"
  },
  {
   "id": "item-04bf0f7d-80a1-5aa5-8b1a-59b6b6e61078",
@@ -1932,7 +2118,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sdfb267f0954a4e5bbb8c01b8d251f2a6M.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4rruMpa",
+  "source": "aliexpress"
  },
  {
   "id": "item-1ff49618-1684-5734-9fc7-b270444ba377",
@@ -1958,7 +2147,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se7e0f25902ec486e9bf14c16bdbc6ec2W.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2Jw8c0g",
+  "source": "aliexpress"
  },
  {
   "id": "item-7ab23d52-69cb-572e-89d6-831b8cae2445",
@@ -1985,7 +2177,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S56dedf857aa7499bacc966749839ddcbx.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3ngmaDw",
+  "source": "aliexpress"
  },
  {
   "id": "item-bc4b8f11-c1b2-5ca8-8b85-eaf4aec448c1",
@@ -2012,7 +2207,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc0e99838a3d44542a9aec81a3d7aa1aaL.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3HMQksg",
+  "source": "aliexpress"
  },
  {
   "id": "item-0c5b96d1-91c2-5de7-bca0-6a58168df4da",
@@ -2039,7 +2237,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sdaa3af41e8ce4454b1deb194655d8a1fo.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3ngJzWo",
+  "source": "aliexpress"
  },
  {
   "id": "item-c7f57b02-7a2c-5d64-9ec6-f6d4d2a7178e",
@@ -2066,7 +2267,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1bafd25130b044b4a23ef63737dbd18bK.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c30XcP4y",
+  "source": "aliexpress"
  },
  {
   "id": "item-6e4876c8-c1d0-5108-8dbf-2c9e725139d2",
@@ -2120,7 +2324,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-11 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2vbbvZq",
+  "source": "aliexpress"
  },
  {
   "id": "item-d61d8498-8ca9-584b-afe7-e337ca4c60ba",
@@ -2174,7 +2381,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-11 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4czTT1O",
+  "source": "aliexpress"
  },
  {
   "id": "item-dbfaaa66-4121-5bbc-a101-19967eb54320",
@@ -2221,7 +2431,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-11 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c371jODS",
+  "source": "aliexpress"
  },
  {
   "id": "item-658a2faf-f796-5d7d-91d9-0bd9bbc51f5c",
@@ -2248,7 +2461,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sea0649dfbe604cf796eec81ea0d4e0a4w.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c42gv0ik",
+  "source": "aliexpress"
  },
  {
   "id": "item-4785a46c-cb87-5ae6-9e16-f8243d5af7d8",
@@ -2275,7 +2491,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9bc87d86d0cc4624a5854380f739e61a5.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4nu4Sqc",
+  "source": "aliexpress"
  },
  {
   "id": "item-a2f13235-a7cd-560a-ac12-b5f7b421ec5d",
@@ -2302,7 +2521,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S742c198437724f37a10322fc1abd91d5O.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4P3mZvm",
+  "source": "aliexpress"
  },
  {
   "id": "item-684d7f26-42dc-5626-8a33-b6e092de56e4",
@@ -2329,7 +2551,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S16f4e100a4ba4c8c957d4dc58f72080fc.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2u6hN9A",
+  "source": "aliexpress"
  },
  {
   "id": "item-a8ed9fa4-75fd-51e1-af02-f5c323e6b332",
@@ -2354,7 +2579,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc5de267df3484913bfac29bbd2acd174s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4N76PWg",
+  "source": "aliexpress"
  },
  {
   "id": "item-2ceb02fd-f3a4-5a35-9a02-30380b2d8bd7",
@@ -2381,7 +2609,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S8ce29169e97d494baf32d662ebe2f2e2a.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2wEdAoo",
+  "source": "aliexpress"
  },
  {
   "id": "item-f80a33e8-0003-5a71-8554-98d15cf215c8",
@@ -2408,7 +2639,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S96045ad426b94436b2fc5540aee1f7356.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4aYcs4C",
+  "source": "aliexpress"
  },
  {
   "id": "item-9e2192a4-467d-56c9-9de8-03f95f799655",
@@ -2435,7 +2669,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S747399726346462bb85e8a703fecd17cl.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3p74iS8",
+  "source": "aliexpress"
  },
  {
   "id": "item-eecb0413-ed74-533e-9f69-26f912b96603",
@@ -2462,7 +2699,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf7ea77a5535342d9b26dc3c9977c16e52.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3aU7U4o",
+  "source": "aliexpress"
  },
  {
   "id": "item-0c25ba22-27c4-5227-b9e3-94549efe5cb3",
@@ -2489,7 +2729,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf155b7e43aec42e997a2fac296d2cf43T.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3lPMTCG",
+  "source": "aliexpress"
  },
  {
   "id": "item-317ce4b4-cb7c-5d1d-ac30-cbc06edfab05",
@@ -2516,7 +2759,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf4f562ba68784eb19f432c15bfbd049eI.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3BcG9cG",
+  "source": "aliexpress"
  },
  {
   "id": "item-5e1dd54c-3aab-5260-a52a-ea4ec66994d6",
@@ -2563,7 +2809,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-11 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3FJmLsc",
+  "source": "aliexpress"
  },
  {
   "id": "item-1d512c81-a74b-59c0-a61e-7ea56192f704",
@@ -2610,7 +2859,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-11 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2Qnkteu",
+  "source": "aliexpress"
  },
  {
   "id": "item-09b24f9e-35e0-590a-9f41-6b4a524d6c42",
@@ -2636,7 +2888,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S88dd478e47a84e2bb00b4514b8296fceX.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3qhzKkY",
+  "source": "aliexpress"
  },
  {
   "id": "item-f66d8f2a-ef40-586a-bf56-7ec4a6b7721a",
@@ -2663,7 +2918,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0d293dfc162a41b8bd1732b2e0a003f0N.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c45FI7Mk",
+  "source": "aliexpress"
  },
  {
   "id": "item-f75009f5-6993-5f1a-bb39-53a69b6b0e2e",
@@ -2690,7 +2948,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6970cec7fb9a4d389a05d446754b4de5r.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c40eX6og",
+  "source": "aliexpress"
  },
  {
   "id": "item-f74df180-cb06-560a-a78c-5ae6af1e5556",
@@ -2717,7 +2978,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc42b733614a74cfab7fb982c670825d7C.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3fjhq64",
+  "source": "aliexpress"
  },
  {
   "id": "item-bac416bd-5d5c-5e21-8df6-6b26cab063af",
@@ -2744,7 +3008,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5f0318b66f4b4f0181e4307c32841eaap.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3wAS5Ou",
+  "source": "aliexpress"
  },
  {
   "id": "item-8bae820e-192b-52a4-af26-2569f0033673",
@@ -2771,7 +3038,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc3c75d46e51b442b8d994630b3570dd16.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c318AsRm",
+  "source": "aliexpress"
  },
  {
   "id": "item-0f4ab768-1a74-5f44-9722-315c9b6f1adc",
@@ -2798,7 +3068,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se680d915199d4372b4f0610718993e25R.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3y1ViSG",
+  "source": "aliexpress"
  },
  {
   "id": "item-189f3894-3fe6-52ca-a7de-e74b6e3b3548",
@@ -2825,7 +3098,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf13b51c92c6441a6bedae813623ae43d1.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3dN2Sgs",
+  "source": "aliexpress"
  },
  {
   "id": "item-98e1a78f-8ad4-5e14-93aa-a3c71f96b2df",
@@ -2880,7 +3156,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S763519be78ad42b5b9c0493385141b88w.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c30zN5SY",
+  "source": "aliexpress"
  },
  {
   "id": "item-f9d342d2-4737-5dbf-a230-92fc8d159e0f",
@@ -2907,7 +3186,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S938882106ff647abbb49169bb6fda5d5q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3s8OL2C",
+  "source": "aliexpress"
  },
  {
   "id": "item-a4894468-4d9f-5aab-a4ca-995cf7fb222e",
@@ -2934,7 +3216,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd8304f51bfb04ef09bcb15dfb7666465e.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4lleOrq",
+  "source": "aliexpress"
  },
  {
   "id": "item-b04e671d-ea4d-5625-b563-3f17a07eabf6",
@@ -2961,7 +3246,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S52f6f386c92549fa942cbf9409a90783y.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4sBHNFw",
+  "source": "aliexpress"
  },
  {
   "id": "item-47cff0fb-bbb1-52e3-bdf2-4b4b752360e7",
@@ -2988,7 +3276,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S60bbfe88d1214fcca28085f325247761N.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2unYv3i",
+  "source": "aliexpress"
  },
  {
   "id": "item-c54f587d-0f8d-5b1b-850e-b8f136b114c0",
@@ -3015,7 +3306,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S85061c4f81fd457b9e091291d705c2b6G.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4DMqhrK",
+  "source": "aliexpress"
  },
  {
   "id": "item-68b5847e-7fdc-546a-9d4e-afe576d2519f",
@@ -3042,7 +3336,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S95d1b3e95c294c4ab65e7d1059e15d2cu.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3r5JTFi",
+  "source": "aliexpress"
  },
  {
   "id": "item-aa5f7a5e-d2ba-5158-b226-6413360742e3",
@@ -3069,7 +3366,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0b81f9c77f6d4a928d8dca1059f4b42cJ.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Iiz3Fi",
+  "source": "aliexpress"
  },
  {
   "id": "item-dfe78486-3bae-54c8-8952-a54547e4e0d0",
@@ -3096,7 +3396,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S29353f40d3484555a3547e13232f2ec3u.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3dEtuCs",
+  "source": "aliexpress"
  },
  {
   "id": "item-85ccd0ec-6ff5-5899-9ab2-ace0654a5e2e",
@@ -3123,7 +3426,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1ea3bcd240274cb5a46b43c863e7edf1V.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4l20DRw",
+  "source": "aliexpress"
  },
  {
   "id": "item-eef71c29-28b7-5aaf-8bea-1bac5a2c3474",
@@ -3150,7 +3456,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S33a8957949334a198ef43642f6f97cf1M.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4slpCG0",
+  "source": "aliexpress"
  },
  {
   "id": "item-b57b7017-f71d-5728-a0fd-eb833a15c1de",
@@ -3177,7 +3486,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb9e9dc1edf684b50ac60a3f1ec744c87M.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4PpIAQU",
+  "source": "aliexpress"
  },
  {
   "id": "item-ea9afdc0-9c9b-5491-a5f8-081fd65b3dbc",
@@ -3204,7 +3516,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S883bb4d736f147ed9c5396139b4e9a115.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2wC9j5W",
+  "source": "aliexpress"
  },
  {
   "id": "item-21705b4a-d78b-55c8-b9e8-c35100982308",
@@ -3231,7 +3546,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1ee4b60da7324e1b9629c34b6aaf01c16.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4TaWLQ0",
+  "source": "aliexpress"
  },
  {
   "id": "item-c48cda97-ab35-5420-af08-63fdf908e8b8",
@@ -3258,7 +3576,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sbaaef9139f164e4798c7e16ae8afe7a94.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3SoY1Qs",
+  "source": "aliexpress"
  },
  {
   "id": "item-38feea7f-4d77-581c-8535-3024dca64903",
@@ -3285,7 +3606,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Seaa35aa1987c491ea4b5005927c521f2a.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c42Uc3Cc",
+  "source": "aliexpress"
  },
  {
   "id": "item-9d397d5c-3e15-541e-a38d-3de8644a3f7a",
@@ -3312,7 +3636,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd78dc17eaad34bd48fd38901777b713fc.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2vhj24Y",
+  "source": "aliexpress"
  },
  {
   "id": "item-be701150-26b8-5942-8e5a-49940e4656df",
@@ -3339,7 +3666,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sfbe0b2aa2d7f42919b63432d625496882.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3mufpcM",
+  "source": "aliexpress"
  },
  {
   "id": "item-4d6a3450-d282-5f23-9092-cdc8dfbf238f",
@@ -3366,7 +3696,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S8d8ff430793b4d8893da3670a44f9e7d3.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4KRohsM",
+  "source": "aliexpress"
  },
  {
   "id": "item-73053b2f-bdb2-5cec-b039-b3ed694b7d98",
@@ -3393,7 +3726,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S90dd884be2f6456daed405017110a002y.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3H3UyD2",
+  "source": "aliexpress"
  },
  {
   "id": "item-3fb2d7bb-5ead-5183-a96c-1321a05efea7",
@@ -3420,7 +3756,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7e4a9bdb2cfb4f3ea548941cc7ebf850n.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3B8GPEu",
+  "source": "aliexpress"
  },
  {
   "id": "item-076dd688-3182-5935-aef2-6ff34a9e430c",
@@ -3447,7 +3786,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S247349919b104337a1fb45ea86bba957E.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2uyQEvK",
+  "source": "aliexpress"
  },
  {
   "id": "item-5f331e07-9972-5355-b79c-cff6ebf69433",
@@ -3474,7 +3816,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Saf8a85d4a72648fe9b4063664044988ev.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3hCQLPa",
+  "source": "aliexpress"
  },
  {
   "id": "item-2b379b07-ba53-5e4e-b208-e54d6018247d",
@@ -3501,7 +3846,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sbc63bc85420a4d2f9e1019517c312e51m.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3ybfK3W",
+  "source": "aliexpress"
  },
  {
   "id": "item-8b36782c-ce9d-5d24-adbf-d76848dc3755",
@@ -3528,7 +3876,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa4f9b08d191c445db5d748632ffffd06b.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3EAmwTm",
+  "source": "aliexpress"
  },
  {
   "id": "item-7d38676d-9441-5075-9456-7f2307292983",
@@ -3555,7 +3906,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S11a36280592a4f6aa3496df172dcd9acH.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3BioEjO",
+  "source": "aliexpress"
  },
  {
   "id": "item-278bcb00-c9ce-5c57-a36a-ac8151e45f8a",
@@ -3582,7 +3936,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf5075c9fd01a4178b5a5cc4737197fefm.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3fZal0k",
+  "source": "aliexpress"
  },
  {
   "id": "item-3d1031c5-c240-57b1-94fe-cf5532cf005a",
@@ -3609,7 +3966,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S2a3576f11f4f4302a49d7c212587a61fQ.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c36YNmzE",
+  "source": "aliexpress"
  },
  {
   "id": "item-057cfbaa-f827-5a90-9afe-8f61a70bb5eb",
@@ -3636,7 +3996,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S19ad323bf58d448096d77b41e31f171e0.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c37OPIQy",
+  "source": "aliexpress"
  },
  {
   "id": "item-1c157a37-eff3-5c1a-97f1-7e9997f52f66",
@@ -3663,7 +4026,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sdd97104d06b34fca8dd86a1c82f5970ch.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3nL3PCy",
+  "source": "aliexpress"
  },
  {
   "id": "item-dd139d21-4ede-51f5-9ab3-0f045af50253",
@@ -3690,7 +4056,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7d1fabdedbe54a6886f7fc8436687936s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3VojMgC",
+  "source": "aliexpress"
  },
  {
   "id": "item-e9fe4210-d701-50c7-a010-7a791104a746",
@@ -3717,7 +4086,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb5897bb3538245339cd47f7d22612229C.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4Cy0tCk",
+  "source": "aliexpress"
  },
  {
   "id": "item-15ea38ab-f2be-5c1d-8a55-d2136e4d4f52",
@@ -3744,7 +4116,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/H4688693051a545f1a4af8f50e2f08443g.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3HCfWGC",
+  "source": "aliexpress"
  },
  {
   "id": "item-7659f830-7f5f-56d8-8586-39b746e92bf9",
@@ -3759,8 +4134,8 @@
   "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S286c98d2262a4c6fa00712410e7ba8d5B.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S286c98d2262a4c6fa00712410e7ba8d5B.jpg",
@@ -3786,8 +4161,8 @@
   "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4905f25d9f034f94a0b313f8dac44466Z.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S4905f25d9f034f94a0b313f8dac44466Z.jpg",
@@ -3825,7 +4200,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S35c2c1f90bb44431bd3d6f0f08e6297aj.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3sWsiFm",
+  "source": "aliexpress"
  },
  {
   "id": "item-d340efbf-4ce5-5359-9fd0-e44b932b644b",
@@ -3852,7 +4230,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7a4977595f44426693188fcddb661e58Y.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4l65B32",
+  "source": "aliexpress"
  },
  {
   "id": "item-052547c3-8db9-5409-b554-70db6bb325b0",
@@ -3879,7 +4260,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa4acd7923cf443f49854aa161d02c1fcR.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3gA8BkM",
+  "source": "aliexpress"
  },
  {
   "id": "item-1c88e78c-092b-5666-b54b-643f6f8ba6c5",
@@ -3906,7 +4290,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S104e1d9fc1144373a9586cc520896c95a.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4ab0VY8",
+  "source": "aliexpress"
  },
  {
   "id": "item-764c174f-f3b2-58de-9e4d-bd0dc0acf853",
@@ -3933,7 +4320,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6e4bef34100840bf92415d232cfa6681s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4Oiaqfq",
+  "source": "aliexpress"
  },
  {
   "id": "item-d73e2267-89ac-50b5-b795-1e398fe74a9e",
@@ -3960,7 +4350,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sab171386d90d4c69ae5d849348efc9eez.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c328RDYc",
+  "source": "aliexpress"
  },
  {
   "id": "item-bf943f64-a9d6-560a-b0dd-677dfd4b8c04",
@@ -3987,7 +4380,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb27bcbe21543400aacf3949de42af9a6V.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4ct7A4s",
+  "source": "aliexpress"
  },
  {
   "id": "item-706747d8-ce34-50be-b221-5960dc9cee07",
@@ -4014,7 +4410,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6c29475f1ff04cf1b59a67c3bd9662827.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3SQbzfa",
+  "source": "aliexpress"
  },
  {
   "id": "item-8ec10525-737a-5db5-a3ca-6118dc03a673",
@@ -4041,7 +4440,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3d414c70534648a58b889f8bc5a56c6b4.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2vYJLes",
+  "source": "aliexpress"
  },
  {
   "id": "item-cbd10aa6-cab7-5ee0-a8a3-aa830593c427",
@@ -4068,7 +4470,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5161bf3c1cfe4dd28042118f92a2c62cF.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c32Q1JrK",
+  "source": "aliexpress"
  },
  {
   "id": "item-2fa2d4f3-1935-5d16-9571-d7d3e19dd589",
@@ -4095,7 +4500,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S2d162eed4d7c465eb11deed0843ff2e2q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3vqZAWy",
+  "source": "aliexpress"
  },
  {
   "id": "item-dc46f6c1-632b-506e-9ede-5b2e4ffc5555",
@@ -4122,7 +4530,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S43e334d2ee6844269933cbac882580b1G.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4Knl7xS",
+  "source": "aliexpress"
  },
  {
   "id": "item-98e9362c-d486-54ad-9e18-664d48e7f5a6",
@@ -4149,7 +4560,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb4c9c3e7c08a4ff3aefc9d038930d7b9Z.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4epK9LS",
+  "source": "aliexpress"
  },
  {
   "id": "item-404603e2-011b-54ca-907d-c12449ee8373",
@@ -4176,7 +4590,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7a3dd0cef8a34dbfb0b4fc5dd38761cb0.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2zYYWLO",
+  "source": "aliexpress"
  },
  {
   "id": "item-f66fa9c6-64e5-522e-8b45-8c832ada3422",
@@ -4203,7 +4620,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Scf50b75c16614c29981361354fa03e7cU.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Nv2IFQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-ca42aa60-bdbd-5a27-8a1b-449f951b43e7",
@@ -4257,7 +4677,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa248a64a8af2439895ce41179ce0017dZ.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4oBH9O0",
+  "source": "aliexpress"
  },
  {
   "id": "item-62065096-a0ef-5c06-b320-59617d640757",
@@ -4284,7 +4707,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4ae77abfa9134c95b0f480a8622c0800a.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2RQjfBE",
+  "source": "aliexpress"
  },
  {
   "id": "item-bfd2caf7-b92f-5806-b7d7-be4a50679be8",
@@ -4310,7 +4736,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9949fe390c9d49d9b2c4b37e50ad83e5M.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3YGbGQU",
+  "source": "aliexpress"
  },
  {
   "id": "item-3d607283-90d9-5d6d-9b49-87cd0a9706a6",
@@ -4337,7 +4766,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S65471b8c64c14dd6838d4915530156e4s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4aNzkW4",
+  "source": "aliexpress"
  },
  {
   "id": "item-2dff010b-b216-596b-95d6-b209d26cd525",
@@ -4363,7 +4795,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Scb08cf8cbb19497a8c55c8ccc68b7d8cK.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4CIOyE4",
+  "source": "aliexpress"
  },
  {
   "id": "item-29930f19-ea6d-5f6b-ad5a-38d3b7415842",
@@ -4389,7 +4824,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S186c22104a27485ea075fbd11d49411at.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3MtErSC",
+  "source": "aliexpress"
  },
  {
   "id": "item-aaa91eff-552b-5ed0-a796-410d3deb7439",
@@ -4416,7 +4854,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5dd4af98851345978860c3d4dcdd60c62.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4s3PEnO",
+  "source": "aliexpress"
  },
  {
   "id": "item-c6761b2d-f996-59ae-8de1-ff8e2c591112",
@@ -4443,7 +4884,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S061e29be6bef4868a925fbb1d1ee0366h.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3xZNdRa",
+  "source": "aliexpress"
  },
  {
   "id": "item-695b5450-b416-5668-b70e-295ab124b24a",
@@ -4470,7 +4914,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S56c6013258f04a65bca2e888d9e3ac28s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3NXgCMY",
+  "source": "aliexpress"
  },
  {
   "id": "item-e42720cf-dba6-55ac-85f1-7414175b661c",
@@ -4497,7 +4944,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S559beab7d03e4ebfa57b0c2d3d15c7e9a.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3lRoXVQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-245fa4a5-b729-5eea-b4c8-44ca3bf76567",
@@ -4524,7 +4974,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5a7ac1f607f64f2cb5e0195a9ef1f027F.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c31sPjMU",
+  "source": "aliexpress"
  },
  {
   "id": "item-c5d04f05-817d-5821-befd-179cbf226ab7",
@@ -4551,7 +5004,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5d344b155fb04849aed69d65a994a7355.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4CUmcjW",
+  "source": "aliexpress"
  },
  {
   "id": "item-0d82bee2-bdef-5a96-a9ee-ee6b68997ef9",
@@ -4578,7 +5034,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9fd7ed70056c46b1a6ae22af5655465ca.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3DEgGgg",
+  "source": "aliexpress"
  },
  {
   "id": "item-74b0f3cb-db8c-5ee2-8560-04d80bb73eec",
@@ -4605,7 +5064,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S2ced66712e604f648f0cae8d296f979cK.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c35OEUcY",
+  "source": "aliexpress"
  },
  {
   "id": "item-91c90f12-812e-5c69-a1d1-51af51864a6f",
@@ -4632,7 +5094,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa5fc7435ec3144bba96944a851177c16Y.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3jN2edi",
+  "source": "aliexpress"
  },
  {
   "id": "item-b55b80cf-1a2c-57ed-bad9-f36116b74791",
@@ -4659,7 +5124,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/H7412a222260a46348f35149c9e17c44di.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c383oipE",
+  "source": "aliexpress"
  },
  {
   "id": "item-55d55f05-880a-5878-bd1b-39b4c4625987",
@@ -4686,7 +5154,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9fc97246ca7041a7b2ce93fd8caa456cT.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4NGWqHa",
+  "source": "aliexpress"
  },
  {
   "id": "item-7ff5efe1-e252-5835-a014-99e6f425513c",
@@ -4713,7 +5184,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf83503d447f740bbb658a22ae90576e3Z.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4OtAaMg",
+  "source": "aliexpress"
  },
  {
   "id": "item-124c728a-d67c-5386-9d99-df1417c566d5",
@@ -4740,7 +5214,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S277e1bcb8b2b44c2807e14afd174a549H.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2u7NLkc",
+  "source": "aliexpress"
  },
  {
   "id": "item-bbbe8eb7-3048-5431-a98a-2c634c6f4afc",
@@ -4767,7 +5244,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb168a6730efd4b19b529c3d2ab894b69x.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Rfn83Q",
+  "source": "aliexpress"
  },
  {
   "id": "item-1c11e56a-b4ae-5ed8-84af-91c938f64a95",
@@ -4794,7 +5274,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S76b9a3bdbb084b01b4cc334bc02085e3W.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3hbYxzO",
+  "source": "aliexpress"
  },
  {
   "id": "item-947840cc-b4d0-5be7-95f0-2249b2ace53d",
@@ -4821,7 +5304,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4facc9f7a2704e08ad65d501cd6f361eZ.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4nb1A8u",
+  "source": "aliexpress"
  },
  {
   "id": "item-30079467-ccf4-51e3-a16e-7688a8aa2cdc",
@@ -4848,7 +5334,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf106ee09d690428f9d22d313b20bfb60u.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3BoRz2Y",
+  "source": "aliexpress"
  },
  {
   "id": "item-e218810c-ff76-5fc1-8371-e84cd8a66ff9",
@@ -4875,7 +5364,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sdc6c9e7528eb442fad8888ac2fd96d63d.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2vSHQC0",
+  "source": "aliexpress"
  },
  {
   "id": "item-f041f956-04c5-5ace-9e10-ced30ffda78d",
@@ -4902,7 +5394,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd1f6720e8c244e2ea04a4e3b78ab5ca8K.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4rUd8OG",
+  "source": "aliexpress"
  },
  {
   "id": "item-5520914e-3a54-5703-9cbf-557af9aa6054",
@@ -4928,7 +5423,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7ea1a5ff72b04a5893574ef7700cbfcfS.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3l8zAp2",
+  "source": "aliexpress"
  },
  {
   "id": "item-559318b6-5dd4-5189-8c99-9f6bacddc451",
@@ -4955,7 +5453,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sca813038ab854e9682092ef3fd18100dL.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c38jja56",
+  "source": "aliexpress"
  },
  {
   "id": "item-bfe13106-75ec-590b-8f82-9d123a271f1a",
@@ -4982,7 +5483,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S37365eb7e090452caba351527aa05122s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4cwvvHm",
+  "source": "aliexpress"
  },
  {
   "id": "item-1cf26b4e-e8ce-5681-a14a-e3d798c12308",
@@ -5009,7 +5513,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5b7b1a2798bb46e88eb92836fbeea18dg.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4WOVIY0",
+  "source": "aliexpress"
  },
  {
   "id": "item-be5beee5-5ac1-5912-9298-af9a35ab4267",
@@ -5036,7 +5543,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5b7b1a2798bb46e88eb92836fbeea18dg.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3JATREo",
+  "source": "aliexpress"
  },
  {
   "id": "item-675b954a-fb69-5daa-865e-5fe4f2b6161c",
@@ -5063,7 +5573,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb472fb241edc43579b3ece132ce87a3f0.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4nH6uZi",
+  "source": "aliexpress"
  },
  {
   "id": "item-e9e173dd-bfc8-53f6-82d4-772bf9d5af30",
@@ -5090,7 +5603,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se7628571989d40a4bcdf4a2ce126c7ddH.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4KgLJOs",
+  "source": "aliexpress"
  },
  {
   "id": "item-d3fada60-f7fb-5e71-a9ab-f50a52bc9cff",
@@ -5117,7 +5633,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7d64584ff7fe4c46ac4df7447c12f30bd.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3uth3Iu",
+  "source": "aliexpress"
  },
  {
   "id": "item-19feddb2-7832-5a09-8de1-4e95682ae7fe",
@@ -5145,7 +5664,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 11.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4cZ4zyG",
+  "source": "aliexpress"
  },
  {
   "id": "item-0f34cd88-fd19-5503-b9ab-3b85d2c40f58",
@@ -5172,7 +5694,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S8ff64b8dbc5c497fb2d69d85efff6f545.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c32FgyBm",
+  "source": "aliexpress"
  },
  {
   "id": "item-29f36aec-21c5-5be2-91b0-cbc8afedc244",
@@ -5199,7 +5724,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5e7b6e1376704a7386c4c8920e18f5e99.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4d4S27O",
+  "source": "aliexpress"
  },
  {
   "id": "item-fe3bff25-3d43-5263-965b-e854fc9abdbb",
@@ -5227,7 +5755,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 8.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c44JViBO",
+  "source": "aliexpress"
  },
  {
   "id": "item-8a444a1c-6bf1-5551-98df-83321c029895",
@@ -5254,7 +5785,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S36f7016b4e8742268fac954bfebf893cC.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4qlTa1S",
+  "source": "aliexpress"
  },
  {
   "id": "item-0bb59802-8225-5fc8-80e9-8ee17a75bfa2",
@@ -5281,7 +5815,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1169d24f0ff546a385767f1a260708a6l.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4V7kI2y",
+  "source": "aliexpress"
  },
  {
   "id": "item-b92a4994-f851-5adf-bfcb-009560e3b129",
@@ -5308,7 +5845,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/H0f6274d756c04d04be495ac93663d8d4M.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3dWmtQY",
+  "source": "aliexpress"
  },
  {
   "id": "item-eacf407a-55fc-5581-a4d6-5c4e36243b86",
@@ -5335,7 +5875,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se5ff05694e194eea9d5dd0c72e60701dH.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3aSbwXQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-07ec0ad7-c775-5d5c-bfea-2b307cc6221f",
@@ -5362,7 +5905,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa23c905998124e7e96018a9fe9b1d897z.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4KOGxVQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-c270eeb3-8498-5bef-9918-f416454c33ee",
@@ -5389,7 +5935,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4e018dae585b49cd961c17981d0cad74x.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Ne1wvi",
+  "source": "aliexpress"
  },
  {
   "id": "item-8138e376-73cd-559b-af92-b89a4eeaef8d",
@@ -5416,7 +5965,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S70da503e73fd4fcdb4080a75dbb72f1cx.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3psrxf6",
+  "source": "aliexpress"
  },
  {
   "id": "item-704c1079-3ccb-5522-ad8b-b25676d25e99",
@@ -5443,7 +5995,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1b5203255a00440e8396a701b80e427dF.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2wAT4gY",
+  "source": "aliexpress"
  },
  {
   "id": "item-a53680da-bb34-5de6-990c-3a83c588bd29",
@@ -5470,7 +6025,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S54d0ddad6f724c1495b1b4292ef12a25f.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3XR2vAs",
+  "source": "aliexpress"
  },
  {
   "id": "item-d5a9b371-1557-5d69-ac0f-afe3379cf2cc",
@@ -5497,7 +6055,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf76089c7ba6c45f5a1c7b0963bc4be52h.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3o0zsjm",
+  "source": "aliexpress"
  },
  {
   "id": "item-fa938c1d-4427-52a1-aec8-938c9ea212cc",
@@ -5523,7 +6084,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3e359a90bbf246caa80e017ebf6926b1U.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3M3CwUo",
+  "source": "aliexpress"
  },
  {
   "id": "item-fe7408f6-e15d-529a-962c-37aa9a6de764",
@@ -5550,7 +6114,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4606f12801204335a58b2309e8e2bcbeM.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3EsUnwu",
+  "source": "aliexpress"
  },
  {
   "id": "item-e058dbe1-59b0-53aa-8e40-4b9b7e923a73",
@@ -5577,7 +6144,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sfe32b8bab9084f9c8b42d3f5d3654e91c.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3EoMANa",
+  "source": "aliexpress"
  },
  {
   "id": "item-ea606f4d-ef5c-5faa-a660-40b62bc0c5ce",
@@ -5604,7 +6174,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa7259f61366a43c5b65e55232aea41bex.jpeg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3QnBl6C",
+  "source": "aliexpress"
  },
  {
   "id": "item-eeeb07e3-307c-577a-821c-6e7fb55faf1b",
@@ -5631,7 +6204,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0eae25d03a634f099c918c012e5d420aJ.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3LLArXi",
+  "source": "aliexpress"
  },
  {
   "id": "item-d34351b0-79ff-5a25-991c-15eed7e50093",
@@ -5658,7 +6234,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S81b2b039d2a745e58ac7479276a2ab7bo.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3mZot8c",
+  "source": "aliexpress"
  },
  {
   "id": "item-729d66e0-3723-5302-94cd-9f18bc19bea5",
@@ -5685,7 +6264,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S807af9c162804ce982d72e42b5ab0ee48.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3av63Oo",
+  "source": "aliexpress"
  },
  {
   "id": "item-4c7a0e32-584b-5fc5-adee-9553d937abb3",
@@ -5712,7 +6294,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3c28a1fd04d04928a0f62c5f744d6914M.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4FDIkO8",
+  "source": "aliexpress"
  },
  {
   "id": "item-3f5b4905-8583-5b38-940a-8a6452459f79",
@@ -5739,7 +6324,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S8c88cdb6b03d4ef7ba997f3ceb349513f.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c32FeQYu",
+  "source": "aliexpress"
  },
  {
   "id": "item-128e6f5d-3fde-520b-9758-3ddc2ab3e5fb",
@@ -5766,7 +6354,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S87edf706a6d74e80955c9c506e6a7a20Y.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c40Vdjj2",
+  "source": "aliexpress"
  },
  {
   "id": "item-fd9b9a08-8aa6-5f49-af6d-e8aa71400e9a",
@@ -5793,7 +6384,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Scffdc5a96bda49e98b0b5ee363637d0cq.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3tTRs0Y",
+  "source": "aliexpress"
  },
  {
   "id": "item-6c0af6f3-805a-515d-89d0-4627905b844f",
@@ -5820,7 +6414,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S91f74e0d5c9b469682263741e88495e85.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4qcXF32",
+  "source": "aliexpress"
  },
  {
   "id": "item-5e4b8d28-9857-5488-85bb-181f44aa8d01",
@@ -5847,7 +6444,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5316e3d0412f48ab99e2438a4de3d6f1o.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2xLwuE4",
+  "source": "aliexpress"
  },
  {
   "id": "item-8fde3f83-209b-5c0d-8bd8-009ad26b6fdd",
@@ -5874,7 +6474,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa902a2170a994db28fbbb3d75a02972cf.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3u376fQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-e8564c0b-babf-5232-b464-cc81063b0843",
@@ -5900,7 +6503,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0e87e31159164d299d59f342c7325dd5A.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3WqPqMs",
+  "source": "aliexpress"
  },
  {
   "id": "item-fcab4346-d8ec-54ea-a982-57b0dae94a6c",
@@ -5927,7 +6533,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S236e54a3bd034fdf997252c57613c4acn.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3GKaC1i",
+  "source": "aliexpress"
  },
  {
   "id": "item-2e3fadd5-99d9-576a-b655-93455007c857",
@@ -5954,7 +6563,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7ded981b6d8b4948938aeed2c15eb038w.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3HwEXF6",
+  "source": "aliexpress"
  },
  {
   "id": "item-887e9690-d0aa-54cd-8bbe-ea4e3e573ce6",
@@ -6008,7 +6620,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9a722a0ebd074c66b6564b39e7805f18O.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4ewgKMo",
+  "source": "aliexpress"
  },
  {
   "id": "item-87cd9d25-b26e-562e-8785-5b64d04f6ff8",
@@ -6035,7 +6650,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sfebfd0f11e2e4d29ae2bb9bb1c5cf9542.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3CJwcPA",
+  "source": "aliexpress"
  },
  {
   "id": "item-bd6f82a1-da47-5b62-ade2-40b79179fedd",
@@ -6062,7 +6680,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa2fd15316a9948f8b1ad00cef187b034j.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3lFlzUk",
+  "source": "aliexpress"
  },
  {
   "id": "item-8f8d6296-caea-5472-8893-4308feef2768",
@@ -6089,7 +6710,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd8405bb8a1124673a4af62f0bf576f25y.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3OklGWc",
+  "source": "aliexpress"
  },
  {
   "id": "item-b2eaf637-72ab-5f52-9b97-4174c117dacf",
@@ -6116,7 +6740,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0567c834c36e4a4b85a3620a4bf5dac1e.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c36Q96ug",
+  "source": "aliexpress"
  },
  {
   "id": "item-e46d4eed-d69f-5d83-ba64-92f543a1e883",
@@ -6143,7 +6770,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb57fabda5e794d9e8a72b5c3d69efa8eo.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Ztn8fq",
+  "source": "aliexpress"
  },
  {
   "id": "item-b12c9419-3c06-5e4e-8acb-db08a7022b48",
@@ -6170,7 +6800,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S21099d42ea7e426c9d0c586011deed3db.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c33i7b44",
+  "source": "aliexpress"
  },
  {
   "id": "item-14c97d1b-ce1e-50ba-87dd-451e4c398dc8",
@@ -6185,8 +6818,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2222e1e4e7d94787ad7253a77af20a03t.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S2222e1e4e7d94787ad7253a77af20a03t.jpg",
@@ -6224,7 +6857,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc65d5485f0d040f8982fb1de3fb4742bw.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4TVkSLQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-b2eb70ff-01f1-5761-bb1e-6c994f99868c",
@@ -6251,7 +6887,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1c427796db6243ea93a560361bcc352ft.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3hpo5oy",
+  "source": "aliexpress"
  },
  {
   "id": "item-900cb881-b4df-5177-9184-45798ae4e385",
@@ -6278,7 +6917,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sece473ff85f54e428c24c0509d8442734.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3HvOZ9q",
+  "source": "aliexpress"
  },
  {
   "id": "item-9b0fe648-63b3-5346-ae5d-21e3038b634c",
@@ -6305,7 +6947,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S67122fbdff9a45019d181395abcdb189a.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3O9MaCu",
+  "source": "aliexpress"
  },
  {
   "id": "item-b7a5095a-00c7-53c9-9d2f-58e38c53e956",
@@ -6332,7 +6977,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Scf9cb2c3cbd045be9aa7267cc9e66c4eJ.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3yFR4dS",
+  "source": "aliexpress"
  },
  {
   "id": "item-b7d6e892-1952-53b4-aceb-9eb8649aa933",
@@ -6359,7 +7007,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/See8787776edd4004b5bcc4e5563eb151z.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c34fLdg4",
+  "source": "aliexpress"
  },
  {
   "id": "item-ac410c68-22e7-593e-be72-a8b7f7eccc9f",
@@ -6386,7 +7037,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa8d556bc78ea4627ba59b4d7e36f4489K.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4Deg2uC",
+  "source": "aliexpress"
  },
  {
   "id": "item-00309fa2-8587-597b-a628-12350ab076a8",
@@ -6413,7 +7067,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6ca15326077947718c0b0e215a5120ef3.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4Ow2o12",
+  "source": "aliexpress"
  },
  {
   "id": "item-66d24894-fa14-54d4-a4bf-5bd83d562587",
@@ -6442,7 +7099,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 7.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3BOTELe",
+  "source": "aliexpress"
  },
  {
   "id": "item-d65b2b45-1f6d-56f3-b8c1-3c79319f19d7",
@@ -6469,7 +7129,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf31468fb06124740855a8dd11804e996r.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3KgMIgC",
+  "source": "aliexpress"
  },
  {
   "id": "item-ef43422c-d155-5317-baa7-caf3e7a53678",
@@ -6496,7 +7159,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0c470d785f7e4a1f9eeed05d0090e8bbP.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3UpvDZe",
+  "source": "aliexpress"
  },
  {
   "id": "item-32b8e1ac-d241-5acb-8c87-fdd5f46e4c02",
@@ -6523,7 +7189,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6d12ba1b914046b68ede08b4a998491fB.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4LrVLNe",
+  "source": "aliexpress"
  },
  {
   "id": "item-8d508c4e-3385-54db-ad07-b0ed8408ff6d",
@@ -6550,7 +7219,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S623fe159906f4f31a10206bbf09b25900.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3pHSsSU",
+  "source": "aliexpress"
  },
  {
   "id": "item-a649c08f-a68c-59cb-b882-9288758cc2d6",
@@ -6577,7 +7249,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1ec586116bc04801b7c4f5b990b0cc269.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3N4dCco",
+  "source": "aliexpress"
  },
  {
   "id": "item-f532e3fc-ef2b-5d3e-998e-d602f0864da5",
@@ -6604,7 +7279,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S98fb736ca0a94341b7769e4ed75e8297J.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4s4FB7i",
+  "source": "aliexpress"
  },
  {
   "id": "item-3794c084-fdd4-5955-9052-12a2a3dec109",
@@ -6631,7 +7309,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S24a3c6c46812425693b4829e234e4d7f9.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Iaoo2U",
+  "source": "aliexpress"
  },
  {
   "id": "item-556c82f4-ffa5-5b4d-9600-6a44687654a8",
@@ -6658,7 +7339,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa5b2798c6ffd4545b6f6e554fad5c1628.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4W0XARO",
+  "source": "aliexpress"
  },
  {
   "id": "item-1fa17c4a-4824-5b03-88e4-819e0e75ac32",
@@ -6707,7 +7391,10 @@
    "ship": "FREE shipping to the US. Ships from China, est. 6-12 business days."
   },
   "regular_price": 9.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Mg3rrE",
+  "source": "aliexpress"
  },
  {
   "id": "item-28364283-fa57-5c48-99f7-69126126be0c",
@@ -6754,7 +7441,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-12 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3y7fkt6",
+  "source": "aliexpress"
  },
  {
   "id": "item-bf37d2b7-9db9-5956-b60f-326ec1274f3b",
@@ -6781,7 +7471,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S41ed0b03ddcb40019dfef1d2495fd184C.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3X7cqFA",
+  "source": "aliexpress"
  },
  {
   "id": "item-99d72827-1996-5e79-ba58-e19cf2152eee",
@@ -6808,7 +7501,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa80eec76e8d043359e0e0943c9612b6cB.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3fk6CN6",
+  "source": "aliexpress"
  },
  {
   "id": "item-b8441e5f-6ac6-57f3-8342-521c5ae25de7",
@@ -6835,7 +7531,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1676ddce3ec844129b27f2a704a89139P.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3bOotvA",
+  "source": "aliexpress"
  },
  {
   "id": "item-3beb0360-8830-5528-ae5c-8a9aec40d681",
@@ -6850,8 +7549,8 @@
   "price": 28.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2edc402e2806497e8e1f2a6744170531j.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S2edc402e2806497e8e1f2a6744170531j.jpg",
@@ -6889,7 +7588,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9ec5bd0cde9b419c9629e6ffb38a9d97g.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3KUpWS4",
+  "source": "aliexpress"
  },
  {
   "id": "item-36f36006-73ca-53c1-b12c-48af8d06d6a6",
@@ -6904,8 +7606,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sea7459a759f14c59a6a9b8fd8c238e556.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/Sea7459a759f14c59a6a9b8fd8c238e556.jpg",
@@ -6945,7 +7647,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa39803a66b8844178991b81c41c1c8a38.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3mbyNL2",
+  "source": "aliexpress"
  },
  {
   "id": "item-b4ad74c4-1d5b-566f-a437-966c9d4531c3",
@@ -6972,7 +7677,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S50dd99aeb3f44193a2f2db8e18f3a81fR.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3sy9MnI",
+  "source": "aliexpress"
  },
  {
   "id": "item-3611d276-b79d-5337-98f7-af4b18aadaf5",
@@ -6998,7 +7706,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc58a31d9770d4f64aa7ebf679760a8157.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3VPaVqu",
+  "source": "aliexpress"
  },
  {
   "id": "item-096884f6-a867-5c50-9805-4fa463d1219f",
@@ -7025,7 +7736,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S2f429e5cb60143629f061f908163b01ef.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3h7YAdS",
+  "source": "aliexpress"
  },
  {
   "id": "item-79e86334-6543-5af3-a638-e860634c9cb6",
@@ -7052,7 +7766,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S351929c064a543f399b990076c4726e95.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c441pEaG",
+  "source": "aliexpress"
  },
  {
   "id": "item-e24a3244-f691-52bd-a9fe-f439f4f32185",
@@ -7079,7 +7796,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sfd24da2ded69481cae50de1f6247fa50q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3nCytZm",
+  "source": "aliexpress"
  },
  {
   "id": "item-a8f2e7de-0333-5021-b0dd-3867ba94798e",
@@ -7134,7 +7854,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 7-15 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4nWBHEs",
+  "source": "aliexpress"
  },
  {
   "id": "item-d6b9f9a6-cb28-568a-89af-dfe1264d42e8",
@@ -7181,7 +7904,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-12 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3wBLB2o",
+  "source": "aliexpress"
  },
  {
   "id": "item-5d53080e-0fa2-5c13-b300-b0a4f9e0180a",
@@ -7228,7 +7954,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from China, est. 6-12 business days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3yWt8uC",
+  "source": "aliexpress"
  },
  {
   "id": "item-667c713f-c1e5-5051-a7e7-195e848d274e",
@@ -7255,7 +7984,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3733bbaeef8e41aca5701eb6a7ec2fdd7.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4D1E788",
+  "source": "aliexpress"
  },
  {
   "id": "item-ef4b88f5-e627-5ae9-97b9-9e4d36ecdd3b",
@@ -7282,7 +8014,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sadf2f27ac87f411d927aecb747a84172h.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3TJOLcM",
+  "source": "aliexpress"
  },
  {
   "id": "item-f12cd300-7d45-55d7-b4c4-29f3dee70de0",
@@ -7307,7 +8042,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se3a4cb5a80bd449195223216eac4cfdft.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2wPcNKo",
+  "source": "aliexpress"
  },
  {
   "id": "item-3f779914-8bc4-5504-80f1-418e81e8ecce",
@@ -7334,7 +8072,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sbc5f5bc2c37c4b1c999fd99c4f2093e7i.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4awRnBE",
+  "source": "aliexpress"
  },
  {
   "id": "item-183a4b9c-caca-54ac-8200-1661fad457a1",
@@ -7361,7 +8102,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sca4079611e6d4cfbb7ea7e6efccc33f2j.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3a2OJCU",
+  "source": "aliexpress"
  },
  {
   "id": "item-69a76460-465e-56c1-adf9-cfd6418f3d8c",
@@ -7388,7 +8132,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa3817e3a86fe401c99221aae7f85631cq.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Kb9sNi",
+  "source": "aliexpress"
  },
  {
   "id": "item-d3f098ce-f508-556c-a940-d5b79d3e4726",
@@ -7415,7 +8162,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S2cb830b3ec0140c68d4fe1e5a77a9ddem.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4PMaCHK",
+  "source": "aliexpress"
  },
  {
   "id": "item-68f61d94-86e3-5eaa-a1f9-3870a4a4961c",
@@ -7442,7 +8192,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1eeee3b4bc274694b9141651386cb945O.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4kcgwQG",
+  "source": "aliexpress"
  },
  {
   "id": "item-e4e045a9-08d1-5e1b-9b06-5f51373f896a",
@@ -7469,7 +8222,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0ee95374b0a44b149f453403f06001e6U.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3v8Qs7W",
+  "source": "aliexpress"
  },
  {
   "id": "item-f4bb50b1-1ba7-55a1-80d5-bad903ce993c",
@@ -7496,7 +8252,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S87c871fabec545d0ab3084497657eeb5n.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3TVJPkc",
+  "source": "aliexpress"
  },
  {
   "id": "item-0a4c0726-c4f3-570f-b2e3-f0236f4b6516",
@@ -7523,7 +8282,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sba703ae7a7884cf385aaa20e29ac3cefc.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c38GOzhQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-56126195-1c33-5b76-93c1-8bb353085aab",
@@ -7550,7 +8312,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S384daa70ef2b447d94ebd84e5f697367t.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4EL52XO",
+  "source": "aliexpress"
  },
  {
   "id": "item-a16e4b1e-fce6-535d-bcfa-1a98696d33e6",
@@ -7565,8 +8330,8 @@
   "price": 4.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/HTB1_wRfbMaH3KVjSZFjq6AFWpXa3.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/HTB1_wRfbMaH3KVjSZFjq6AFWpXa3.jpg",
@@ -7604,7 +8369,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9b71d84a7b42473b83c44d587fd30b601.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c45qepMc",
+  "source": "aliexpress"
  },
  {
   "id": "item-2ac57231-e2c2-55e9-b0d9-e087ec1895ba",
@@ -7631,7 +8399,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0e6e44f3c04c4a18958c0c0b86b3d77cc.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3vLtMjm",
+  "source": "aliexpress"
  },
  {
   "id": "item-9e520b95-5cf3-52ee-9183-dfd82562a2eb",
@@ -7658,7 +8429,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd547489fb9764a1383615930cd91ec7ad.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4MH8b9Q",
+  "source": "aliexpress"
  },
  {
   "id": "item-1426863e-9a44-5496-a0b9-554763df438c",
@@ -7685,7 +8459,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/A8c7a0cf1adc143f5ad1cb4d3a5646dfcC.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4eqELXi",
+  "source": "aliexpress"
  },
  {
   "id": "item-384f2bed-0292-5299-8a6e-e68271bf0499",
@@ -7712,7 +8489,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S835a5b61a5c146daae75d7bf9a6f9c31P.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c41Xrwlw",
+  "source": "aliexpress"
  },
  {
   "id": "item-b16bcbd6-4f33-58da-88bd-0fa4721fda33",
@@ -7727,8 +8507,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S12e37021814344a284d90947e3b11043B.png",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S12e37021814344a284d90947e3b11043B.png",
@@ -7766,7 +8546,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se557f019462a465ab3781b233b6bcd21r.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3llnHxE",
+  "source": "aliexpress"
  },
  {
   "id": "item-9cfd844b-370d-5d6c-b4f6-6c42dacd7341",
@@ -7793,7 +8576,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc04ebe02824c4de786811148e5cbca29J.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4eXfr0k",
+  "source": "aliexpress"
  },
  {
   "id": "item-7b520635-de5b-566d-ae67-2d74f23971c5",
@@ -7820,7 +8606,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sdf1299bd8530468584042f47d85387aer.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3whQ4vS",
+  "source": "aliexpress"
  },
  {
   "id": "item-b65107fa-f7c3-546e-90b5-5575311f3e75",
@@ -7835,8 +8624,8 @@
   "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Hc5fa661d1bd740608fac310abe06ac03k.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/Hc5fa661d1bd740608fac310abe06ac03k.jpg",
@@ -7862,8 +8651,8 @@
   "price": 14.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S4d278c5b1bf844c89f012cc4afe3d6b7R.png",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S4d278c5b1bf844c89f012cc4afe3d6b7R.png",
@@ -7901,7 +8690,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Scaf580d7f5ab4546af047f2398acbd3bB.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2J8TCda",
+  "source": "aliexpress"
  },
  {
   "id": "item-dd5a4b89-fc52-5722-b00b-1535ead5ea85",
@@ -7928,7 +8720,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S17a09ff2725647e8ab769f9907c9484co.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4B8f3AC",
+  "source": "aliexpress"
  },
  {
   "id": "item-c1e2ed5e-287d-5fdf-83d8-b2ca1fe74f17",
@@ -7955,7 +8750,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4751fd75ab2e4416b0ec0e62e2874e6aJ.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3TafjU4",
+  "source": "aliexpress"
  },
  {
   "id": "item-7ee346c6-f875-53b3-9338-92805897729e",
@@ -7982,7 +8780,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1dfd14427c104cf5aafbefc81ee074c5H.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4pS0q4g",
+  "source": "aliexpress"
  },
  {
   "id": "item-a02c336e-6e5b-58b1-b75f-2035b7428f27",
@@ -8009,7 +8810,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb369cb5c976c4a3ca28f42b505512a52v.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c455K3zA",
+  "source": "aliexpress"
  },
  {
   "id": "item-4873d15d-0c42-55bf-921c-57e00ec5e093",
@@ -8036,7 +8840,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se1b1028bae3340b492379c3a87456de7L.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2yfDyza",
+  "source": "aliexpress"
  },
  {
   "id": "item-c110a5c8-17ac-54ec-b3aa-9e3b139ce14b",
@@ -8063,7 +8870,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4fc1049af4794d39a16778716ce983ebh.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3fD25kc",
+  "source": "aliexpress"
  },
  {
   "id": "item-31084488-a404-5d60-8eae-64c01526f8fd",
@@ -8078,8 +8888,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S42243ee6614848d08bb71fe00b2f421ao.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S42243ee6614848d08bb71fe00b2f421ao.jpg",
@@ -8117,7 +8927,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc68b187a314242b48decfddac06183cbK.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3wcb3QY",
+  "source": "aliexpress"
  },
  {
   "id": "item-e24d1e1e-4c06-50b2-8460-74e99c494701",
@@ -8144,7 +8957,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5fcabf1ce0f44592a8ce47ac1cc51724X.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c362Aqli",
+  "source": "aliexpress"
  },
  {
   "id": "item-62ef34f4-1e72-5714-af06-59557579e9c5",
@@ -8171,7 +8987,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6bf5be42c1464f3cbaf85c40637a7047b.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c40oF2i4",
+  "source": "aliexpress"
  },
  {
   "id": "item-8e52ebea-5fc9-53d5-8a18-8720cdf7c49b",
@@ -8198,7 +9017,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3d5342bb20ef4d40bd5d0635eef0cf89M.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4aEyD6o",
+  "source": "aliexpress"
  },
  {
   "id": "item-82a72d22-83dd-5704-aefe-589231c2f0c3",
@@ -8225,7 +9047,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S531b22da0ced4ad78de5fd94783474acO.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2wl196u",
+  "source": "aliexpress"
  },
  {
   "id": "item-a3617e0a-e6d6-50b2-8530-badd88bc8d91",
@@ -8252,7 +9077,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc494a9a4ac0f40f8a9442aa84e109c45I.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3DZuxhW",
+  "source": "aliexpress"
  },
  {
   "id": "item-1e367e31-1551-52d5-aba3-2e8df8e5c640",
@@ -8279,7 +9107,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3ab37c5929e54e15bf1ac1e06709de70b.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c39bqlOC",
+  "source": "aliexpress"
  },
  {
   "id": "item-c4b9eecb-70d6-5bd2-8571-3add435155ad",
@@ -8306,7 +9137,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9c41f2b8262248a38bf88fe0ccce3bc5R.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3wXGxc8",
+  "source": "aliexpress"
  },
  {
   "id": "item-45b6694b-7d56-592a-860c-50d9803ea2d4",
@@ -8333,7 +9167,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S25eafd38b02343fe8d2e834a02ae669fG.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4dhagac",
+  "source": "aliexpress"
  },
  {
   "id": "item-3da912af-4e0d-5af8-b95b-f32a62501143",
@@ -8360,7 +9197,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc1d4ea1ec18d4003aea11c690a7dc743y.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3nSdd8k",
+  "source": "aliexpress"
  },
  {
   "id": "item-b9f8a0af-d9ce-56f8-9417-0c6281df6639",
@@ -8387,7 +9227,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S47a7163f89894e04904a60cbc5b04f90e.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2JKJQbW",
+  "source": "aliexpress"
  },
  {
   "id": "item-d2d0f233-6358-53bb-80f5-68d2b26e66b5",
@@ -8414,7 +9257,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4c06d730c93344c89562b894d6d3e2e8b.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4eyi2jm",
+  "source": "aliexpress"
  },
  {
   "id": "item-3c1e8724-d4ad-565b-af96-5be6dcb88c8d",
@@ -8441,7 +9287,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S04929a9bf98c4fcd92fb164f33edfccaC.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4pJTpXi",
+  "source": "aliexpress"
  },
  {
   "id": "item-d6df54d0-8c13-5215-ac68-703f4417317f",
@@ -8468,7 +9317,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sadd7244ed1ae42ed96f162e401ccdd97s.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3BRh5xw",
+  "source": "aliexpress"
  },
  {
   "id": "item-1c0de6c0-4492-56e1-80a6-b404bb062805",
@@ -8495,7 +9347,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S52d933ac91704ee48f861e2ee11fdc24a.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3HlP5as",
+  "source": "aliexpress"
  },
  {
   "id": "item-5d25993e-4e29-50a9-ba0f-d0ca6e63ff0d",
@@ -8522,7 +9377,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sabad3d1bdbc145b28f0274666d3418b50.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4cIIFB2",
+  "source": "aliexpress"
  },
  {
   "id": "item-d994a5bd-8e40-5765-8ce4-65bef01d9635",
@@ -8549,7 +9407,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa9550220120b4ceabeb240f0711dc1dbv.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4NSppr2",
+  "source": "aliexpress"
  },
  {
   "id": "item-9b85cddf-cd67-5ae5-aa9f-b636b29023f1",
@@ -8576,7 +9437,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc9020a06725040ada6f8ece0f82a7d73e.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Mxi6CY",
+  "source": "aliexpress"
  },
  {
   "id": "item-1398b229-78cc-58e0-ad8b-3d5cd3a54929",
@@ -8603,7 +9467,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S026fff1de77941a1bbd23a46f30a82a9S.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2JZF4hK",
+  "source": "aliexpress"
  },
  {
   "id": "item-189ca94b-bae0-5437-afe5-614517360aa1",
@@ -8630,7 +9497,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6c16d5f44ef64ec48a46b47a9180c1c9A.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4aCo3Gy",
+  "source": "aliexpress"
  },
  {
   "id": "item-9d790872-640f-51bf-8160-866341aaab90",
@@ -8657,7 +9527,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S66a28a2bc7de45729a72b17d19c669feo.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c36KFunq",
+  "source": "aliexpress"
  },
  {
   "id": "item-9cd1cfe1-ddbc-5ade-8eaf-adb93423798d",
@@ -8684,7 +9557,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Hcfe5cb582f644a5384a4a6d0eb005703T.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2utC584",
+  "source": "aliexpress"
  },
  {
   "id": "item-1cea2ef0-d8c5-56f7-9392-ff13c0305074",
@@ -8711,7 +9587,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb8737e4cf65544ddbd014565cc718b42B.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4laR2ZS",
+  "source": "aliexpress"
  },
  {
   "id": "item-d196b54b-1fc5-5bd8-bb49-d66d15c41416",
@@ -8738,7 +9617,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S566119106563488cb9fa6a8605537838I.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4rQOB3K",
+  "source": "aliexpress"
  },
  {
   "id": "item-fe153e13-91c3-5a77-8ef0-c97cc21b2aa2",
@@ -8765,7 +9647,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S95349150182e475692a4a1a7ef9c28f8m.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4an7HI0",
+  "source": "aliexpress"
  },
  {
   "id": "item-5c379136-a2f4-53fb-9558-8d9562180a34",
@@ -8792,7 +9677,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S31374345b65145ef95198407129aaa0ew.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4SvneBQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-5ac6f55b-365a-5c8b-83a8-1fdbf8801a59",
@@ -8819,7 +9707,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6bf27306838349e29b727800529cfcb9n.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3XITYxm",
+  "source": "aliexpress"
  },
  {
   "id": "item-61cf03d2-307d-50fc-8e3b-203b7812672b",
@@ -8846,7 +9737,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S67f98bd5897b4662995f8063dad4e059C.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3NH33Ve",
+  "source": "aliexpress"
  },
  {
   "id": "item-e60d60b9-fdb8-544e-a6bc-a34ec5c97492",
@@ -8873,7 +9767,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S78907e4cbdf0459d82824b0be468bee5q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c312Kk56",
+  "source": "aliexpress"
  },
  {
   "id": "item-2426bf42-f515-5c46-bdc8-6d82a6ef0268",
@@ -8900,7 +9797,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/H82af9244cc80467b94db1a0fe953aa8dT.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3KFEwPq",
+  "source": "aliexpress"
  },
  {
   "id": "item-lala-personalized-song-25",
@@ -8952,7 +9852,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S752d399beb1d4e95b52fc7d97383ba9av.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2z9s4XA",
+  "source": "aliexpress"
  },
  {
   "id": "item-e25ac1e2-48cf-53a8-a172-405ff68336da",
@@ -8979,7 +9882,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa7cb3ce4f26e48f6b7e5c030b3a33021Y.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3cTw3VQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-836dfbf9-86cd-52d7-af5a-4694a7250d57",
@@ -9006,7 +9912,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se5e03ceaf30f4542b68eb98fa8824977C.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c42Nqu7I",
+  "source": "aliexpress"
  },
  {
   "id": "item-14332fa3-6a98-5444-bc02-3e1351d15276",
@@ -9033,7 +9942,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S88ee4c42b16045769940fb43d3edf45e6.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3g2qaDw",
+  "source": "aliexpress"
  },
  {
   "id": "item-16d52604-f701-52ba-9a57-f77339f4301b",
@@ -9060,7 +9972,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S2d84e325c750435aaf5ad3671a76fd1dI.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2umyxHO",
+  "source": "aliexpress"
  },
  {
   "id": "item-57788c5c-fcdf-56fd-8b47-94cb99e8a73a",
@@ -9089,7 +10004,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 7.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c36Dovj2",
+  "source": "aliexpress"
  },
  {
   "id": "item-e4900fdd-433c-5b25-8a1d-5394231449a9",
@@ -9116,7 +10034,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7ee1c5df697342e99dca67bcebae8a6cA.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3z8dWUs",
+  "source": "aliexpress"
  },
  {
   "id": "item-60f4c142-73b2-5fcc-a4a6-932e24391faa",
@@ -9145,7 +10066,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 7.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4sdljP6",
+  "source": "aliexpress"
  },
  {
   "id": "item-e678fcec-698c-5924-8ddf-2a997b44ebb5",
@@ -9172,7 +10096,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S277708e36c0f4be2b220279ab7937a6b6.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c30NZpdO",
+  "source": "aliexpress"
  },
  {
   "id": "item-36c824e2-f7ba-5ecd-971e-f3015001e022",
@@ -9199,7 +10126,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0869bae367374423bd499724d12f6477N.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3WFViQk",
+  "source": "aliexpress"
  },
  {
   "id": "item-78738218-b201-5576-ad81-6a37774b8045",
@@ -9226,7 +10156,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S15ed13afd9764f3a8e0547c04d9987c16.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3HbRuXI",
+  "source": "aliexpress"
  },
  {
   "id": "item-91989fc8-198b-5aa9-a1ce-bf5326392e09",
@@ -9253,7 +10186,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3f3d9f1c74374d01964b756af2a180f9Q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3seYvHe",
+  "source": "aliexpress"
  },
  {
   "id": "item-8496fdfa-4a4e-5efd-ad48-2a665da211cf",
@@ -9280,7 +10216,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sde2368e3cf294fe98a852509f8aa77a3t.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4F80Pdm",
+  "source": "aliexpress"
  },
  {
   "id": "item-e9d7790a-8c91-508a-9d29-74816fdbc006",
@@ -9307,7 +10246,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb3fd6fda174848f5a6371b33b98962603.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3NHzpbK",
+  "source": "aliexpress"
  },
  {
   "id": "item-e4a7df70-1a91-5315-a4e0-c2608ad5c570",
@@ -9334,7 +10276,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3767c60269334abbb135a15cba6f7db2G.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3E6HDpW",
+  "source": "aliexpress"
  },
  {
   "id": "item-9c966b1a-1828-5998-ba59-b0ddbfd2d924",
@@ -9361,7 +10306,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sffea9ebda1bb4d78ae1d8648baade058N.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3tPxXg8",
+  "source": "aliexpress"
  },
  {
   "id": "item-5bcc30cd-64c1-57f0-96f5-0dbc53406d10",
@@ -9388,7 +10336,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S09c2b2de464a48f58a12911783617ff7h.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3R7oD9e",
+  "source": "aliexpress"
  },
  {
   "id": "item-9aab6460-f3a5-5f0d-a6f3-d2eec0f43594",
@@ -9415,7 +10366,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sff0f1ebf612049cfbadc099bb2d5d4e9i.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3xD9l6u",
+  "source": "aliexpress"
  },
  {
   "id": "item-9e9aa209-d81f-5ccf-b7d8-6c810edbe7b0",
@@ -9442,7 +10396,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S040b4f290f1749f09950397c8700d2aak.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3xRBgXq",
+  "source": "aliexpress"
  },
  {
   "id": "item-408175a0-b94f-5786-b52a-a7bbf00ece28",
@@ -9469,7 +10426,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc797461fe1624f35a5c595b255211674r.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3xleQy0",
+  "source": "aliexpress"
  },
  {
   "id": "item-09f6c306-01ef-5fdd-8fec-6a0be4e2de91",
@@ -9496,7 +10456,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd7dcd8ab75194deda8857f18c1adb5f9K.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3SRtuZ6",
+  "source": "aliexpress"
  },
  {
   "id": "item-f294ea2d-3cdb-52d1-9a38-2161863c43b0",
@@ -9523,7 +10486,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S02bf0873f80c44fab54db50a818da922g.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3I5Jc1w",
+  "source": "aliexpress"
  },
  {
   "id": "item-fd87c3e8-b6c5-51cf-b017-9cb35e2fd84d",
@@ -9550,7 +10516,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1895346eb7394f4da5437b00b705c614I.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4kVRC16",
+  "source": "aliexpress"
  },
  {
   "id": "item-be8ea48c-5265-5e9b-9570-1070a943ca79",
@@ -9577,7 +10546,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd942e98004a24807926269912ac19cf8t.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3QWolPE",
+  "source": "aliexpress"
  },
  {
   "id": "item-a797b4c3-5708-5485-83c8-8ef1fd8107e5",
@@ -9604,7 +10576,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S52d55d87e77b4a9f95a7b346d4f921a6P.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3565G2M",
+  "source": "aliexpress"
  },
  {
   "id": "item-4050dce3-eb51-57c2-b8df-8bdfc97f2339",
@@ -9631,7 +10606,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S9d840d6b43a14a11ab5153649c5b6a13z.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c439kkmy",
+  "source": "aliexpress"
  },
  {
   "id": "item-53b2ef00-c2ed-597f-b78d-aaad01ebec8d",
@@ -9658,7 +10636,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd796252dd0574215b5d00f55685944d3q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3DCjESG",
+  "source": "aliexpress"
  },
  {
   "id": "item-cdf8e262-e99c-5ba5-8150-9e296e3c53ca",
@@ -9685,7 +10666,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sfe44cc863bc54d76813e821ec8294d96P.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4W6hCI4",
+  "source": "aliexpress"
  },
  {
   "id": "item-d8af51e8-2077-588e-b461-b71e8eb615f9",
@@ -9712,7 +10696,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S63b7366e56924d0bb5041d69ba6bed97W.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3rCKUks",
+  "source": "aliexpress"
  },
  {
   "id": "item-e4ea6ea2-3164-5eba-b88b-63cd7d9827e8",
@@ -9738,7 +10725,10 @@
   "copy": {
    "intro": "20 reusable hook-and-loop cable ties for desk wire management. Color: black. Pack of 20. Ships from China.",
    "ship": "Free US shipping."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2I9YixQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-3e8a95c2-3f2d-5cd1-bbcb-893f50fda41a",
@@ -9764,7 +10754,10 @@
   "copy": {
    "intro": "3 pairs of women's long yoga socks with anti-slip silicone grips, for pilates, barre, dance, or home workouts. One size (US 5.5–9.5). Colors: pink, white, black. Ships from China.",
    "ship": "Free US shipping."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c30VggTq",
+  "source": "aliexpress"
  },
  {
   "id": "item-07a62546-14f4-501e-a12b-c48203397ea8",
@@ -9790,7 +10783,10 @@
   "copy": {
    "intro": "7-pair pack of solid-color cotton briefs. Soft, breathable everyday underwear. Colors: assorted solids. Underwear is final sale for hygiene unless it arrives damaged or defective. Ships from China.",
    "ship": "Free US shipping."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Lwi2PW",
+  "source": "aliexpress"
  },
  {
   "id": "item-6b6339b8-995b-591b-b6ff-3520ff76f373",
@@ -9804,8 +10800,8 @@
   "colors": "Assorted prints",
   "price": 6.99,
   "stock": 20,
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S26847e3fa1f24e20a1d500f102af603bF.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S26847e3fa1f24e20a1d500f102af603bF.jpg"
@@ -9842,7 +10838,10 @@
   "copy": {
    "intro": "Rainbow unicorn / pony plush doll, as pictured. Soft stuffed toy. Supervise young children during play. Ships from China.",
    "ship": "Free US shipping."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3McnG1E",
+  "source": "aliexpress"
  },
  {
   "id": "item-26abdfcd-0032-540d-8efe-2bd30cb422bb",
@@ -9869,7 +10868,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S06ddfa86f3de4dc6b4a38eda575a3984Z.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4t1y0Hw",
+  "source": "aliexpress"
  },
  {
   "id": "item-9bd29b84-685a-5650-9333-43f7c38e46ca",
@@ -9896,7 +10898,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S236be91cc44e4fa4ac4d9d241184bd05Q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3cH1nOs",
+  "source": "aliexpress"
  },
  {
   "id": "item-fcf8423a-8315-5870-b281-872004902030",
@@ -9923,7 +10928,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S21e23cc7f9a243689036ac3a6ae4d800u.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3WJZ5Gk",
+  "source": "aliexpress"
  },
  {
   "id": "item-3f69b668-238b-58f9-9903-865d9ac7643d",
@@ -9950,7 +10958,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S452b7b8beee34b628b5f2e4f0f62a861g.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c320d9iu",
+  "source": "aliexpress"
  },
  {
   "id": "item-fe07b37e-31f7-5931-8f24-f35dc0f7cfe6",
@@ -9977,7 +10988,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd288e767ab9d44ef9542fd41bfafeeb87.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4bqb8Re",
+  "source": "aliexpress"
  },
  {
   "id": "item-bd4afd03-e089-5d06-a0ce-11752eed3683",
@@ -10004,7 +11018,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf782e5625c26454fa1fb55b4508cbd36s.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3NyAHWY",
+  "source": "aliexpress"
  },
  {
   "id": "item-6d1ca85e-e2f8-5fe4-bc88-1315ba54fbf7",
@@ -10031,7 +11048,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7e6d18089bc349bf80c6fea37de12167n.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4tFT6Yo",
+  "source": "aliexpress"
  },
  {
   "id": "item-8eca0dd0-9d56-5129-974b-50f6daad6dc4",
@@ -10058,7 +11078,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa66a821337b94e4c86e4429abdc9cd24w.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c37HU66y",
+  "source": "aliexpress"
  },
  {
   "id": "item-4b93a595-f343-5bd5-aece-baa07bcdc76b",
@@ -10085,7 +11108,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf4131e28993b41248258c5df23e1793du.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3y9F3Nq",
+  "source": "aliexpress"
  },
  {
   "id": "item-b0951710-9b51-5d3f-8827-3ba04c5208e8",
@@ -10112,7 +11138,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S84f285a917904e6d80ad6a534c63435dh.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3hJfiE4",
+  "source": "aliexpress"
  },
  {
   "id": "item-b6bc53bd-1cc8-52ab-9837-73084122e074",
@@ -10139,7 +11168,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb3527b0aea45413489c7530a6645926dj.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3km5SGC",
+  "source": "aliexpress"
  },
  {
   "id": "item-4eee08fe-2a03-5914-ada0-64e633b687fc",
@@ -10166,7 +11198,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7bd75bef226c496e8bac775510df0804x.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3N3tEVw",
+  "source": "aliexpress"
  },
  {
   "id": "item-59f5d6ef-c602-53a8-b883-3dee55840621",
@@ -10181,8 +11216,8 @@
   "price": 21.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8b49755935a04b8e96f1992ae8652d62t.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S8b49755935a04b8e96f1992ae8652d62t.jpg",
@@ -10220,7 +11255,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4e96efe2ae46427894f142f1d1dcb32ag.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3YJPGLm",
+  "source": "aliexpress"
  },
  {
   "id": "item-b5e134b3-7430-5710-bd42-b0e52849b5fb",
@@ -10247,7 +11285,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sdb32a65ae2b84ecc935776014e3c851bJ.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3jiojni",
+  "source": "aliexpress"
  },
  {
   "id": "item-8593d36f-0733-5915-b24f-5ee96cb0841c",
@@ -10274,7 +11315,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S36467d895bff477d9ba094af68defd9eA.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c34bUDrK",
+  "source": "aliexpress"
  },
  {
   "id": "item-5ad76afc-8ce1-5f3c-93d4-bc0f82acbfa7",
@@ -10301,7 +11345,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf8df4157e3c64f8884c21e6b3e935fady.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4N6sgHE",
+  "source": "aliexpress"
  },
  {
   "id": "item-fc695c04-f932-55e4-9af2-44fba7d06c3d",
@@ -10328,7 +11375,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S0e419cc924ef47e1ae7e0a283f74ed0c2.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3FHw8WM",
+  "source": "aliexpress"
  },
  {
   "id": "item-bccaae4e-f5f8-533b-9758-d536b39c9e2a",
@@ -10355,7 +11405,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4a2f01f1d1c84f399d121d9b351faba52.jpeg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Q8Rics",
+  "source": "aliexpress"
  },
  {
   "id": "item-b05be181-6f12-54fd-b1cf-93a2b08e60d3",
@@ -10382,7 +11435,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf8970103c08641998fea6b5ce96de888l.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c38WlZck",
+  "source": "aliexpress"
  },
  {
   "id": "item-597cf62f-acea-5285-bd57-fab9ae2f4a01",
@@ -10411,7 +11467,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 9.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3rBAWAc",
+  "source": "aliexpress"
  },
  {
   "id": "item-aeef2636-e40e-516e-a7c5-eff5ad796824",
@@ -10438,7 +11497,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc86c2b1c06de4d9d9a1d693776730c00p.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3ZJeeQU",
+  "source": "aliexpress"
  },
  {
   "id": "item-dfc25176-3e0a-5aff-a0bb-848730f655b3",
@@ -10465,7 +11527,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sdafdb05d672e4aeaa607cc40f79c59dch.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3fbIZ1O",
+  "source": "aliexpress"
  },
  {
   "id": "item-06613023-8fd2-5188-b8c0-66ea686c71b5",
@@ -10492,7 +11557,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S299bbb5e010445a4951b9e540c3478a2P.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3J0yXIg",
+  "source": "aliexpress"
  },
  {
   "id": "item-0cd8e5e6-b35d-5e1b-8f3a-1fa720f65975",
@@ -10519,7 +11587,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S765bacd216164974a72e7df69242a7c3P.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4FXggIy",
+  "source": "aliexpress"
  },
  {
   "id": "item-cb5a8275-ed09-542c-b9d4-6931438c16c2",
@@ -10546,7 +11617,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S391859ef6b6f496a95abaff859dbd80fv.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4cL9W7q",
+  "source": "aliexpress"
  },
  {
   "id": "item-3602781b-11f5-5233-b978-46a9bd1ee944",
@@ -10573,7 +11647,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sc38997096de24bf081ec1b133fe035b4o.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c31132sg",
+  "source": "aliexpress"
  },
  {
   "id": "item-9b348ab4-aad5-50f2-af14-d05a445aeb70",
@@ -10600,7 +11677,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa1e132b6056b4b2fa92cb7f5d379a407g.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c38Mcplq",
+  "source": "aliexpress"
  },
  {
   "id": "item-4980e18b-8d24-594f-9136-25a22104a9ed",
@@ -10627,7 +11707,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/He015b0c48c144caa8b72d05dfe569151Q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3JqjnRw",
+  "source": "aliexpress"
  },
  {
   "id": "item-a5557ed7-fe39-5a8b-a0cc-9b46a94e4ae7",
@@ -10654,7 +11737,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Haff65fa1686643569cfe8c0d60759ba1v.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3SbH0N2",
+  "source": "aliexpress"
  },
  {
   "id": "item-82035c81-ba4b-5944-a27d-331b7599bf39",
@@ -10681,7 +11767,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4687f09a83b846fd835aa59446f89f97K.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c41AD0hE",
+  "source": "aliexpress"
  },
  {
   "id": "item-f7a1ed0b-fda2-553f-9ded-a3d10d2ad2c7",
@@ -10708,7 +11797,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Scdb2b6c0b0a24aa793510c532b4807415.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c38xoUrm",
+  "source": "aliexpress"
  },
  {
   "id": "item-4dd15f15-f399-5802-b176-5d553443af36",
@@ -10735,7 +11827,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S32f8c1dd02884540a24e35b8e83819d3E.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3oqfijq",
+  "source": "aliexpress"
  },
  {
   "id": "item-c32356b9-345b-51e5-9f72-634e9197b978",
@@ -10762,7 +11857,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se7233ecd0a224e39a696f8e1fc953781N.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4cpUmG0",
+  "source": "aliexpress"
  },
  {
   "id": "item-cb05a30e-6675-5b4f-82a3-f4e0959728ff",
@@ -10789,7 +11887,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S74765eeec7744f92be1390270767cd628.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4VFQTDe",
+  "source": "aliexpress"
  },
  {
   "id": "item-a7e59e88-d456-5384-8c55-24c931062ea0",
@@ -10816,7 +11917,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Se680d915199d4372b4f0610718993e25R.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3f3L9au",
+  "source": "aliexpress"
  },
  {
   "id": "item-e25b4a0e-a9ec-5f80-853f-9ec1157610ff",
@@ -10843,7 +11947,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S17d2014a0f7c482fbf2efe7a8573b1879.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c40TCDVq",
+  "source": "aliexpress"
  },
  {
   "id": "item-54bd50c6-9a27-5d2c-93f0-a617bef46429",
@@ -10870,7 +11977,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd91552e7cfd14d7cbaa86cdc1baecc92O.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2xtzlws",
+  "source": "aliexpress"
  },
  {
   "id": "item-92fd0f4f-1453-5a72-83e9-9cdfa4267a2c",
@@ -10897,7 +12007,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd3a0aa4e562b4bb48769933bad7a231a0.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4CwS8uo",
+  "source": "aliexpress"
  },
  {
   "id": "item-52f79bc2-5191-5303-84f7-4da0b2575d4c",
@@ -10924,7 +12037,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3de6b0ebe9bc42998ac6f8da3bf14ddfG.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3ntpWfQ",
+  "source": "aliexpress"
  },
  {
   "id": "item-11884446-7b59-5f06-ab68-ca3b30ce36ae",
@@ -10951,7 +12067,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S01f5242ba943469cb74e200849c8ddd7Z.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3JXcoz6",
+  "source": "aliexpress"
  },
  {
   "id": "item-6bb4a7ce-96fe-5408-8241-cb6416b215ca",
@@ -10978,7 +12097,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S12370f63ceb64f1aa3abc71b7d742463E.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2yANR08",
+  "source": "aliexpress"
  },
  {
   "id": "item-84119573-47ef-53e9-96c1-81786581c8f4",
@@ -11005,7 +12127,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5c63eade07314996bcecace0b833a732N.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4VSttqg",
+  "source": "aliexpress"
  },
  {
   "id": "item-0068baa5-84bf-5558-b6a3-2b045d4d011b",
@@ -11032,7 +12157,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S1ceb86d59b8f40e581943fbf0c31bbf3Q.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4OFVdRa",
+  "source": "aliexpress"
  },
  {
   "id": "item-706e98f0-034f-514d-a4e5-c4164dcbf33d",
@@ -11059,7 +12187,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S937936ec53224198bd5c9cbe519aa84f0.png"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3C4AkAy",
+  "source": "aliexpress"
  },
  {
   "id": "item-39f90cfb-4ae3-5fbd-9b7f-b96adcbcd9c4",
@@ -11088,7 +12219,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 9.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3IoNsJq",
+  "source": "aliexpress"
  },
  {
   "id": "item-306c66cf-6544-5cb8-824e-66e00cafadcc",
@@ -11115,7 +12249,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sca0d86e58a644ff290d68cc5ee795d4ah.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c34TzzDI",
+  "source": "aliexpress"
  },
  {
   "id": "item-0db78349-d6ff-519c-b6b7-e98e7116f304",
@@ -11142,7 +12279,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S7196fd56f4eb41c1bc5cb580f45c8d17k.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3POAxyM",
+  "source": "aliexpress"
  },
  {
   "id": "item-465c2379-5549-5340-81dc-62e8ac4b2d47",
@@ -11169,7 +12309,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sba284019aaee49a8afa380434bea9229T.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c36tPwha",
+  "source": "aliexpress"
  },
  {
   "id": "item-ee204c31-4b3f-5faa-97a9-9b222418dda1",
@@ -11184,8 +12327,8 @@
   "price": 12.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb7ac4e53b90f4b959ba6149b605d8210m.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb7ac4e53b90f4b959ba6149b605d8210m.jpg",
@@ -11223,7 +12366,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sbbaee0ce3ca04297ab7b19eaca55d8dfn.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c33nPFTS",
+  "source": "aliexpress"
  },
  {
   "id": "item-d8b8e5c0-a196-51c6-88f6-c952531d36e3",
@@ -11250,7 +12396,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S3007d72e00d14b0d9529b735790109beD.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2vaMEqc",
+  "source": "aliexpress"
  },
  {
   "id": "item-635deff0-316e-5277-a0e6-cf2383b6a4a8",
@@ -11277,7 +12426,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sdc8fba02c1c54b378a98b09efa93776d5.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3shuew8",
+  "source": "aliexpress"
  },
  {
   "id": "item-02bbd34c-0967-59de-bb04-b9f639814a4f",
@@ -11304,7 +12456,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S6fd057762b114afaa26ee0885e17118fn.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3T8Zdf2",
+  "source": "aliexpress"
  },
  {
   "id": "item-edee5359-e99c-53aa-b267-e6d3ab34a6f9",
@@ -11331,7 +12486,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sf4378e3eb1e346f2a185f107e06875f6U.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3H4ovVW",
+  "source": "aliexpress"
  },
  {
   "id": "item-bc164772-937c-5f89-9988-87d1d862c8e1",
@@ -11358,7 +12516,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S422d01cc036444038f246738308608b1W.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4c1jnio",
+  "source": "aliexpress"
  },
  {
   "id": "item-1f291f9a-fed3-5953-9dbf-20da02536f33",
@@ -11385,7 +12546,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S59c7899bbe7a45aabfd0c07cd28f9cdcv.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4nusAPe",
+  "source": "aliexpress"
  },
  {
   "id": "item-a349a830-ba60-5a82-8b6f-e15377a0c3fd",
@@ -11412,7 +12576,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sd30e54900fb644d9b6af573b063e5161t.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3xc3Sa4",
+  "source": "aliexpress"
  },
  {
   "id": "item-06f2c8f7-3e59-52c0-bc2c-54f722c7185f",
@@ -11439,7 +12606,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S62706aa5519a4ce2a84410ac5fc8e932w.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3AhTMK8",
+  "source": "aliexpress"
  },
  {
   "id": "item-b34860b0-9431-5d75-8865-c9276ea9907f",
@@ -11468,7 +12638,10 @@
   "merchantUrl": "",
   "isSample": false,
   "regular_price": 10.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3l2Z1VA",
+  "source": "aliexpress"
  },
  {
   "id": "item-20a276d2-630b-54b6-9b5a-3cd3194901fb",
@@ -11495,7 +12668,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S93aba075c2224dbebee3523c5a71dcb2J.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3slK0K4",
+  "source": "aliexpress"
  },
  {
   "id": "item-09222066-c409-5d49-b887-b9a21a307cce",
@@ -11522,7 +12698,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S28adbe8529934ada98d5cd35b6b51030d.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4lDgJmg",
+  "source": "aliexpress"
  },
  {
   "id": "item-af5ff698-d282-517d-8bd1-96a5b529be19",
@@ -11549,7 +12728,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S8c764e411384401aa57f1ec35d3d7b2ey.jpeg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4V9u8Co",
+  "source": "aliexpress"
  },
  {
   "id": "item-1ae5d99d-08cd-5fa7-b0d1-f6d792253c14",
@@ -11576,7 +12758,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Scf55ac74022e4944a5918579eea03405D.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3TCFPmu",
+  "source": "aliexpress"
  },
  {
   "id": "item-4834b2fd-e75e-521a-ac11-3cc8d1bfe574",
@@ -11603,7 +12788,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S77adf40ff0984f648da15e967d7351f5T.jpeg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4mdzq00",
+  "source": "aliexpress"
  },
  {
   "id": "item-4cd7f687-ab74-5496-a95a-54963758cb62",
@@ -11630,7 +12818,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S346548ec28c04b25a695793aed53e791I.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4MyNY3m",
+  "source": "aliexpress"
  },
  {
   "id": "item-bb3ffb8b-d2cd-54c1-90a2-cf731d8af518",
@@ -11657,7 +12848,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S31878e91f0db4dfca00710d3c50028d2J.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4p1GsIM",
+  "source": "aliexpress"
  },
  {
   "id": "item-cf4b86f2-def3-5645-b64f-f24ce2c19c96",
@@ -11684,7 +12878,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa2dd384aea5349febc1a26d629513d7f0.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4Kr5lLK",
+  "source": "aliexpress"
  },
  {
   "id": "item-68fa6992-7769-5d0f-b266-834d09743607",
@@ -11711,7 +12908,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5a232aa4644c46d1aa81bf5f1a6e385aY.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3E4U75Q",
+  "source": "aliexpress"
  },
  {
   "id": "item-95ac2a55-525a-5482-9761-0695865bf2e7",
@@ -11726,8 +12926,8 @@
   "price": 9.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2b5a5fee77a147afaaa395620f9fd466S.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S2b5a5fee77a147afaaa395620f9fd466S.jpg",
@@ -11765,7 +12965,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sa572ef57042b4f05850622984dd8e46af.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3l3RM0s",
+  "source": "aliexpress"
  },
  {
   "id": "item-46a604bb-87ea-50d7-8454-16e8b6e02a60",
@@ -11792,7 +12995,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S336b4657a2704abda7b168380e9435caW.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Qu1ejI",
+  "source": "aliexpress"
  },
  {
   "id": "item-23f9959d-08c5-5374-98de-e6e5a79167f7",
@@ -11819,7 +13025,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S5aab20268d5147e6909b34c38653cfaaA.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Mrk74k",
+  "source": "aliexpress"
  },
  {
   "id": "item-792e83fe-f03d-54a5-8a27-f49ee0d03c29",
@@ -11846,7 +13055,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S4fb8ef6b42314c18ac896ea07b89e9acF.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3W7OdWs",
+  "source": "aliexpress"
  },
  {
   "id": "item-3625e8cb-9459-53bc-a029-e4c4c12fd237",
@@ -11873,7 +13085,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb0aa8a2a722347288b63db9f23c57256t.jpeg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c2JKmaV2",
+  "source": "aliexpress"
  },
  {
   "id": "item-bf6c9ad7-f214-5248-be09-5f8c3b31ac90",
@@ -11900,7 +13115,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S65edb1b1ff994ebb9f5c7b8f14dd027fC.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3m7yn1q",
+  "source": "aliexpress"
  },
  {
   "id": "item-f57529cd-c841-5a73-914d-711608b600bf",
@@ -11927,7 +13145,10 @@
    "https://ae-pic-a1.aliexpress-media.com/kf/S17a7d2aef1814f9cb412d682dc847677M.jpg"
   ],
   "merchantUrl": "",
-  "isSample": false
+  "isSample": false,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3fMnFze",
+  "source": "aliexpress"
  },
  {
   "id": "item-3c5d9529-2478-5e7c-9aa9-d2925b1f1167",
@@ -11942,8 +13163,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se79d36c015b04aedbb53c03184f4ebf8M.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/Se79d36c015b04aedbb53c03184f4ebf8M.jpg",
@@ -12023,7 +13244,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 1-2 weeks."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3Lt8PoG",
+  "source": "aliexpress"
  },
  {
   "id": "item-dc0f44ee-bec7-578f-9765-708608097e44",
@@ -12038,8 +13262,8 @@
   "price": 7.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S560c3411ea63406c88d9b4968a6fd3acs.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S560c3411ea63406c88d9b4968a6fd3acs.jpg",
@@ -12118,7 +13342,10 @@
    "ship": "FREE shipping to the US. Typical delivery about 12 days."
   },
   "regular_price": 9.99,
-  "holidaySale": true
+  "holidaySale": true,
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3aCxoVa",
+  "source": "aliexpress"
  },
  {
   "id": "item-173c2664-4c4d-5bfa-bcc7-15fafa39e28c",
@@ -12164,7 +13391,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Ships from the US, typical delivery about 5-7 days."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4ohlKPm",
+  "source": "aliexpress"
  },
  {
   "id": "item-a2a4dffa-d158-5ec9-95d2-a3c8224a7b8a",
@@ -12210,7 +13440,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 2 weeks."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3EAuJRS",
+  "source": "aliexpress"
  },
  {
   "id": "item-79faf81a-6133-56ad-ae5a-2ca934818264",
@@ -12257,7 +13490,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 1-2 weeks."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3nn9QmM",
+  "source": "aliexpress"
  },
  {
   "id": "item-1a34abcb-d36f-5737-bdad-90d98c318c7b",
@@ -12304,7 +13540,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 1-2 weeks."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3wqQEh6",
+  "source": "aliexpress"
  },
  {
   "category": "Face",
@@ -12350,7 +13589,10 @@
   "store": "beauty",
   "subcategory": "",
   "title": "Matte Pressed Powder Compact",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Published",
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4pr6QRW",
+  "source": "aliexpress"
  },
  {
   "category": "Lashes & Brows",
@@ -12395,7 +13637,10 @@
   "store": "beauty",
   "subcategory": "",
   "title": "4-Tip Liquid Eyebrow Pen",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Published",
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3WEvH1I",
+  "source": "aliexpress"
  },
  {
   "category": "Lashes & Brows",
@@ -12440,7 +13685,10 @@
   "store": "beauty",
   "subcategory": "",
   "title": "Double-Ended Automatic Eyebrow Pencil, Waterproof",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Published",
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3asU0nO",
+  "source": "aliexpress"
  },
  {
   "category": "Eyes",
@@ -12479,13 +13727,13 @@
   "merchantUrl": "",
   "price": 6.99,
   "sizes": "Single pen",
-  "status": "ready",
+  "status": "draft",
   "stock": 20,
   "stockDisplay": "available",
   "store": "beauty",
   "subcategory": "",
   "title": "Ultra-Thin Waterproof Liquid Eyeliner",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Draft"
  },
  {
   "category": "Face",
@@ -12525,13 +13773,13 @@
   "merchantUrl": "",
   "price": 6.99,
   "sizes": "Single blush",
-  "status": "ready",
+  "status": "draft",
   "stock": 20,
   "stockDisplay": "available",
   "store": "beauty",
   "subcategory": "",
   "title": "Cream Blush, Matte Cheek Tint",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Draft"
  },
  {
   "category": "Face",
@@ -12571,13 +13819,13 @@
   "merchantUrl": "",
   "price": 7.99,
   "sizes": "4g",
-  "status": "ready",
+  "status": "draft",
   "stock": 20,
   "stockDisplay": "available",
   "store": "beauty",
   "subcategory": "",
   "title": "Peach Water-Light Cream Blush",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Draft"
  },
  {
   "category": "Face",
@@ -12623,7 +13871,10 @@
   "store": "beauty",
   "subcategory": "",
   "title": "Matte Liquid Concealer, High Coverage",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Published",
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4M2LzGk",
+  "source": "aliexpress"
  },
  {
   "category": "Skincare",
@@ -12669,7 +13920,10 @@
   "store": "beauty",
   "subcategory": "",
   "title": "Retinol & Collagen Face Cream Stick, 45g",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Published",
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c30EeYzE",
+  "source": "aliexpress"
  },
  {
   "category": "Lips",
@@ -12709,13 +13963,13 @@
   "merchantUrl": "",
   "price": 6.99,
   "sizes": "10g",
-  "status": "ready",
+  "status": "draft",
   "stock": 20,
   "stockDisplay": "available",
   "store": "beauty",
   "subcategory": "",
   "title": "Crystal Jelly Lip Oil, Clear Mirror Gloss",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Draft"
  },
  {
   "category": "Face",
@@ -12755,13 +14009,13 @@
   "merchantUrl": "",
   "price": 8.99,
   "sizes": "60ml",
-  "status": "ready",
+  "status": "draft",
   "stock": 20,
   "stockDisplay": "available",
   "store": "beauty",
   "subcategory": "",
   "title": "Cooling Makeup Setting Spray, 60ml",
-  "visibilityStatus": "Published"
+  "visibilityStatus": "Draft"
  },
  {
   "id": "item-eb49c6f2-5f8d-57ff-867a-cd9ab6748383",
@@ -12807,7 +14061,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 1-2 weeks."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3nYG6pK",
+  "source": "aliexpress"
  },
  {
   "id": "item-0360913d-4d2e-55f9-9878-38c230fd0a46",
@@ -12853,7 +14110,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 1-2 weeks."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3E0dQBO",
+  "source": "aliexpress"
  },
  {
   "id": "item-9bdcc4b8-89cd-563d-90c1-a5b11ed89761",
@@ -12868,8 +14128,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8321a52a35ca455cb58c7b133e238668Q.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/S8321a52a35ca455cb58c7b133e238668Q.jpg",
@@ -12943,7 +14203,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about about 1 week."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4rhWJX2",
+  "source": "aliexpress"
  },
  {
   "id": "item-2bdf800d-2e20-50b6-994c-b8d102ab564f",
@@ -12958,8 +14221,8 @@
   "price": 6.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb9655d8001a943c4a208fa63b3f6c7e4m.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/Sb9655d8001a943c4a208fa63b3f6c7e4m.jpg",
@@ -13033,7 +14296,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about about 1 week."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c35KGywc",
+  "source": "aliexpress"
  },
  {
   "id": "item-56bd4d6c-cb0c-5618-b9a1-44d6d3aedd17",
@@ -13048,8 +14314,8 @@
   "price": 8.99,
   "stock": 20,
   "stockDisplay": "available",
-  "status": "ready",
-  "visibilityStatus": "Published",
+  "status": "draft",
+  "visibilityStatus": "Draft",
   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sde8df6f73fa5495a8926c1dba31990a58.jpg",
   "images": [
    "https://ae-pic-a1.aliexpress-media.com/kf/Sde8df6f73fa5495a8926c1dba31990a58.jpg",
@@ -13123,7 +14389,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about about 1 week."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c3mPeRHm",
+  "source": "aliexpress"
  },
  {
   "id": "item-2c62a11d-d4d0-537e-8c35-514efcfc580d",
@@ -13168,7 +14437,10 @@
     }
    ],
    "ship": "FREE shipping to the US. Typical delivery about 1-2 weeks."
-  }
+  },
+  "purchaseMode": "affiliate",
+  "affiliateUrl": "https://s.click.aliexpress.com/e/_c4S8rILI",
+  "source": "aliexpress"
  },
  {
   "id": "item-temu-aff-rotating-vanity-brush-storage",
