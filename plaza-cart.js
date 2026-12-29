@@ -69,7 +69,7 @@
       try{extOk=new URL(ext).protocol==='https:';}catch(e){}
       var extAction;
       if(extOk){
-        extAction=el('a',{class:'lc-primary',href:ext,target:'_blank',rel:'noopener noreferrer'},'Shop on Fourthwall ↗');
+        extAction=el('a',{class:'lc-primary',href:ext,target:'_blank',rel:'noopener noreferrer'},'Buy Now ↗');
         extAction.style.display='block';extAction.style.textAlign='center';extAction.style.boxSizing='border-box';
       }else{
         extAction=el('button',{type:'button',class:'lc-primary'},'Unavailable');extAction.disabled=true;
