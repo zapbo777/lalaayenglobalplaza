@@ -17161,5 +17161,118 @@
   "source": "fourthwall",
   "dept": "creations",
   "shipping": "Free US Shipping"
+ },
+ {
+  "id": "item-lala-ayen-creations-born-to-shine-white-glossy-ceramic-mug",
+  "store": "lala-merchants",
+  "title": "BORN TO SHINE — White Glossy Ceramic Mug",
+  "category": "Mugs & Drinkware",
+  "subcategory": "",
+  "condition": "New",
+  "material": "White glossy ceramic mug with the official Lala Ayen logo and golden shooting star.",
+  "description": "BORN TO SHINE — White Glossy Ceramic Mug. 11oz $16.99, 15oz $19.54, 20oz $21.54. Free US Shipping.",
+  "sizes": "11oz, 15oz, 20oz",
+  "colors": "11oz $16.99 • 15oz $19.54 • 20oz $21.54",
+  "price": 16.99,
+  "sizePrices": [
+   {
+    "label": "11oz",
+    "sizes": [
+     "11oz"
+    ],
+    "price": 16.99
+   },
+   {
+    "label": "15oz",
+    "sizes": [
+     "15oz"
+    ],
+    "price": 19.54
+   },
+   {
+    "label": "20oz",
+    "sizes": [
+     "20oz"
+    ],
+    "price": 21.54
+   }
+  ],
+  "status": "ready",
+  "image": "assets/born-to-shine-white-glossy-ceramic-mug.jpg",
+  "images": [
+   "assets/born-to-shine-white-glossy-ceramic-mug.jpg"
+  ],
+  "merchantUrl": "https://lala-ayen-creations-shop.fourthwall.com/products/born-to-shine-white-glossy-ceramic-mug",
+  "isSample": false,
+  "purchaseMode": "external",
+  "source": "fourthwall",
+  "dept": "creations",
+  "shipping": "Free US Shipping"
+ },
+ {
+  "id": "item-lala-ayen-creations-born-to-shine-12oz-enamel-camp-mug",
+  "store": "lala-merchants",
+  "title": "BORN TO SHINE — 12oz Enamel Camp Mug",
+  "category": "Mugs & Drinkware",
+  "subcategory": "",
+  "condition": "New",
+  "material": "12oz enamel camp mug with the official Lala Ayen logo and golden shooting star.",
+  "description": "BORN TO SHINE — 12oz Enamel Camp Mug. 12oz Enamel. Free US Shipping.",
+  "sizes": "12oz",
+  "colors": "12oz Enamel",
+  "price": 24.99,
+  "sizePrices": [
+   {
+    "label": "12oz Enamel",
+    "sizes": [
+     "12oz"
+    ],
+    "price": 24.99
+   }
+  ],
+  "status": "ready",
+  "image": "assets/born-to-shine-12oz-enamel-camp-mug.jpg",
+  "images": [
+   "assets/born-to-shine-12oz-enamel-camp-mug.jpg"
+  ],
+  "merchantUrl": "https://lala-ayen-creations-shop.fourthwall.com/products/born-to-shine-12oz-enamel-camp-mug",
+  "isSample": false,
+  "purchaseMode": "external",
+  "source": "fourthwall",
+  "dept": "creations",
+  "shipping": "Free US Shipping"
+ },
+ {
+  "id": "item-lala-ayen-creations-born-to-shine-15oz-stainless-steel-travel-mug",
+  "store": "lala-merchants",
+  "title": "BORN TO SHINE — 15oz Stainless Steel Travel Mug",
+  "category": "Mugs & Drinkware",
+  "subcategory": "",
+  "condition": "New",
+  "material": "15oz insulated stainless steel travel mug with the official Lala Ayen logo and golden shooting star.",
+  "description": "BORN TO SHINE — 15oz Stainless Steel Travel Mug. 15oz Insulated Stainless Steel. Free US Shipping.",
+  "sizes": "15oz",
+  "colors": "15oz Insulated Stainless Steel",
+  "price": 34.99,
+  "sizePrices": [
+   {
+    "label": "15oz Insulated Stainless Steel",
+    "sizes": [
+     "15oz"
+    ],
+    "price": 34.99
+   }
+  ],
+  "status": "ready",
+  "image": "assets/born-to-shine-15oz-stainless-steel-travel-mug.jpg",
+  "images": [
+   "assets/born-to-shine-15oz-stainless-steel-travel-mug.jpg"
+  ],
+  "merchantUrl": "https://lala-ayen-creations-shop.fourthwall.com/products/born-to-shine-15oz-stainless-steel-travel-mug",
+  "isSample": false,
+  "purchaseMode": "external",
+  "source": "fourthwall",
+  "dept": "creations",
+  "shipping": "Free US Shipping"
  }
 ]
