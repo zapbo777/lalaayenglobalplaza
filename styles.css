@@ -488,3 +488,6 @@ body { background: #0a0a0a; color: #f0e6d3; }
 .blessing-prayer > p:not(.kicker):not(.gratitude-signoff) { max-width:730px; margin:15px auto; color:#50455f; line-height:1.85; }
 .gratitude-signoff { display:flex;flex-direction:column;gap:5px; color:#65437d; padding-top:12px; }
 @media(max-width:640px){.gratitude-section{padding:30px 14px}.gratitude-inner{padding:25px 18px}.gratitude-quote{font-size:19px}}
+
+/* FTC affiliate disclosure spans the homepage footer grid */
+.site-footer .plaza-affiliate-disclosure{grid-column:1 / -1;margin:0;padding:10px 12px;border:1px solid #6d5a86;border-radius:8px;background:#2c1848;color:#f6efe4;font-size:14px;line-height:1.5;letter-spacing:0}
