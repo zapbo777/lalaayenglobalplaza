@@ -21,7 +21,14 @@
   function signedIn(){return !!(window.LalaAuth&&window.LalaAuth.user);}
 
   /* ---------- Add to cart ---------- */
+  function affiliateHref(p){
+    var u=String(p&&p.affiliateUrl||'');
+    if(p&&p.purchaseMode&&p.purchaseMode!=='affiliate')return '';
+    try{if(new URL(u).protocol==='https:')return u;}catch(e){}
+    return '';
+  }
   function add(p,qty,size,color){
+    if(affiliateHref(p))return;
     var id=String(p.id||'');
     var c=load(),line={id:id,title:String(p.title||'').slice(0,120),price:Number(p.price)||0,image:String(p.image||''),store:String(p.store||''),size:size||'',color:color||'',qty:Math.max(1,qty||1),max:Math.max(1,Math.min(20,Number(p.stock)||1)),digital:p.digital===true||/^item-lala-personalized-song/.test(id)};
     var k=lineKey(line),ex=c.filter(function(x){return lineKey(x)===k;})[0];
@@ -51,11 +58,17 @@
     if(colors.length>1){var l2=el('label',null,'Color ');selC=el('select',{class:'notranslate'});colors.forEach(function(s){selC.appendChild(new Option(s,s));});l2.appendChild(selC);form.appendChild(l2);}
     var lq=el('label',null,'Qty ');var q=el('input',{type:'number',min:'1',max:String(Math.max(1,Math.min(20,Number(p.stock)||1))),value:'1',class:'lc-qty-input'});lq.appendChild(q);form.appendChild(lq);
     body.appendChild(form);
+    var aff=affiliateHref(p);
+    if(aff){
+      form.hidden=true;
+      var a=el('a',{class:'lc-primary',href:aff,target:'_blank',rel:'noopener noreferrer sponsored'},'Shop on Temu');
+      body.appendChild(a);applyPrices(body);d.showModal();return;
+    }
     var b=el('button',{type:'button',class:'lc-primary'},buyable?'＋ Add to Cart':'Unavailable');b.disabled=!buyable;
     b.addEventListener('click',function(){add(p,Math.max(1,Math.min(Number(q.max),parseInt(q.value,10)||1)),selS?selS.value:(sizes[0]||''),selC?selC.value:(colors[0]||''));d.close();});
     body.appendChild(b);applyPrices(body);d.showModal();
   }
-  function addProduct(p){var sizes=opts(p.sizes),colors=opts(p.colors);if(sizes.length>1||colors.length>1)return showDetails(p);add(p,1,sizes[0]||'',colors[0]||'');}
+  function addProduct(p){if(affiliateHref(p)){showDetails(p);return;}var sizes=opts(p.sizes),colors=opts(p.colors);if(sizes.length>1||colors.length>1)return showDetails(p);add(p,1,sizes[0]||'',colors[0]||'');}
 
   /* ---------- Currency ---------- */
   function applyPrices(root){
