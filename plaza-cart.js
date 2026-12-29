@@ -28,6 +28,7 @@
     return '';
   }
   function add(p,qty,size,color){
+    if(p&&p.purchaseMode==='external')return;
     if(affiliateHref(p))return;
     var id=String(p.id||'');
     var c=load(),line={id:id,title:String(p.title||'').slice(0,120),price:Number(p.price)||0,image:String(p.image||''),store:String(p.store||''),size:size||'',color:color||'',qty:Math.max(1,qty||1),max:Math.max(1,Math.min(20,Number(p.stock)||1)),digital:p.digital===true||/^item-lala-personalized-song/.test(id)};
@@ -58,6 +59,23 @@
     if(colors.length>1){var l2=el('label',null,'Color ');selC=el('select',{class:'notranslate'});colors.forEach(function(s){selC.appendChild(new Option(s,s));});l2.appendChild(selC);form.appendChild(l2);}
     var lq=el('label',null,'Qty ');var q=el('input',{type:'number',min:'1',max:String(Math.max(1,Math.min(20,Number(p.stock)||1))),value:'1',class:'lc-qty-input'});lq.appendChild(q);form.appendChild(lq);
     body.appendChild(form);
+    if(p.purchaseMode==='external'){
+      form.hidden=true;
+      var sizeBox=el('div',{class:'external-size-prices notranslate'});
+      (p.sizePrices||[]).forEach(function(v){sizeBox.appendChild(el('div',null,v.label+': $'+Number(v.price).toFixed(2)));});
+      price.after(sizeBox);
+      if(p.shipping)body.appendChild(el('p',{class:'pc-ship'},p.shipping));
+      var ext=String(p.merchantUrl||''),extOk=false;
+      try{extOk=new URL(ext).protocol==='https:';}catch(e){}
+      var extAction;
+      if(extOk){
+        extAction=el('a',{class:'lc-primary',href:ext,target:'_blank',rel:'noopener noreferrer'},'Shop on Fourthwall ↗');
+        extAction.style.display='block';extAction.style.textAlign='center';extAction.style.boxSizing='border-box';
+      }else{
+        extAction=el('button',{type:'button',class:'lc-primary'},'Unavailable');extAction.disabled=true;
+      }
+      body.appendChild(extAction);applyPrices(body);d.showModal();return;
+    }
     var aff=affiliateHref(p);
     if(aff){
       form.hidden=true;
@@ -68,7 +86,7 @@
     b.addEventListener('click',function(){add(p,Math.max(1,Math.min(Number(q.max),parseInt(q.value,10)||1)),selS?selS.value:(sizes[0]||''),selC?selC.value:(colors[0]||''));d.close();});
     body.appendChild(b);applyPrices(body);d.showModal();
   }
-  function addProduct(p){if(affiliateHref(p)){showDetails(p);return;}var sizes=opts(p.sizes),colors=opts(p.colors);if(sizes.length>1||colors.length>1)return showDetails(p);add(p,1,sizes[0]||'',colors[0]||'');}
+  function addProduct(p){if(p&&p.purchaseMode==='external'){showDetails(p);return;}if(affiliateHref(p)){showDetails(p);return;}var sizes=opts(p.sizes),colors=opts(p.colors);if(sizes.length>1||colors.length>1)return showDetails(p);add(p,1,sizes[0]||'',colors[0]||'');}
 
   /* ---------- Currency ---------- */
   function applyPrices(root){

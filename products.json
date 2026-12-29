@@ -17116,5 +17116,50 @@
   "purchaseMode": "affiliate",
   "affiliateUrl": "https://s.click.aliexpress.com/e/_c2QAcmfe",
   "source": "aliexpress"
+ },
+ {
+  "id": "item-lala-ayen-creations-born-to-shine-tee-cardinal",
+  "store": "lala-merchants",
+  "title": "BORN TO SHINE — Lala Ayen Creations Unisex T-Shirt (Cardinal)",
+  "category": "T-Shirts",
+  "subcategory": "",
+  "condition": "New",
+  "material": "100% Airlume combed & ring-spun cotton — ultra-soft, breathable, tear-away label",
+  "description": "Bella+Canvas 3001 unisex T-shirt in Cardinal.\n100% Airlume combed & ring-spun cotton — ultra-soft, breathable, tear-away label.\nChoose your size and order in the Lala Ayen Creations shop.",
+  "sizes": "XS, S, M, L, XL, 2XL",
+  "colors": "Cardinal",
+  "price": 24.99,
+  "sizePrices": [
+   {
+    "label": "XS–XL",
+    "sizes": [
+     "XS",
+     "S",
+     "M",
+     "L",
+     "XL"
+    ],
+    "price": 24.99
+   },
+   {
+    "label": "2XL",
+    "sizes": [
+     "2XL"
+    ],
+    "price": 26.99
+   }
+  ],
+  "status": "ready",
+  "image": "assets/lala-ayen-creations-born-to-shine-tee.png",
+  "images": [
+   "assets/lala-ayen-creations-born-to-shine-tee.png",
+   "assets/lala-ayen-creations-born-to-shine-poster.jpg"
+  ],
+  "merchantUrl": "https://lala-ayen-creations-shop.fourthwall.com/products/born-to-shine",
+  "isSample": false,
+  "purchaseMode": "external",
+  "source": "fourthwall",
+  "dept": "creations",
+  "shipping": "Free US Shipping"
  }
 ]
